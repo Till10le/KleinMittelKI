@@ -262,13 +262,13 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Verlauf: 2026-10-25 Ideen (Sonntags-Lauf): vorgeschlagen
 
 ### newsletter-2026-11-24
-- Status: überholt (Redaktions-Entwurf nie versendet; Till hat am 24.11. eine eigene #8 „Die Ablage, die für mich mitdenkt“ verschickt – Lauf 29.11. 7:47). Entwurf bleibt in Ghost.
+- Status: versendet (von Till selbst in Ghost umgeschrieben und am Di 24.11. 7:05 versendet als „#8: Die Ablage, die für mich mitdenkt“, Slug `8-die-ablage-die-fuer-mich-mitdenkt`, dieselbe Ghost-ID 6b0291f5…; ohne Eintrag in freigaben.jsonl – Lauf 29.11. 7:47). Lokale Fassung 1 in beitrag.md ist nicht der versendete Text.
 - Titel: „#8: Was die KI über deinen Betrieb erzählt“ (Fassung 1, Hash 064e59f8…)
 - Versand: Dienstag 24.11.2026, 7:05 (erst nach Tills „N ja“, spätestens Mo 23.11. 18:47)
 - Inhalt: 01 Aus dem Archiv: frag-eine-ki-nach-deinem-eigenen-unternehmen-ein-selbsttest-in-20-minuten (20.09.) + wenn-azubis-die-ki-fragen-wird-dein-betrieb-empfohlen (08.10.) · 02 Zahl „50 %“ (Bitkom, Presseinfo 20.11.2025) · 03 Gedanke. Kein Hauptbeitrag freigegeben; bei Freigabe bis Mo 18:47 Abschnitt ergänzen (INTERN)
 - Vorschau: https://www.kleinmittelki.de/p/78be8b3b-1acd-46b1-9ddf-4f2807ff76fe/ · Ghost-ID 6b0291f5b547ca0001413a91
 - Datei: entwuerfe/newsletter-2026-11-24/beitrag.md, Prüfung: pruefung.md
-- Verlauf: 2026-11-22 Lauf 7:47: Autor Fassung 1, Prüfer bestanden (ein Tippfehler direkt behoben), `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006: `email_previews` liefert HTML statt JSON); Vorschau-Link im Bericht für Head of KMI · 2026-11-26 Lauf 7:47: Termin Di 24.11. 7:05 verstrichen ohne „N ja“ – nicht versendet, Entwurf bleibt in Ghost (nichts gelöscht). Neue Ausgabe kommt mit dem Sonntags-Teil 29.11. für Di 01.12. · 2026-11-29 Lauf 7:47: Index/Kennzahlen zeigen: Till hat am Di 24.11. selbst #8 `8-die-ablage-die-fuer-mich-mitdenkt` veröffentlicht und als Mail versendet (23 Empfänger, 16 geöffnet). Dieser Entwurf ist damit überholt; nichts gelöscht.
+- Verlauf: 2026-11-22 Lauf 7:47: Autor Fassung 1, Prüfer bestanden (ein Tippfehler direkt behoben), `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006: `email_previews` liefert HTML statt JSON); Vorschau-Link im Bericht für Head of KMI · 2026-11-26 Lauf 7:47: Termin Di 24.11. 7:05 verstrichen ohne „N ja“ – nicht versendet, Entwurf bleibt in Ghost (nichts gelöscht). Neue Ausgabe kommt mit dem Sonntags-Teil 29.11. für Di 01.12. · 2026-11-29 Lauf 7:47: Index/Kennzahlen zeigen: Till hat am Di 24.11. selbst #8 `8-die-ablage-die-fuer-mich-mitdenkt` veröffentlicht und als Mail versendet (23 Empfänger, 16 geöffnet, 5 Klicker) – Till hat dafür diesen Ghost-Entwurf (gleiche ID) umgeschrieben; Inhalt: ki-ablage-selbstversuch, pwc-mittelstand-ki-controlling, Archiv KI-Sichtbarkeit, Bitkom 50 %. Nichts gelöscht.
 
 ### newsletter-2026-11-17
 - Status: versendet
@@ -492,6 +492,22 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Braucht von Till: Wahl „eigene Nachricht oder in den Status Quo Dezember“; Einschätzung in 2–3 Sätzen
 - Details: entwuerfe/destatis-ki-nutzung-2026/quellen.md
 - Verlauf: 2026-11-26 Scout (Lauf 7:47): vorgeschlagen · Hinweis aus ChatGPT (Eingang 25.11.), am Original geprüft
+
+### pwc-mittelstand-ki-controlling (Beitrag von Till, selbst in Ghost veröffentlicht)
+- Status: veroeffentlicht
+- Live: https://www.kleinmittelki.de/pwc-mittelstand-ki-controlling/
+- Titel: „Drei Viertel nutzen KI, nur jeder Neunte spart damit. Vielleicht liegt der Hebel im Controlling.“
+- Rubrik/Kategorie: Studien & Zahlen · Format: Nachricht
+- Herkunft: von Till am 23.11.2026 selbst in Ghost veröffentlicht; kein Entwurfsordner, keine Freigabe in freigaben.jsonl nötig. Text: redaktion/referenz/pwc-mittelstand-ki-controlling.html
+- Verlauf: 2026-11-29 Social (Sonntags-Lauf): im Board nachgetragen; Paket vorbereitet (entwuerfe/pwc-mittelstand-ki-controlling/social.md: WhatsApp-Status Di 01.12., LinkedIn Do 03.12. mit UTM nach DIS-001, Vorrat rückt: Do 10.12. IAB falls nicht gepostet, Do 17.12. nicht-jedes-problem; Karussell 5 Folien). Social: vorbereitet, wartet auf Till. Nichts gepostet.
+
+### ki-ablage-selbstversuch (Beitrag von Till, selbst in Ghost veröffentlicht)
+- Status: veroeffentlicht
+- Live: https://www.kleinmittelki.de/ki-ablage-selbstversuch/
+- Titel: „Die Ablage, die mitdenkt: Mein KI-Selbstversuch mit dem Papierkram“
+- Rubrik/Kategorie: KI in der Praxis · Format: Praxistest
+- Herkunft: von Till am 23.11.2026 selbst in Ghost veröffentlicht; kein Entwurfsordner, keine Freigabe in freigaben.jsonl nötig. Stand in #8 (24.11.) als Abschnitt 01.
+- Verlauf: 2026-11-29 Lauf 7:47: im Board nachgetragen (Index); kein Social-Paket bisher.
 
 ## Archiv
 
