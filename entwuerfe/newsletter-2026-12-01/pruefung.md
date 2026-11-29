@@ -60,3 +60,13 @@ nur ein Blick auf den geänderten Satz.
 - Überschneidung mit Board-Thema `destatis-ki-nutzung-2026` / `status-quo-dezember-2026` ist im INTERN-Absatz offen
   benannt, samt Alternative (IW-Zahl). Entscheidung liegt bei Till.
 - Keine Tippfehler gefunden; nichts direkt geändert.
+
+---
+
+## Runde 2 – 29.11.2026: BESTANDEN
+
+- Mangel 1 behoben: Im Zahlenblock steht jetzt „Unternehmen mit weniger als 10 Beschäftigten zählen nicht mit,
+  Kleinstbetriebe fehlen also ganz.“ Das deckt sich mit Destatis PM 408 („mit mindestens 10 Beschäftigten“).
+  Im Entwurf kommt „Handwerk“ nicht mehr vor. Der übrige Text des Blocks ist unverändert.
+- `python3 tools/lexical.py` läuft ohne Fehler (18 Knoten, Überschriften 01–03 unverändert).
+- Damit sind alle Punkte der Checkliste ok. Die Hinweise aus Runde 1 (Teamrunde-Formel) bleiben bestehen, blockieren aber nicht.

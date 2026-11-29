@@ -261,6 +261,15 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Braucht von Till: Einschätzung in 2–3 Sätzen; ob er selbst schon Einweisungen gemacht hat (nur dann Ich-Form, sonst INTERN-Vorschlag).
 - Verlauf: 2026-10-25 Ideen (Sonntags-Lauf): vorgeschlagen
 
+### newsletter-2026-12-01
+- Status: newsletter-vorschlag
+- Titel: „#9: Was dein Team mit KI schon macht“ (Fassung 1, Hash 094218e9…)
+- Versand: Dienstag 01.12.2026, 7:05 (erst nach Tills „N ja“, spätestens Mo 30.11. 18:47)
+- Inhalt: 01 Aus dem Archiv: schatten-ki-deine-mitarbeiter-nutzen-ki-vielleicht-langst-weisst-du-wofur (21.09.) · 02 Zahl „33 %“ (Destatis PM 408, 24.11.2026) · 03 Gedanke. Kein Hauptbeitrag freigegeben; bei „A ja“ für ki-recherche-assistent-selbstversuch bis Mo 18:47 kommt „Selbst ausprobiert“ als 01 (INTERN)
+- Vorschau: https://www.kleinmittelki.de/p/9dc5db85-010e-4c05-b3ac-737e03655a5e/ · Ghost-ID 6b0bccbc59cb700001225af2 · Slug 9-was-dein-team-mit-ki-schon-macht
+- Datei: entwuerfe/newsletter-2026-12-01/beitrag.md, Prüfung: pruefung.md
+- Verlauf: 2026-11-29 Lauf 7:47: Autor Fassung 1 (als #9, weil Till #8 am 24.11. selbst versendet hat), Prüfer Runde 1 ein Mangel (unbelegter Halbsatz Handwerk) → korrigiert, Runde 2 bestanden; `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006). Überschneidung mit destatis-ki-nutzung-2026/status-quo-dezember-2026 offen benannt.
+
 ### newsletter-2026-11-24
 - Status: versendet (von Till selbst in Ghost umgeschrieben und am Di 24.11. 7:05 versendet als „#8: Die Ablage, die für mich mitdenkt“, Slug `8-die-ablage-die-fuer-mich-mitdenkt`, dieselbe Ghost-ID 6b0291f5…; ohne Eintrag in freigaben.jsonl – Lauf 29.11. 7:47). Lokale Fassung 1 in beitrag.md ist nicht der versendete Text.
 - Titel: „#8: Was die KI über deinen Betrieb erzählt“ (Fassung 1, Hash 064e59f8…)

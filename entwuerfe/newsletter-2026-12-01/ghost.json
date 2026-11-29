@@ -1,0 +1,14 @@
+{
+  "bilder": {},
+  "id": "6b0bccbc59cb700001225af2",
+  "uuid": "9dc5db85-010e-4c05-b3ac-737e03655a5e",
+  "slug": "9-was-dein-team-mit-ki-schon-macht",
+  "titel": "#9: Was dein Team mit KI schon macht",
+  "status": "draft",
+  "updated_at": "2026-11-29T06:57:01.000Z",
+  "vorschau": "https://www.kleinmittelki.de/p/9dc5db85-010e-4c05-b3ac-737e03655a5e/",
+  "admin": "https://klein-mittel-ki.ghost.io/ghost/#/editor/post/6b0bccbc59cb700001225af2",
+  "entwurf_hash": "094218e9cd4155560b032d8176bebbbe261214c7832624af26215429f2963e8b",
+  "intern_absaetze_entfernt": 1,
+  "testmail_fehler": "Ghost antwortet 200 auf POST email_previews/posts/6b0bccbc59cb700001225af2/ ohne JSON (Content-Type text/html; charset=utf-8): <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQG"
+}

@@ -1,6 +1,6 @@
 {
-  "stand": "2026-11-29T06:51:01+00:00",
-  "anzahl": 42,
+  "stand": "2026-11-29T06:57:23+00:00",
+  "anzahl": 43,
   "beitraege": [
     {
       "id": "6b0291f5b547ca0001413a91",
@@ -1145,6 +1145,38 @@
       ],
       "zahlen": [],
       "woerter": 284
+    },
+    {
+      "id": "6b0bccbc59cb700001225af2",
+      "slug": "9-was-dein-team-mit-ki-schon-macht",
+      "titel": "#9: Was dein Team mit KI schon macht",
+      "status": "draft",
+      "veroeffentlicht": "",
+      "geaendert": "2026-11-29",
+      "kategorie": "",
+      "interne_tags": [
+        "#newsletter",
+        "#zur-freigabe"
+      ],
+      "teaser": "Warum dein Team bei KI oft weiter ist als der Betrieb, eine amtliche Zahl zu kleinen Unternehmen und ein Gedanke.",
+      "url": "https://www.kleinmittelki.de/p/9dc5db85-010e-4c05-b3ac-737e03655a5e/",
+      "zwischenueberschriften": [
+        "01 · Aus dem Archiv: Wenn das Team schneller ist als der Betrieb",
+        "02 · Eine Zahl, genau gelesen",
+        "03 · Ein Gedanke zum Mitnehmen"
+      ],
+      "quellen": [
+        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/",
+        "https://www.kleinmittelki.de/schatten-ki-deine-mitarbeiter-nutzen-ki-vielleicht-langst-weisst-du-wofur/"
+      ],
+      "zahlen": [
+        "02 · Eine Zahl, genau gelesen Destatis · November 2026 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten in Deutschland nutzen 2026 KI, 10 Prozentpunkte mehr als im Vorjahr.",
+        "Bei mittleren Unternehmen mit 50 bis 249 Beschäftigten sind es 49 %, bei großen 73 %."
+      ],
+      "woerter": 435
     },
     {
       "id": "6b00856644c3dd0001dc17be",
