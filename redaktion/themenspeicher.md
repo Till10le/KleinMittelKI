@@ -136,7 +136,7 @@ Ins Board als `vorgeschlagen`: `erste-ki-aufgabe-finden-selbsttest` (Wissens-Puf
   - Leser kann danach: dieselbe Messung mit einer eigenen Aufgabe machen und Prüfzeit mitrechnen. Nur Tills Messwerte, nie geschätzt;
     Grenze offen: n = 2, eine Person, Lerneffekt durch Wiederholung.
   - Braucht von Till: ja/nein, ca. 45 Min., Zeiten, Fazit. Relevanz vorläufig 8/10 (Betroffenheit 2, Handlung 2, Quelle 1, Neuheit 2, Passung 1).
-- [ ] Ergänzung zu „Was KI wirklich kostet“ (Konzeptidee oben, nicht entschieden): als Rechenbeispiel „Was kostet KI einen 15-Personen-Betrieb
+- [ ] (2026-11-29 Ideen: ins Board übernommen als `ki-kosten-erst-pruefen-was-da-ist`; Eintrag bleibt als Material) Ergänzung zu „Was KI wirklich kostet“ (Konzeptidee oben, nicht entschieden): als Rechenbeispiel „Was kostet KI einen 15-Personen-Betrieb
   im Jahr?“ (Wissen / Leitfäden) mit Listenpreisen von den Preisseiten der Anbieter (ChatGPT Business, Claude Team, Microsoft 365 Copilot,
   Gemini in Workspace) plus Einführungszeit. Begründung: Kosten sind im Eurobarometer 578 die meistgenannte Hürde (50 %, gelesen).
   Preisseiten in diesem Lauf **nicht gelesen** (Netz gesperrt); Copilot-Nutzungsabrechnung: Deutschland zum Start ausgenommen (siehe oben).
@@ -190,7 +190,7 @@ bundesnetzagentur.de, mittelstand-digital.de, datenschutzkonferenz-online.de.
   der Selbsttest „Frag eine KI nach deinem eigenen Unternehmen“ (20.09., ohne Quellenangaben im Index). Vorschlag: vor dem nächsten Bewerben (Social-Vorrat,
   Newsletter-Rückblick) Originale erneut lesen, Stand-Zeile ergänzen, Veraltetes markieren statt löschen. In diesem Lauf nicht geprüft (openai.com gesperrt;
   claude.com lesbar, aber nicht gegen den Beitrag abgeglichen). Braucht von Till: nur Ja zum Vorgehen.
-- [ ] Ergänzung zu „Was kostet KI einen 15-Personen-Betrieb im Jahr?“ (Speicher 08.11.): **Claude-Preise am Original gelesen** (https://claude.com/pricing,
+- [ ] (2026-11-29 Ideen: ins Board übernommen als `ki-kosten-erst-pruefen-was-da-ist`) Ergänzung zu „Was kostet KI einen 15-Personen-Betrieb im Jahr?“ (Speicher 08.11.): **Claude-Preise am Original gelesen** (https://claude.com/pricing,
   abgerufen 15.11.2026): Team Standard 20 $/Platz/Monat bei Jahreszahlung, 25 $ bei Monatszahlung; Team Premium 100 $ bzw. 125 $; 2–150 Plätze,
   mindestens 2; Pro 17 $/Monat bei Jahreszahlung (200 $ im Voraus) bzw. 20 $; Max ab 100 $. Währung auf der Seite nur „$“ (vermutlich US-Dollar,
   nicht ausdrücklich), „Prices shown don't include applicable tax“. ChatGPT-, Copilot- und Gemini-Preisseiten weiter **nicht gelesen** (gesperrt).
@@ -242,6 +242,58 @@ Netz in diesem Lauf: lesbar platform.claude.com, claude.com, support.claude.com.
 - Verworfen in diesem Lauf (nicht vorgeschlagen): „Sammelpostfach info@ von KI vorsortieren lassen“ – zu nah an `kundenanfragen-antworten-praxistest`
   (frage-an-till); als Variante dort einbringen, falls Till den Test macht. „Einarbeitung neuer Mitarbeiter mit KI-Wissensbasis“ – Nähe zu „Wenn der Meister in
   Rente geht“ und `ki-vorlagen-fuers-team`. Jede Idee zu Pflichten/Regulierung (Produkthaftung, AI-Act-Folgethemen) – nach Tills Ablehnung vom 20.11. vorerst nicht.
+
+### Ideen-Agent, Sonntags-Lauf 2026-11-29
+
+Monatsrhythmus-Check: Di 01.12. (Woche 1) → `status-quo-dezember-2026` (vorgeschlagen, Destatis-Werte 2026 jetzt im Board `destatis-ki-nutzung-2026`)
+oder `ki-recherche-assistent-selbstversuch` (wartet-auf-till, Review seit 03.11. offen); Rhythmus-Frage seit 25.10. offen. Di 08.12. (Woche 2, Wissen) → **frei**,
+nur `vorgeschlagen`-Kandidaten. Do 03.12. und Do 10.12. frei (Wochenbericht KW 48). Puffer: weiter 0 fertige Wissensartikel (fünfter Lauf in Folge).
+Rubrik-Mix laut Index (24 veröffentlicht ohne Newsletter): Entwicklungen 7, Studien & Zahlen 6, Leitfäden 4, KI in der Praxis 4, Grundlagen 2, Lageberichte 1.
+Hinweis Head of KMI (CON-004): zeitlose Leitfäden zu Fragen, die Geschäftsführer googeln (Kosten, Datenschutz, Pflichten). Pflichten nach Tills NEIN vom 20.11.
+weiter nur mit konkreter Handlung; Datenschutz steht schon als `kundendaten-in-ki-datenschutz` (unten, 25.10.) im Speicher. Deshalb diesmal Kosten und „richtig fragen“.
+Netz in diesem Lauf offen: openai.com, help.openai.com, claude.com, platform.claude.com, learn.microsoft.com, workspace.google.com, digital-strategy.ec.europa.eu,
+datenschutzkonferenz-online.de erreichbar; microsoft.com (Preisseiten) blockiert die Abfrage.
+Ins Board als `vorgeschlagen`: `ki-kosten-erst-pruefen-was-da-ist`, `gute-ki-anfrage-vorher-nachher`.
+
+- [ ] **ki-kosten-erst-pruefen-was-da-ist** – im Board (Details dort). Übernimmt die Idee „Was kostet KI einen 15-Personen-Betrieb im Jahr?“ (08.11./15.11.).
+- [ ] **gute-ki-anfrage-vorher-nachher** – im Board (Details dort).
+- [ ] **arbeitsanweisung-uebersetzen-praxistest** – „Arbeitsanweisung auf Polnisch, Rumänisch, Türkisch: Woran merke ich, ob die KI richtig übersetzt, wenn ich die Sprache nicht kann?“
+  - Rubrik/Format: Praxistests / KI in der Praxis, Praxistest (700–1.200 Wörter).
+  - Für wen: Inhaber, Meister und Schichtleiter in Produktion, Bau, Reinigung und Pflege mit 20–150 Beschäftigten, deren Leute nicht alle gut Deutsch lesen,
+    und die Aushänge, Einweisungen oder Urlaubsregeln übersetzen lassen wollen, ohne die Zielsprache selbst zu können.
+  - Testaufbau (unter einer Stunde): Redaktion schreibt einen fiktiven, harmlosen Aushang (z. B. „Neue Regel für Urlaubsanträge und Krankmeldung“, ca. 150 Wörter,
+    mit zwei Fristen, einer Telefonnummer, einer Ausnahme) und eine Soll-Liste. Till lässt ihn in ChatGPT oder Claude in zwei Sprachen übersetzen (ca. 10 Min.), dann
+    in einem **neuen** Chat zurück ins Deutsche (ca. 10 Min.) und vergleicht mit der Soll-Liste: Fristen, Zahlen, Ausnahme, Ton (ca. 20 Min.). Zählbogen: verlorene oder
+    veränderte Angaben je Sprache. Grenze offen: Rückübersetzung findet nicht jeden Fehler; wer jemanden mit der Muttersprache im Betrieb hat, lässt gegenlesen.
+    Keine Sicherheits- oder Gefahrstoffanweisungen (dort nie ungeprüft) – das als Regel in den Beitrag.
+  - Leser kann danach: Rückübersetzung als 5-Minuten-Probe nutzen und entscheiden, welche Texte zusätzlich ein Muttersprachler liest.
+  - Abgrenzung: `arbeitsanweisung-aus-stichpunkten-praxistest` (Speicher 22.11., Inhalt ergänzen) – hier Übersetzung eines fertigen Textes; die beiden könnten eine
+    Folge werden. Prüf-Leitfaden (allgemein). Keine externe Quelle nötig.
+  - Braucht von Till: Ja/Nein, ca. 40 Min., Zählbogen, 2–3 Sätze Fazit. Relevanz vorläufig 8/10 (Betroffenheit 2, Handlung 2, Quelle 1, Neuheit 2, Passung 1 – Praxistest-Vorrat
+    groß und höchstens ein „Selbst ausprobiert“ pro Woche, deshalb nicht ins Board).
+- [ ] **update-ai-act-beitrag-nach-2-dezember** – Update-Vorschlag für „Muss ich KI-Bilder jetzt kennzeichnen?“ (03.10.2026), kein neuer Beitrag. Konkretisiert den Nebenbefund vom 25.10.
+  - Gelesen 29.11.2026: EU-Kommission, FAQ „Transparency obligations under Article 50 AI Act“ (https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act):
+    Art. 50 gilt ab 02.08.2026; eine begrenzte Übergangsfrist gibt es nur für KI-Systeme, die vor dem 02.08.2026 auf den Markt kamen, und nur für die Markierungs-
+    und Erkennungspflicht der **Anbieter** (Art. 50 Abs. 2) – diese gilt für sie ab **02.12.2026**. Vor dem 02.08.2026 erzeugte Inhalte müssen nicht nachträglich
+    gekennzeichnet werden. Amtsblatt-Wortlaut nicht gelesen (laut Wochenbericht KW 48 macht das der Scout am Do 03.12.).
+  - Vorschlag: ab Do 03.12. den Beitrag lesen; steht „Übergangsfrist“ im Präsens, Stand-Zeile „Stand: Dezember 2026 – die Übergangsfrist für Anbieter ist am 02.12.2026
+    abgelaufen“ ergänzen, nichts löschen. Für Betriebe als Nutzer ändert sich laut FAQ nichts an ihren eigenen Pflichten – das als Satz für den Newsletter, falls Till will.
+  - Braucht von Till: Ja zur Änderung am veröffentlichten Beitrag (Freigabe-Pflicht).
+- [ ] **ki-texte-bilder-wem-gehoert-das** – „Gehört mir, was die KI schreibt? Was du mit KI-Texten und -Bildern auf Website, Flyer und Fahrzeug darfst“
+  - Rubrik/Format: Wissen / Leitfäden, Variante „Rechtslage einfach erklärt“ (Vorbild AI-Act-Beitrag), mit Prüfliste „Bevor es gedruckt wird“.
+  - Für wen: Inhaber und wer im Betrieb (5–50 Beschäftigte) Werbung macht – Handwerk, Gastronomie, Dienstleister –, die Logo-Entwürfe, Flyer, Fahrzeugbeschriftung
+    oder Website-Texte mit KI erstellen. Häufig gegoogelte Frage (CON-004).
+  - Handlung (Lehre aus Tills NEIN 20.11.): vor dem Druck drei Fragen prüfen (Ähnelt es einer fremden Marke oder Figur? Steht ein echter Mensch drauf? Brauche ich
+    Exklusivität, z. B. fürs Logo?) – kein reiner Rechtsüberblick.
+  - **Keine Quelle in diesem Lauf gelesen.** Vor einem Vorschlag lesen: Urheberrechtsgesetz §2 (gesetze-im-internet.de), Nutzungsbedingungen zu Ausgaben bei OpenAI und
+    Anthropic, ggf. deutsches Urteil zu KI-Erzeugnissen – nur, wenn am Original gefunden. Nichts aus Erinnerung übernehmen. Bildrechte-Erfahrung aus dem Prüf-Leitfaden
+    (Tills „Tiger“-Foto, 25.10.) zeigt, dass das Thema real ist – aber nur erwähnen, wenn Till es will.
+  - Braucht von Till: ob er Rechtsthemen dieser Art nach dem 20.11. überhaupt will; Einschätzung. Relevanz vorläufig 6/10 (Quelle 0, Passung 1) → erst nach Quellenlesen erneut bewerten.
+- Ergänzung zu **kundendaten-in-ki-datenschutz** (25.10.): Die OpenAI-Preisseite nennt für ChatGPT Business „Standardmäßig kein Training mit deinen Geschäftsdaten“
+  (Herstellerangabe, gelesen 29.11.2026); datenschutzkonferenz-online.de ist wieder erreichbar → DSK-Orientierungshilfe im Volltext lesen, dann vorschlagen (Datenschutz = CON-004).
+- Verworfen in diesem Lauf (nicht vorgeschlagen): „Copilot oder ChatGPT, wenn wir schon Microsoft 365 haben?“ als eigener Beitrag – Produktvergleich nah an Tills NEIN vom 12.10.,
+  der nützliche Kern („erst prüfen, was enthalten ist“) steckt in `ki-kosten-erst-pruefen-was-da-ist`. „Mit eigenen Dokumenten arbeiten (Wissensbasis)“ – Nähe zu
+  `ki-vorlagen-fuers-team` und `ki-gedaechtnis-kontext-training`. „KI-Richtlinie fürs Team“ – schon am 15.11. als Dublette verworfen.
 
 ## Erledigt
 
