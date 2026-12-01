@@ -1,10 +1,12 @@
 # Blog-Index
 
-Stand: 2026-11-29T06:57:23+00:00 · 43 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
+Stand: 2026-12-01T06:48:56+00:00 · 44 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
 
 | Datum | Status | Kategorie | Titel | Quellen | Zahlen |
 |---|---|---|---|---|---|
-| 2026-11-24 | published |  | [#8: Die Ablage, die für mich mitdenkt](https://www.kleinmittelki.de/8-die-ablage-die-fuer-mich-mitdenkt/) | 1 | 8 |
+| 2026-12-01 | sent |  | [#9: Was dein Team mit KI schon macht](https://www.kleinmittelki.de/email/9dc5db85-010e-4c05-b3ac-737e03655a5e/) | 1 | 4 |
+| 2026-11-30 | published | Studien & Zahlen | [Mehr als jeder vierte KI-Nutzer hat mehr Arbeit. Vielleicht misst der Betrieb die falsche Zeit.](https://www.kleinmittelki.de/iu-studie-ki-mehrarbeit/) | 1 | 4 |
+| 2026-11-24 | sent |  | [#8: Die Ablage, die für mich mitdenkt](https://www.kleinmittelki.de/email/78be8b3b-1acd-46b1-9ddf-4f2807ff76fe/) | 1 | 8 |
 | 2026-11-23 | published | KI in der Praxis | [Die Ablage, die mitdenkt: Mein KI-Selbstversuch mit dem Papierkram](https://www.kleinmittelki.de/ki-ablage-selbstversuch/) | 1 | 5 |
 | 2026-11-23 | published | Studien & Zahlen | [Drei Viertel nutzen KI, nur jeder Neunte spart damit. Vielleicht liegt der Hebel im Controlling.](https://www.kleinmittelki.de/pwc-mittelstand-ki-controlling/) | 2 | 7 |
 | 2026-11-17 | sent |  | [#7: Welches KI-Modell für welche Aufgabe?](https://www.kleinmittelki.de/email/c9e4f758-1e91-4da5-b7fa-de164d2a749e/) | 1 | 0 |
@@ -37,7 +39,6 @@ Stand: 2026-11-29T06:57:23+00:00 · 43 Beiträge (automatisch aus Ghost, nicht v
 | 2026-09-18 | published | Studien & Zahlen | [Mehr Umsatz durch KI? Was eine neue KfW-Studie zeigt.](https://www.kleinmittelki.de/kfw-studie-ki-unternehmenserfolg/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Werbung direkt in ChatGPT: Entsteht hier ein neuer Kanal für Unternehmen?](https://www.kleinmittelki.de/werbung-chatgpt-sponsored-agents/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Mit KI Unternehmenszahlen auswerten – ohne selbst ein Dashboard zu bauen?](https://www.kleinmittelki.de/ki-unternehmenszahlen-data-agent/) | 1 | 0 |
-| – | draft |  | [#9: Was dein Team mit KI schon macht](https://www.kleinmittelki.de/p/9dc5db85-010e-4c05-b3ac-737e03655a5e/) | 1 | 2 |
 | – | draft | Leitfäden | [Software gilt ab 9. Dezember als Produkt: Was die neue Produkthaftung für deinen Betrieb heißt](https://www.kleinmittelki.de/p/2f923142-bc28-4375-925a-a2465525f725/) | 6 | 3 |
 | – | draft | KI in der Praxis | [Preisrunde mit KI: 59 Artikel, 15 neue Preise und drei Regeln, die niemand bestellt hatte](https://www.kleinmittelki.de/p/54bba5a7-5ac2-4a5b-abd9-3c4de2957f35/) | 0 | 12 |
 | – | draft | KI in der Praxis | [Mein KI-Rechercheassistent: Die KI sucht. Ich entscheide.](https://www.kleinmittelki.de/p/7ef917e2-ee8b-4cc9-b6e7-8e5a18f6a8da/) | 3 | 0 |

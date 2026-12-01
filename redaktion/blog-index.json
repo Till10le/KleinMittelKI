@@ -1,20 +1,90 @@
 {
-  "stand": "2026-11-29T06:57:23+00:00",
-  "anzahl": 43,
+  "stand": "2026-12-01T06:48:56+00:00",
+  "anzahl": 44,
   "beitraege": [
+    {
+      "id": "6b0bccbc59cb700001225af2",
+      "slug": "9-was-dein-team-mit-ki-schon-macht",
+      "titel": "#9: Was dein Team mit KI schon macht",
+      "status": "sent",
+      "veroeffentlicht": "2026-12-01",
+      "geaendert": "2026-12-01",
+      "kategorie": "",
+      "interne_tags": [
+        "#newsletter"
+      ],
+      "teaser": "Warum KI für jeden vierten Nutzer Mehrarbeit bedeutet, was dein Team schon mit KI macht und eine amtliche Zahl zu kleinen Unternehmen.",
+      "url": "https://www.kleinmittelki.de/email/9dc5db85-010e-4c05-b3ac-737e03655a5e/",
+      "zwischenueberschriften": [
+        "01 · Neu im Blog: Mehr als jeder vierte KI-Nutzer hat mehr Arbeit",
+        "02 · Aus dem Archiv: Wenn das Team schneller ist als der Betrieb",
+        "03 · Eine Zahl, genau gelesen",
+        "04 · Ein Gedanke zum Mitnehmen"
+      ],
+      "quellen": [
+        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/",
+        "https://www.kleinmittelki.de/iu-studie-ki-mehrarbeit/",
+        "https://www.kleinmittelki.de/ki-ablage-selbstversuch/",
+        "https://www.kleinmittelki.de/schatten-ki-deine-mitarbeiter-nutzen-ki-vielleicht-langst-weisst-du-wofur/"
+      ],
+      "zahlen": [
+        "Eine Umfrage der IU Internationalen Hochschule unter 2.000 Beschäftigten zeigt jetzt die Sicht der Mitarbeitenden: 27,9 Prozent der KI-Nutzer sagen, ihre Arbeitsbelastung sei gestiegen, 21,6 Prozent sehen ihre Produktivität gesunken.",
+        "Zugleich sagen 72,4 Prozent, KI-Tools verstärkten ihre Fähigkeiten.",
+        "03 · Eine Zahl, genau gelesen Destatis · November 2026 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten in Deutschland nutzen 2026 KI, 10 Prozentpunkte mehr als im Vorjahr.",
+        "Bei mittleren Unternehmen mit 50 bis 249 Beschäftigten sind es 49 %, bei großen 73 %."
+      ],
+      "woerter": 657
+    },
+    {
+      "id": "6b0dcad73ca55c00018c58e5",
+      "slug": "iu-studie-ki-mehrarbeit",
+      "titel": "Mehr als jeder vierte KI-Nutzer hat mehr Arbeit. Vielleicht misst der Betrieb die falsche Zeit.",
+      "status": "published",
+      "veroeffentlicht": "2026-11-30",
+      "geaendert": "2026-11-30",
+      "kategorie": "Studien & Zahlen",
+      "interne_tags": [
+        "#empfehlung"
+      ],
+      "teaser": "Eine IU-Umfrage unter 2.000 Beschäftigten zeigt: Mehr als jeder vierte KI-Nutzer erlebt seitdem mehr Arbeit. Wer nur das schnelle Ergebnis misst, übersieht die Nacharbeit.",
+      "url": "https://www.kleinmittelki.de/iu-studie-ki-mehrarbeit/",
+      "zwischenueberschriften": [
+        "Was ist passiert?",
+        "Meine Einordnung",
+        "Was bedeutet das für den Mittelstand?",
+        "Ein Gedanke zum Mitnehmen",
+        "Zum Originalartikel"
+      ],
+      "quellen": [
+        "https://www.iu.de/forschung/studien/ki-und-arbeitswelt/ki-transformation/"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/ki-ergebnisse-pruefen-leitfaden/"
+      ],
+      "zahlen": [
+        "Unter denen, die KI-Tools im Job nutzen, sagen 27,9 Prozent, ihre Arbeitsbelastung sei seitdem gestiegen.",
+        "21,6 Prozent erleben ihre Produktivität als gesunken.",
+        "Zugleich stimmen 72,4 Prozent der KI-Nutzer der Aussage zu, KI-Tools verstärkten ihre eigenen Fähigkeiten.",
+        "Und von allen Befragten haben 43,9 Prozent im vergangenen Jahr keine Arbeitszeit für KI-Weiterbildung genutzt."
+      ],
+      "woerter": 319
+    },
     {
       "id": "6b0291f5b547ca0001413a91",
       "slug": "8-die-ablage-die-fuer-mich-mitdenkt",
       "titel": "#8: Die Ablage, die für mich mitdenkt",
-      "status": "published",
+      "status": "sent",
       "veroeffentlicht": "2026-11-24",
-      "geaendert": "2026-11-24",
+      "geaendert": "2026-11-30",
       "kategorie": "",
       "interne_tags": [
         "#newsletter"
       ],
       "teaser": "Eine KI-Ablage, die für mich mitdenkt, warum kaum ein Mittelständler mit KI spart, was eine KI über deinen Betrieb erzählt, eine Zahl und ein Gedanke.",
-      "url": "https://www.kleinmittelki.de/8-die-ablage-die-fuer-mich-mitdenkt/",
+      "url": "https://www.kleinmittelki.de/email/78be8b3b-1acd-46b1-9ddf-4f2807ff76fe/",
       "zwischenueberschriften": [
         "01 · Praxistest: Die Ablage, die mitdenkt",
         "02 · Aktuell eingeordnet: Drei Viertel nutzen KI, nur jeder Neunte spart damit",
@@ -1145,38 +1215,6 @@
       ],
       "zahlen": [],
       "woerter": 284
-    },
-    {
-      "id": "6b0bccbc59cb700001225af2",
-      "slug": "9-was-dein-team-mit-ki-schon-macht",
-      "titel": "#9: Was dein Team mit KI schon macht",
-      "status": "draft",
-      "veroeffentlicht": "",
-      "geaendert": "2026-11-29",
-      "kategorie": "",
-      "interne_tags": [
-        "#newsletter",
-        "#zur-freigabe"
-      ],
-      "teaser": "Warum dein Team bei KI oft weiter ist als der Betrieb, eine amtliche Zahl zu kleinen Unternehmen und ein Gedanke.",
-      "url": "https://www.kleinmittelki.de/p/9dc5db85-010e-4c05-b3ac-737e03655a5e/",
-      "zwischenueberschriften": [
-        "01 · Aus dem Archiv: Wenn das Team schneller ist als der Betrieb",
-        "02 · Eine Zahl, genau gelesen",
-        "03 · Ein Gedanke zum Mitnehmen"
-      ],
-      "quellen": [
-        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
-      ],
-      "interne_links": [
-        "https://www.kleinmittelki.de/",
-        "https://www.kleinmittelki.de/schatten-ki-deine-mitarbeiter-nutzen-ki-vielleicht-langst-weisst-du-wofur/"
-      ],
-      "zahlen": [
-        "02 · Eine Zahl, genau gelesen Destatis · November 2026 33 % der kleinen Unternehmen mit 10 bis 49 Beschäftigten in Deutschland nutzen 2026 KI, 10 Prozentpunkte mehr als im Vorjahr.",
-        "Bei mittleren Unternehmen mit 50 bis 249 Beschäftigten sind es 49 %, bei großen 73 %."
-      ],
-      "woerter": 435
     },
     {
       "id": "6b00856644c3dd0001dc17be",
