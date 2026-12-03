@@ -537,6 +537,22 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Von dir hilfreich: deine Lieblings-Anfrage, die bei dir gut funktioniert (wörtlich, gern anonymisiert).
 - Verlauf: 2026-11-29 Lauf 7:47: Ideen-Agent: vorgeschlagen
 
+### iw-ki-gratis-tools-kleine-betriebe
+- Status: vorgeschlagen
+- Titel (Arbeitstitel): „Jeder zweite kleine Betrieb mit KI nutzt nur Gratis-Tools. Reicht das?“
+- Rubrik/Kategorie: Aktuell / Studien & Zahlen
+- Format: Nachricht (Gelesen & eingeordnet), Kennzahl-Grafik „52 % vs. 29 %“ (nur Gratis-Tools, kleine vs. mittlere KI-Nutzer 2026)
+- Quelle: IW Köln, Kurzbericht Nr. 86/2026 „KI in Unternehmen: Breit genutzt, aber oft nur mit Gratis-Tools“ (01.12.2026), https://www.iwkoeln.de/studien/barbara-engels-marc-scheufen-ki-in-unternehmen-breit-genutzt-aber-oft-nur-mit-gratis-tools.html – Seite und PDF (3 S.) selbst gelesen
+- Worum es geht: Laut IW-Zukunftspanel (1.141 Unternehmen aus Industrie und industrienahen Dienstleistungen, Juni–August 2026) nutzen 59,8 % der Unternehmen unter 50 Beschäftigten KI (2024: 35,6 %). Von den KI-nutzenden kleinen Unternehmen setzen 52,0 % ausschließlich auf kostenfreie Tools, bei mittleren (50–249) nur noch 29,0 % (2024: 43,3 %). Große ziehen mit gekauften und eigenen Lösungen davon.
+- Warum für KMU: Trifft Inhaber und Geschäftsführer von Betrieben mit 5–49 Beschäftigten, in denen KI über private Gratis-Konten läuft. Das IW nennt zwei Folgen: Kunden-, Personaldaten und Geschäftsgeheimnisse landen in Privatkunden-Tarifen (Training oft voreingestellt, Auftragsverarbeitungsvertrag meist nur im Business-Tarif), und ohne Verwaltung und Schnittstellen bleibt es bei Einzelaufgaben. Einschränkung offen: Selbstauskunft, „kostenfrei“ haben die Befragten selbst eingeordnet; kein Handwerk, keine Gesamtwirtschaft; „kostenlos“ heißt nicht automatisch unsicher (z. B. Copilot Chat im vorhandenen Microsoft-365-Abo zählt laut IW als Ausnahme); Nutzenaussage ist Einschätzung des IW, keine Messung.
+- Unsere Idee: „Jeder zweite kleine Betrieb mit KI nutzt nur Gratis-Tools. Reicht das?“ – nicht „Gratis ist schlecht“, sondern die drei Fragen des IW als Prüfung für den eigenen Betrieb: Welche Daten dürfen in welches Werkzeug? Lohnt sich die Aufgabe so? Wovon machen wir uns abhängig? Verlinkt Schatten-KI (21.09., gleiche Forschergruppe, andere Erhebung) und Modellwahl (13.11.).
+- Abgrenzung/Dublettencheck: Index (44 Einträge, Stand 03.12.2026), Board, Themenspeicher – kein Beitrag zu kostenlos vs. bezahlt. Schatten-KI (21.09.) misst Beschäftigte, die nicht bereitgestellte Tools nutzen; hier geht es um die Entscheidung des Betriebs. Nah an `ki-kosten-erst-pruefen-was-da-ist` (Board, Leitfaden „erst nachsehen, was du schon bezahlst“): die IW-Zahl ist der natürliche Aufhänger dafür – entweder Nachricht zuerst und der Leitfaden folgt mit Verlinkung, oder die Zahl kommt als Einstieg in den Leitfaden. Speicher `kostenlose-ki-hilfe-fuer-betriebe` (Anlaufstellen) passt zum IW-Fazit (Mittelstand-Digital, Kammern) – nur verlinken.
+- Relevanz: 8/10 (Betroffenheit 2, Handlung 2, Quelle 2, Neuheit 1, Passung 1) – Neuheit 1: Verbreitungszahlen gab es schon oft, neu ist nur die Bezugsfrage Gratis/gekauft/eigen; Passung 1: sechste Studie seit September, ZEW und Destatis liegen schon auf dem Board.
+- Braucht von Till: Einschätzung in 2–3 Sätzen (Sieht er in Betrieben Gratis-Konten für Geschäftliches? Würde er kleinen Betrieben zum Business-Tarif raten oder erst zum vorhandenen Abo?) – sonst INTERN-Vorschlag
+- Von dir hilfreich: Wahl „eigene Nachricht“ oder „als Aufhänger in den Kosten-Leitfaden `ki-kosten-erst-pruefen-was-da-ist`“.
+- Details: entwuerfe/iw-ki-gratis-tools-kleine-betriebe/quellen.md
+- Verlauf: 2026-12-03 Scout (Lauf 7:47): vorgeschlagen · Hinweis aus ChatGPT (Eingang 02.12.), am Original geprüft – Angaben der Mail stimmen (52 % / 29 %, 1.141 Unternehmen, Juni–August 2026)
+
 ### pwc-mittelstand-ki-controlling (Beitrag von Till, selbst in Ghost veröffentlicht)
 - Status: veroeffentlicht
 - Live: https://www.kleinmittelki.de/pwc-mittelstand-ki-controlling/

@@ -41,6 +41,6 @@ Wer etwas einträgt oder verschiebt, pflegt diese Tabelle. Status: `eingeplant` 
 | Di 24.11. 7:00 | – kein Hauptbeitrag. pwc-mittelstand-ki-controlling hat Till selbst am Mo 23.11. in Ghost veröffentlicht (Index); preisrunde-mit-ki-praxistest bleibt Entwurf. eu-produkthaftung-software-ki von Till abgelehnt (Chat 20.11. 19:06: „0,0 Mehrwert für KMUs“), bleibt nur Entwurf. Newsletter #8 ohne „N ja“ | leer geblieben; Redaktions-Entwurf #8 nicht versendet (keine Freigabe; Lauf 26.11. 7:47) · **Korrektur Lauf 29.11. 7:47:** Till hat am 24.11. selbst #8 „Die Ablage, die für mich mitdenkt“ versendet (23 Empfänger) und am 23.11. `ki-ablage-selbstversuch` veröffentlicht – beides außerhalb der Redaktion |
 | Do 26.11. 7:00 | – | leer geblieben (kein Kandidat; Lauf 26.11. 7:47) |
 | Di 01.12. 7:00 | Newsletter #9 (7:05), von Till selbst überarbeitet und versendet; kein Hauptbeitrag der Redaktion. iu-studie-ki-mehrarbeit hat Till selbst am So 30.11. 20:16 veröffentlicht (zählt für KW 49). ki-recherche-assistent-selbstversuch bleibt Kandidat ohne Freigabe | Newsletter versendet 7:05 (Index, Lauf 01.12. 7:47) |
-| Do 03.12. 7:00 | – | frei |
+| Do 03.12. 7:00 | – | leer geblieben (kein Kandidat; Lauf 03.12. 7:47) |
 | Di 08.12. 7:00 | Kandidat: ki-recherche-assistent-selbstversuch (Review mit Till offen seit 03.11.) + Newsletter #10 (7:05) | wartet-auf-till |
 | Do 10.12. 7:00 | – | frei |
