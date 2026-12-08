@@ -1,7 +1,81 @@
 {
-  "stand": "2026-12-03T06:52:07+00:00",
-  "anzahl": 44,
+  "stand": "2026-12-08T06:48:45+00:00",
+  "anzahl": 47,
   "beitraege": [
+    {
+      "id": "6b1709c759b925000133b2f5",
+      "slug": "10-was-chatgpt-uber-deinen-betrieb-sagt",
+      "titel": "#10: Was ChatGPT über deinen Betrieb sagt",
+      "status": "sent",
+      "veroeffentlicht": "2026-12-08",
+      "geaendert": "2026-12-08",
+      "kategorie": "",
+      "interne_tags": [
+        "#newsletter"
+      ],
+      "teaser": "Was das neue Unternehmensprofil in ChatGPT für deinen Betrieb bedeutet, warum Werbung in ChatGPT dazugehört und eine Zahl zur täglichen KI-Nutzung.",
+      "url": "https://www.kleinmittelki.de/email/f54ca667-4fb2-4b73-9666-133008a93217/",
+      "zwischenueberschriften": [
+        "01 · Neu im Blog: ChatGPT empfiehlt Betriebe – auch deinen?",
+        "02 · Aus dem Archiv: Werbung direkt in ChatGPT",
+        "03 · Eine Zahl, genau gelesen",
+        "04 · Ein Gedanke zum Mitnehmen"
+      ],
+      "quellen": [
+        "https://yougov.com/de-de/artikel/55144-ki-assistenten-etablieren-sich-als-zweithaufigste-informationsquelle-in-deutschland-suchmaschinen-weiterhin-fuhrend"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/",
+        "https://www.kleinmittelki.de/chatgpt-empfiehlt-betriebe-auch-deinen-was-du-jetzt-prufen-solltest/",
+        "https://www.kleinmittelki.de/werbung-chatgpt-sponsored-agents/"
+      ],
+      "zahlen": [
+        "Till Zehnle 03 · Eine Zahl, genau gelesen YouGov · Juli 2026 31 % der deutschen Online-Nutzer starten mindestens einmal am Tag eine neue Anfrage mit einem KI-Assistenten.",
+        "Bei der Generation Z sind es 56 Prozent.",
+        "Und das Vertrauen hinkt hinterher: Nur 36 Prozent der Online-Nutzer vertrauen den Antworten von KI-Assistenten, Suchmaschinen kommen auf 72 Prozent."
+      ],
+      "woerter": 508
+    },
+    {
+      "id": "6b165c2dfd311e0001837292",
+      "slug": "chatgpt-empfiehlt-betriebe-auch-deinen-was-du-jetzt-prufen-solltest",
+      "titel": "ChatGPT empfiehlt Betriebe – auch deinen? Was du jetzt prüfen solltest",
+      "status": "published",
+      "veroeffentlicht": "2026-12-07",
+      "geaendert": "2026-12-07",
+      "kategorie": "Leitfäden",
+      "interne_tags": [
+        "#wissen"
+      ],
+      "teaser": "ChatGPT nennt Betriebe schon heute, auch ohne eigenes Profil. Was das neue Unternehmensprofil in Deutschland kann und was du selbst in der Hand hast.",
+      "url": "https://www.kleinmittelki.de/chatgpt-empfiehlt-betriebe-auch-deinen-was-du-jetzt-prufen-solltest/",
+      "zwischenueberschriften": [
+        "Das Wichtigste in Kürze",
+        "Warum das für deinen Betrieb wichtig ist",
+        "Erster Schritt: Prüf, was ChatGPT über dich sagt",
+        "Vier Stellschrauben, die du selbst in der Hand hast",
+        "Neu: das Unternehmensprofil in ChatGPT",
+        "Bringt ein Profil mehr Empfehlungen?",
+        "Meine Einordnung",
+        "Ein Gedanke zum Mitnehmen",
+        "Quellen"
+      ],
+      "quellen": [
+        "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt",
+        "https://ibi.de/aktuelle-meldungen/ki-bei-der-produktsuche-vom-ausprobieren-zum-praktischen-werkzeug",
+        "https://openai.com/index/introducing-businesses-chatgpt/"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/frag-eine-ki-nach-deinem-eigenen-unternehmen-ein-selbsttest-in-20-minuten/"
+      ],
+      "zahlen": [
+        "2025 26,1 % März 2026 32,0 % Sep.",
+        "2026 41,0 % +14,9 Prozentpunkte in einem Jahr · Basis: KI-Nutzer, nicht die Gesamtbevölkerung · Quelle: ibi research, 2026 Die Zahlen beziehen sich auf KI-Nutzer, nicht auf die gesamte Bevölkerung."
+      ],
+      "woerter": 1527
+    },
     {
       "id": "6b0bccbc59cb700001225af2",
       "slug": "9-was-dein-team-mit-ki-schon-macht",
@@ -1215,6 +1289,70 @@
       ],
       "zahlen": [],
       "woerter": 284
+    },
+    {
+      "id": "6b171d3d59b925000133b2fe",
+      "slug": "ki-lokal-nutzen-open-weight-modelle",
+      "titel": "Eigene KI statt ChatGPT: Wann sich offene KI-Modelle für deinen Betrieb lohnen",
+      "status": "draft",
+      "veroeffentlicht": "",
+      "geaendert": "2026-12-07",
+      "kategorie": "Grundlagen",
+      "interne_tags": [
+        "#wissen",
+        "#zur-freigabe"
+      ],
+      "teaser": "Offene KI-Modelle laufen auf eigener Hardware oder in deutschen Rechenzentren. Was eine lokale KI wirklich kann und welcher Weg zu deinem Betrieb passt.",
+      "url": "https://www.kleinmittelki.de/p/2a347d4a-dce0-493c-9645-a1c734f64868/",
+      "zwischenueberschriften": [
+        "Was Open Weights sind",
+        "Was eine KI auf dem eigenen Rechner kann und was nicht",
+        "Drei Wege, ein offenes Modell zu nutzen",
+        "Reicht mein Rechner?",
+        "Welches Modell, welche Lizenz?",
+        "Wofür sich ein erster Versuch eignet",
+        "Was kostet eine eigene KI?",
+        "So machst du den ersten Offline-Test",
+        "Worauf du vor dem Einsatz achtest",
+        "Was das für den Mittelstand bedeutet",
+        "Ein Gedanke zum Mitnehmen",
+        "Quellen"
+      ],
+      "quellen": [
+        "https://ai-act-service-desk.ec.europa.eu/de/ai-act/article-4",
+        "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-does-ai-act-apply-general-purpose-ai-models-released-open-source",
+        "https://cloud.ionos.de/managed/ai-model-hub",
+        "https://deepmind.google/models/gemma/gemma-4/",
+        "https://docs.mistral.ai/models/model-cards/ministral-3-8b-25-12",
+        "https://gemma.ai/models/gemma-4/model-card/",
+        "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+        "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+        "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "https://lmstudio.ai/blog/free-for-work",
+        "https://lmstudio.ai/docs/app/offline",
+        "https://mistral.ai/news/mistral-large-4-oss/",
+        "https://openai.com/index/introducing-gpt-oss/",
+        "https://opensource.org/ai/open-source-ai-definition",
+        "https://stackit.com/en/products/data-ai/stackit-ai-model-serving",
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/2025/20250627-BlnBDI-PM-DeepSeek.pdf",
+        "https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf",
+        "https://www.frankfurt-main.ihk.de/recht/uebersicht-alle-rechtsthemen/digitalisierung2/neue-ki-omnibus-verordnung-eu-2026-1744-7137020"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/chatgpt-claude-gemini-ki-modelle-erklaert/",
+        "https://www.kleinmittelki.de/ki-ergebnisse-pruefen-leitfaden/"
+      ],
+      "zahlen": [
+        "20B bedeutet rund 20 Milliarden, man spricht von Parametern.",
+        "Auf einen guten Bürorechner passen Modelle bis etwa 20 oder 30 Milliarden Parameter.",
+        "Bei IONOS kostet gpt-oss-120b 0,15 Euro pro Million Tokens für die Eingabe und 0,65 Euro für die Antwort.",
+        "Amazon, Meta und Mistral verlangen zum Beispiel eine gesonderte Vereinbarung von Firmen, die das Modell als Dienst an Dritte verkaufen, bei Amazon und Meta ab 20 Millionen US-Dollar Umsatz."
+      ],
+      "woerter": 1965
     },
     {
       "id": "6b00856644c3dd0001dc17be",
