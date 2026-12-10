@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>
+@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}
+@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#111;--lime:#D7FF00;--green:#245A43;--cream:#FBF7EF;--grey:#45453F}
+body{width:800px;height:500px;background:#F4F4EF;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased;position:relative;overflow:hidden}
+.kicker{position:absolute;left:45px;top:58px;font:600 11px/1 "Instrument";letter-spacing:2.6px;text-transform:uppercase}
+.fuss{position:absolute;left:45px;right:45px;bottom:30px;border-top:1.5px solid var(--ink);padding-top:18px;display:flex;justify-content:space-between;align-items:center}
+.fuss img{height:22px;margin:-5px 0 -5px -6px}
+.fuss span{font:600 10px/1 "Instrument";letter-spacing:2.4px;text-transform:uppercase;color:var(--grey)}
+/* Plakat */
+.card{position:absolute;left:120px;top:92px;width:236px;height:296px;background:var(--cream);outline:1.5px solid #E2E2DE;overflow:hidden}
+.brand{position:absolute;left:20px;top:18px;color:var(--green)}
+.brand small{display:block;font:600 8px/1 "Instrument";letter-spacing:2px;opacity:.75;margin-bottom:3px}
+.brand strong{font:800 16px/1 "Schibsted"}
+.hl{position:absolute;left:20px;top:58px;font:700 25px/1.02 "Schibsted";letter-spacing:-.4px}
+.prod{position:absolute;left:50%;top:122px;transform:translateX(-50%);width:140px}
+.band{position:absolute;left:0;right:0;bottom:0;height:80px;background:var(--green);color:#fff;padding:11px 20px}
+.band small{font:500 10.5px/1 "Instrument";opacity:.85}
+.preis{display:flex;align-items:baseline;gap:12px;margin-top:8px}
+.alt{font:600 15px/1 "Instrument";opacity:.7;text-decoration:line-through;text-decoration-thickness:2px}
+.neu{font:800 34px/1 "Schibsted";letter-spacing:-.8px;outline:4px solid var(--lime);outline-offset:4px;padding:0 2px}
+/* Auftrag */
+.auftrag{position:absolute;left:432px;top:128px;width:290px;background:var(--ink);color:#fff;padding:18px 22px 20px}
+.auftrag b{display:block;font:600 10.5px/1 "Instrument";letter-spacing:2.4px;color:var(--lime);margin-bottom:11px}
+.auftrag p{font:600 19px/1.3 "Instrument"}
+.versprechen{position:absolute;left:432px;top:278px;width:290px;font:500 13px/1.4 "Instrument";color:var(--grey);border-left:4px solid var(--lime);padding-left:12px}
+.pfeil{position:absolute;left:0;top:0}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <radialGradient id="cr" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#F2C784"/><stop offset=".55" stop-color="#DDA05A"/><stop offset="1" stop-color="#B06E32"/></radialGradient>
+  <radialGradient id="bun" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#C98A4B"/><stop offset=".6" stop-color="#9A5A26"/><stop offset="1" stop-color="#6E3B16"/></radialGradient>
+  <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(60,40,20,.28)"/><stop offset="1" stop-color="rgba(60,40,20,0)"/></radialGradient>
+  <g id="croissant">
+   <ellipse cx="105" cy="122" rx="92" ry="12" fill="url(#sh)"/>
+   <g stroke="#9C5E28" stroke-width="1.6" fill="url(#cr)">
+    <ellipse cx="18" cy="92" rx="14" ry="17" transform="rotate(-52 18 92)"/>
+    <ellipse cx="192" cy="92" rx="14" ry="17" transform="rotate(52 192 92)"/>
+    <ellipse cx="42" cy="78" rx="22" ry="27" transform="rotate(-36 42 78)"/>
+    <ellipse cx="168" cy="78" rx="22" ry="27" transform="rotate(36 168 78)"/>
+    <ellipse cx="72" cy="66" rx="28" ry="35" transform="rotate(-18 72 66)"/>
+    <ellipse cx="138" cy="66" rx="28" ry="35" transform="rotate(18 138 66)"/>
+    <ellipse cx="105" cy="62" rx="34" ry="42"/>
+   </g>
+   <g fill="none" stroke="rgba(255,240,210,.55)" stroke-width="3" stroke-linecap="round">
+    <path d="M92 34 Q105 28 118 34"/><path d="M60 42 Q70 36 82 40"/><path d="M128 40 Q140 36 150 42"/>
+   </g>
+  </g>
+  <g id="roll">
+   <ellipse cx="105" cy="122" rx="86" ry="12" fill="url(#sh)"/>
+   <ellipse cx="105" cy="74" rx="82" ry="48" fill="url(#bun)" stroke="#5E3112" stroke-width="1.6"/>
+   <path d="M52 64 Q105 40 158 64" fill="none" stroke="#F5DDB5" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+   <g fill="#fff" opacity=".85"><circle cx="78" cy="88" r="2.4"/><circle cx="104" cy="96" r="2.4"/><circle cx="130" cy="86" r="2.4"/><circle cx="92" cy="78" r="2"/><circle cx="118" cy="76" r="2"/></g>
+  </g>
+ </defs>
+</svg>
+<div class="kicker">Einordnung</div>
+<div class="card">
+ <div class="brand"><small>BÄCKEREI</small><strong>Morgenbrot</strong></div>
+ <div class="hl">Unser<br>Wochenangebot</div>
+ <svg class="prod" viewBox="0 0 210 136"><use href="#croissant"/></svg>
+ <div class="band"><small>Croissant, frisch gebacken</small><div class="preis"><span class="alt">1,90 €</span><span class="neu">2,10 €</span></div></div>
+</div>
+<svg class="pfeil" width="800" height="500"><path d="M428 196 C 392 196, 400 352, 364 352" fill="none" stroke="#111" stroke-width="2.5"/><path d="M372 345 L360 352 L372 359" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="square"/></svg>
+<div class="auftrag"><b>+ DEIN AUFTRAG AN DIE KI</b><p>„Ändere nur den Preis auf 2,10 €. Alles andere bleibt, wie es ist.“</p></div>
+<div class="versprechen">Laut Google bleibt bei Nano Banana 3 der Rest des Bildes unverändert. Ob das hält, zeigt die Praxis.</div>
+<div class="fuss"><img src="../../assets/logo-v4/SVG/kmk-wordmark-light-transparent.svg" alt=""><span>Entwicklungen</span></div>
+</body></html>

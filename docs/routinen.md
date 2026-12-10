@@ -98,3 +98,9 @@ Till (Grok-Bot-Chat 22.11.2026 20:11, weitergegeben von Head of KMI): „Okay um
   --art seo --umfang …`, gebunden an den Inhalt der Punkte. `abarbeiten` überspringt sie; geplante Läufe führen `seo` nicht aus.
 - Umgesetzt 22.11.: T1–T9, L1–L6 (live geprüft). S1/S2 (LinkedIn im Autorprofil): Ghost erlaubt das dem Integrationsschlüssel nicht (403);
   Till trägt es selbst ein, danach `ghost.py seo --live`.
+
+## Stand 10.12.2026 – Grafiken so bildlich wie möglich
+
+Till im Chat: Erklärbilder mit einem konkreten Beispiel aus dem Betrieb (z. B. ein Angebotsplakat) statt Kasten- oder
+Tabellen-Schaubildern. Neues Werkzeug `tools/erklaerbild.py`, Regeln im Skill `kmk-ci-grafik` („Erklärbilder mit
+Beispielmotiv“). Der Ablauf der Läufe ändert sich nicht.
