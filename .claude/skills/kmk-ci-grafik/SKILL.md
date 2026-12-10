@@ -99,6 +99,10 @@ Im `beitrag.md` werden Bausteine als HTML-Block geschrieben:
 
 ## Erklärbilder mit Beispielmotiv (bevorzugt, seit 10.12.2026)
 
+Gilt auch fürs **Titelbild** (das wichtigste Bild, direkt unter der Überschrift): lieber das Beispielmotiv im Titelbild-Rahmen
+(„EINORDNUNG“, Wortmarke, Kategorie) als zwei Kästen. Vorbild: `entwuerfe/nano-banana-3-bildbearbeitung-kmu/titelbild-erklaerbild.html`
+(800 × 500 CSS-Pixel, doppelte Auflösung, als JPG speichern).
+
 Vorlage: `entwuerfe/nano-banana-3-bildbearbeitung-kmu/g1-erklaerbild.html` kopieren und anpassen, dann
 `python3 tools/erklaerbild.py entwuerfe/<slug>/g1-erklaerbild.html --out entwuerfe/<slug>/kmk-<thema>-g1.png`.
 
