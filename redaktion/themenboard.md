@@ -553,6 +553,23 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Details: entwuerfe/iw-ki-gratis-tools-kleine-betriebe/quellen.md
 - Verlauf: 2026-12-03 Scout (Lauf 7:47): vorgeschlagen · Hinweis aus ChatGPT (Eingang 02.12.), am Original geprüft – Angaben der Mail stimmen (52 % / 29 %, 1.141 Unternehmen, Juni–August 2026)
 
+### jpmc-ki-umsatz-junge-und-alte-betriebe
+- Status: vorgeschlagen
+- Titel (Arbeitstitel): „Mehr Umsatz mit KI – aber nicht bei alteingesessenen Betrieben?“
+- Rubrik/Kategorie: Aktuell / Studien & Zahlen
+- Format: Nachricht (Gelesen & eingeordnet), Kennzahl-Grafik: Umsatzplus nach Unternehmensalter (0–3 / 4–7 / 8+ Jahre, Monate 13–18)
+- Quelle: JPMorganChase Institute, „Scaling up: Estimating small business financials after AI use“ (03.12.2026), https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use – Seite und PDF selbst gelesen
+- Worum es geht: Ein Bank-Forschungsinstitut hat die Kontodaten von rund 124.000 US-Kleinbetrieben ausgewertet, die 2023–2025 erstmals für KI bezahlt haben. Wer danach regelmäßig zahlte, hatte im ersten Jahr rund 4 % (im Schnitt 47.000 US-Dollar) mehr Umsatz als Betriebe, die KI nur ausprobiert hatten, nach 18 Monaten rund 7 % – die Ausgaben stiegen aber fast genauso. Bei Betrieben, die acht Jahre und älter sind, und bei Solo-Selbstständigen fand sich kein gesicherter Umsatzanstieg.
+- Warum für KMU: Trifft Inhaber etablierter Betriebe mit Beschäftigten (z. B. Familienbetrieb mit 20–100 Leuten, seit Jahrzehnten am Markt), die KI-Abos eingeführt haben und sich fragen, ob sich das in Zahlen zeigt. Die Studie legt nahe: Das Abo allein bringt nichts, es kommt auf geänderte Abläufe an (Deutung der Autoren, nicht gemessen). Einschränkung offen: US-Daten einer einzigen Bank, keine Zufallsstudie, Bezahlung ist nur ein Hinweis auf Nutzung, mehr Umsatz ist nicht mehr Gewinn.
+- Unsere Idee: „Mehr Umsatz mit KI – aber nicht bei alteingesessenen Betrieben?“ – die Zahlen nüchtern einordnen und für den etablierten Betrieb die Frage stellen, ob KI bei ihm nur ein zusätzliches Abo ist oder einen Ablauf tatsächlich verändert hat; Anschluss an KfW (18.09.), PwC (23.11.) und IU (30.11.).
+- Abgrenzung/Dublettencheck: Index (47 Einträge, Stand 10.12.2026), Board, Themenspeicher geprüft. Nächster Beitrag: „Mehr Umsatz durch KI? Was eine neue KfW-Studie zeigt.“ (18.09.) – gleiche Grundfrage, aber deutsche Befragung, Zusammenhang Umsatzwachstum. Neu hier: gemessene Kontodaten statt Selbstauskunft, Verlauf über 18 Monate, Ausgaben steigen mit, Unterschiede nach Alter und Beschäftigten. Daher eigener Beitrag mit Verweis auf KfW, kein Update. Kein Board-Eintrag mit gleicher Quelle.
+- Ergänzend möglich: Bitkom-PM 07.12.2026 (101 Tech-Startups, nicht repräsentativ: 82 % schöpfen KI-Potenzial stark aus; repräsentative Vergleichsbefragung: 3 % der KI-nutzenden Unternehmen ab 20 Beschäftigten) als deutsche Randnotiz zu „jung vs. etabliert“ – nur, wenn es nicht überdehnt.
+- Relevanz: 7/10 (Betroffenheit 1, Handlung 1, Quelle 2, Neuheit 1, Passung 2) – Betroffenheit 1: US-Kleinbetriebe (Ø 1,2 Mio. $ Umsatz, 62 % Solo), nicht deutscher Mittelstand; Handlung 1: Erkenntnis, keine direkte Anleitung; Passung 2: passt zur Linie „Nutzen messen statt glauben“ (PwC, IU).
+- Braucht von Till: Einschätzung in 2–3 Sätzen (Erlebt er in etablierten Betrieben, dass KI als Abo dazukommt, aber kein Ablauf sich ändert?) – sonst INTERN-Vorschlag
+- Von dir hilfreich: ob die Bitkom-Startup-Zahl als Randnotiz mit rein soll oder der Beitrag bei den US-Daten bleibt.
+- Details: entwuerfe/jpmc-ki-umsatz-junge-und-alte-betriebe/quellen.md
+- Verlauf: 2026-12-10 Scout (Lauf 7:47): vorgeschlagen · Hinweis aus ChatGPT (Eingang 09.12.), am Original geprüft – Angaben der Mail stimmen (124.000 Betriebe, rund 47.000 $ / 4 % im ersten Jahr, rund 7 % nach 18 Monaten, 8+ Jahre nicht signifikant); ergänzt: Solo-Betriebe ohne gesicherten Effekt, Alter über Kontohistorie gemessen
+
 ### pwc-mittelstand-ki-controlling (Beitrag von Till, selbst in Ghost veröffentlicht)
 - Status: veroeffentlicht
 - Live: https://www.kleinmittelki.de/pwc-mittelstand-ki-controlling/
