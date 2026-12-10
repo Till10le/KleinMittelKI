@@ -46,6 +46,7 @@ Wer etwas einträgt oder verschiebt, pflegt diese Tabelle. Status: `eingeplant` 
 | Di 08.12. 7:00 | Newsletter #10 „Was ChatGPT über deinen Betrieb sagt“, von Till selbst geschrieben und versendet; kein Hauptbeitrag der Redaktion. ki-recherche-assistent-selbstversuch bleibt Kandidat ohne Freigabe | Newsletter versendet (Index, Lauf 10.12. 7:47) |
 | Do 10.12. 7:00 | – | leer geblieben (kein Kandidat; Lauf 10.12. 7:47) |
 | Di 15.12. 7:00 | Kandidat: ki-recherche-assistent-selbstversuch (ohne Freigabe) + Newsletter #11 (7:05) | wartet-auf-till |
-| Do 17.12. 7:00 | nano-banana-3-bildbearbeitung-kmu („Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll“) | eingeplant (Freigabe Till im Chat 10.12. 17:26, nächster freier Termin; Lauf führt `abarbeiten` aus) |
+| Do 10.12. 18:47 (Ausnahme, Till: sofort) | nano-banana-3-bildbearbeitung-kmu („Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll“) | sofort freigegeben (Till im Chat 10.12. 17:58); Lauf 18:47 veröffentlicht über `abarbeiten`; zählt für KW 50 |
+| Do 17.12. 7:00 | – | frei |
 | Di 22.12. 7:00 | – | frei |
 | Do 24.12. 7:00 | – | frei |

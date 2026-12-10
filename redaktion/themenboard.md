@@ -34,7 +34,7 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Worum es geht: Google stellt Nano Banana 3 in Gemini vor; einzelne Bildelemente sollen sich gezielt ändern lassen, der Rest soll laut Google unverändert bleiben.
 - Warum für KMU: Betriebe, die regelmäßig Angebotsplakate, Flyer oder Social-Motive anpassen (Bäckerei, Händler, Handwerk); Herstellerangabe, kein eigener Test.
 - Unsere Idee: Kurzmeldung „Gelesen & eingeordnet“ mit Erklärbild (Plakat: Original → Ziel → Risiko); eigener Selbsttest später als eigener Beitrag.
-- Braucht von Till: nichts (freigegeben 10.12.2026 17:26: „beitrag kann online“)
+- Braucht von Till: nichts (freigegeben 10.12.2026 17:26, sofort laut Till 17:58)
 - Verlauf: 2026-12-10 Claude (Chat mit Till): Thema von Till gewählt (Redaktionsbriefing 09.12.), Beitrag, Erklärbild, Titelbild und Vorschaubild fertig in `entwuerfe/nano-banana-3-bildbearbeitung-kmu/`. **Autor und Grafik: nicht neu schreiben oder neu gestalten** (Erklärbild ausdrücklich von Till gewünscht). Nur Prüfer, dann `ghost.py draft`.
 - Verlauf: 2026-12-10 13:32 Claude (Chat mit Till): Ghost-Entwurf auf Tills Wunsch direkt im Chat angelegt (Admin-Sitzung in Tills Chrome), `ghost.json` mit ID. Vorschau: https://www.kleinmittelki.de/p/2afc3985-35b3-4bf4-a1ae-d1dd3e55611f/ – wartet auf Tills Freigabe. Prüfer kann den Entwurf noch prüfen; Änderungen nur per `ghost.py draft` (aktualisiert denselben Entwurf).
 
