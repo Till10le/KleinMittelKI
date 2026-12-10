@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}
+@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#5B5B55;--lime:#D7FF00;--green:#245A43;--cream:#FBF7EF}
+body{width:1200px;height:1030px;background:#fff;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{position:absolute;inset:0;background:#fff;padding:60px 66px 0}
+.kicker{display:inline-block;font-weight:600;font-size:22px;letter-spacing:4px;text-transform:uppercase}.kicker::after{content:"";display:block;height:7px;background:var(--lime);margin-top:11px}
+
+h1{font-family:"Schibsted";font-weight:700;font-size:48px;line-height:1.06;letter-spacing:-1px;margin-top:24px}
+h1 span{display:block}
+.row{display:grid;grid-template-columns:320px 1fr 320px 1fr 320px;align-items:start;margin-top:44px}
+.step{display:flex;align-items:center;gap:12px;font-weight:600;font-size:17px;letter-spacing:2.4px;text-transform:uppercase;color:var(--grey);margin-bottom:16px;height:30px}
+.step b{font-family:"Instrument";font-size:15px;font-weight:600;background:var(--ink);color:var(--lime);padding:5px 8px;letter-spacing:1px}
+.card{position:relative;width:320px;height:400px;background:var(--cream);outline:1.5px solid #E2E2DE}
+.clip{position:absolute;inset:0;overflow:hidden}
+.brand{position:absolute;left:26px;top:24px;color:var(--green)}
+.brand small{display:block;font-size:10.5px;letter-spacing:2.6px;font-weight:600;opacity:.75}
+.brand strong{font-family:"Schibsted";font-weight:800;font-size:21px;letter-spacing:.3px}
+.hl{position:absolute;left:26px;top:80px;font-family:"Schibsted";font-weight:700;font-size:33px;line-height:1.02;letter-spacing:-.6px}
+.prod{position:absolute;left:50%;top:170px;transform:translateX(-50%);width:186px}
+.band{position:absolute;left:0;right:0;bottom:0;height:100px;background:var(--green);color:#fff;padding:14px 26px}
+.band small{font-size:14px;opacity:.85;font-weight:500}
+.band strong{display:block;font-family:"Schibsted";font-weight:800;font-size:46px;letter-spacing:-1px;line-height:1.1;margin-top:2px}
+/* Variante "Risiko" */
+.bad .brand strong{font-family:"Instrument";font-weight:500;font-style:normal;transform:skewX(-10deg);display:inline-block;letter-spacing:0;font-size:22px}
+.bad .hl{font-family:"Instrument";font-weight:500;font-size:31px;letter-spacing:-.2px;top:84px}
+.bad .band{background:#3F8A70}
+/* Ziel-Markierung */
+.ok-ring{position:absolute;left:14px;bottom:4px;width:160px;height:56px;border:5px solid var(--lime)}
+.pin{position:absolute;width:30px;height:30px;background:var(--ink);color:var(--lime);font-family:"Instrument";font-weight:600;font-size:16px;display:grid;place-items:center;outline:3px solid #fff}
+.zone{position:absolute;border:2px dashed #111}
+.arrow{display:flex;align-items:center;justify-content:center;height:400px;margin-top:46px}
+.arrow div{font-family:"Schibsted";font-weight:700;font-size:34px;line-height:1}
+.status{margin-top:20px;display:flex;align-items:center;gap:10px;font-size:18px;font-weight:600}
+.dot{width:12px;height:12px}
+.legend{margin-top:14px;display:grid;grid-template-columns:1fr;gap:8px;font-size:16px;color:var(--grey);font-weight:500}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend b{width:22px;height:22px;background:var(--ink);color:var(--lime);font-family:"Schibsted";font-size:12px;display:grid;place-items:center;flex:none}
+.foot{position:absolute;left:66px;right:66px;bottom:40px;display:flex;justify-content:space-between;font-size:17px;color:var(--grey);font-weight:500;border-top:1.5px solid #111;padding-top:16px}.edge{position:absolute;left:0;right:0;bottom:0;height:12px;background:var(--lime)}
+.foot strong{color:var(--ink);font-weight:600}
+</style></head><body><div class="frame">
+
+<div class="kicker">Wo es bisher hakt</div>
+<h1>Nur der Preis soll sich ändern. <span>Nicht der Rest.</span></h1>
+
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <radialGradient id="cr" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#F2C784"/><stop offset=".55" stop-color="#DDA05A"/><stop offset="1" stop-color="#B06E32"/></radialGradient>
+  <radialGradient id="bun" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#C98A4B"/><stop offset=".6" stop-color="#9A5A26"/><stop offset="1" stop-color="#6E3B16"/></radialGradient>
+  <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(60,40,20,.28)"/><stop offset="1" stop-color="rgba(60,40,20,0)"/></radialGradient>
+  <g id="croissant">
+   <ellipse cx="105" cy="122" rx="92" ry="12" fill="url(#sh)"/>
+   <g stroke="#9C5E28" stroke-width="1.6" fill="url(#cr)">
+    <ellipse cx="18" cy="92" rx="14" ry="17" transform="rotate(-52 18 92)"/>
+    <ellipse cx="192" cy="92" rx="14" ry="17" transform="rotate(52 192 92)"/>
+    <ellipse cx="42" cy="78" rx="22" ry="27" transform="rotate(-36 42 78)"/>
+    <ellipse cx="168" cy="78" rx="22" ry="27" transform="rotate(36 168 78)"/>
+    <ellipse cx="72" cy="66" rx="28" ry="35" transform="rotate(-18 72 66)"/>
+    <ellipse cx="138" cy="66" rx="28" ry="35" transform="rotate(18 138 66)"/>
+    <ellipse cx="105" cy="62" rx="34" ry="42"/>
+   </g>
+   <g fill="none" stroke="rgba(255,240,210,.55)" stroke-width="3" stroke-linecap="round">
+    <path d="M92 34 Q105 28 118 34"/><path d="M60 42 Q70 36 82 40"/><path d="M128 40 Q140 36 150 42"/>
+   </g>
+  </g>
+  <g id="roll">
+   <ellipse cx="105" cy="122" rx="86" ry="12" fill="url(#sh)"/>
+   <ellipse cx="105" cy="74" rx="82" ry="48" fill="url(#bun)" stroke="#5E3112" stroke-width="1.6"/>
+   <path d="M52 64 Q105 40 158 64" fill="none" stroke="#F5DDB5" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+   <g fill="#fff" opacity=".85"><circle cx="78" cy="88" r="2.4"/><circle cx="104" cy="96" r="2.4"/><circle cx="130" cy="86" r="2.4"/><circle cx="92" cy="78" r="2"/><circle cx="118" cy="76" r="2"/></g>
+  </g>
+ </defs>
+</svg>
+
+<div class="row">
+ <!-- 01 -->
+ <div>
+  <div class="step"><b>01</b>Das Original</div>
+  <div class="card"><div class="clip">
+   <div class="brand"><small>BÄCKEREI</small><strong>Morgenbrot</strong></div>
+   <div class="hl">Unser<br>Wochenangebot</div>
+   <svg class="prod" viewBox="0 0 210 136"><use href="#croissant"/></svg>
+   <div class="band"><small>Croissant, frisch gebacken</small><strong>1,90 €</strong></div>
+  </div></div>
+  <div class="status"><span class="dot" style="background:#fff;outline:1.5px solid #111"></span>Ausgangsmotiv</div>
+ </div>
+
+ <div class="arrow"><div><svg width="34" height="24" viewBox="0 0 34 24"><path d="M2 12h28M20 3l10 9-10 9" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="square"/></svg></div></div>
+
+ <!-- 02 -->
+ <div>
+  <div class="step"><b>02</b>Das Ziel</div>
+  <div class="card"><div class="clip">
+   <div class="brand"><small>BÄCKEREI</small><strong>Morgenbrot</strong></div>
+   <div class="hl">Unser<br>Wochenangebot</div>
+   <svg class="prod" viewBox="0 0 210 136"><use href="#croissant"/></svg>
+   <div class="band"><small>Croissant, frisch gebacken</small><strong>2,10 €</strong></div>
+  </div><div class="ok-ring"></div></div>
+  <div class="status"><span class="dot" style="background:var(--lime)"></span>Eine Änderung: der Preis</div>
+ </div>
+
+ <div class="arrow"><div><svg width="34" height="24" viewBox="0 0 34 24"><path d="M2 12h28M20 3l10 9-10 9" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="square"/></svg></div></div>
+
+ <!-- 03 -->
+ <div>
+  <div class="step"><b>03</b>Das Risiko</div>
+  <div class="card bad"><div class="clip">
+   <div class="brand"><small>BÄCKEREI</small><strong>Morgenbrod</strong></div>
+   <div class="hl">Unser<br>Wochenangebot</div>
+   <svg class="prod" viewBox="0 0 210 136"><use href="#roll"/></svg>
+   <div class="band"><small>Croissant, frisch gebacken</small><strong>2,10 €</strong></div>
+   <div class="zone" style="left:16px;top:18px;width:150px;height:58px"></div>
+   <div class="zone" style="left:16px;top:76px;width:290px;height:84px"></div>
+   <div class="zone" style="left:58px;top:166px;width:204px;height:124px"></div>
+   <div class="zone" style="left:8px;top:306px;width:304px;height:86px;border-color:#fff"></div>
+  </div>
+   <div class="pin" style="left:152px;top:8px">1</div>
+   <div class="pin" style="left:290px;top:62px">2</div>
+   <div class="pin" style="left:248px;top:152px">3</div>
+   <div class="pin" style="left:298px;top:292px">4</div>
+  </div>
+  <div class="status"><span class="dot" style="background:#111"></span>Vier Änderungen, eine gewollt</div>
+  <div class="legend">
+   <span><b>1</b>Logo verändert</span><span><b>2</b>Schrift getauscht</span>
+   <span><b>3</b>Produkt ausgetauscht</span><span><b>4</b>Markenfarbe heller</span>
+  </div>
+ </div>
+</div>
+
+<div class="foot"><span>Vereinfachte Darstellung, fiktives Motiv · keine Ausgabe von Nano Banana 3 · Stand: 10.12.2026</span><strong>kleinmittelki.de</strong></div><div class="edge"></div>
+</div></body></html>

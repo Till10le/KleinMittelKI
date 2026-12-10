@@ -48,9 +48,19 @@ Vor jeder Grafik einen Beitrag desselben Formats dort ansehen. Was die Auswertun
 | Praxistest | 1–4 | echte Fotos/Screenshots (anonymisiert) + höchstens ein Schaubild |
 | Newsletter | keine Grafik | Bookmark-Karten zu den Beiträgen |
 
+## Grundsatz: so bildlich wie möglich (Till, 10.12.2026)
+
+Unsere Leser sind Inhaber, Handwerker und Geschäftsführer kleiner Betriebe. **Erklären heißt zeigen:** Wo immer es geht,
+zeigt die Grafik ein konkretes Beispiel aus dem Betriebsalltag (Angebotsplakat, Rechnung, Lieferschein, Werkstück,
+Chatfenster …) als einfache Illustration und macht daran sichtbar, was passiert. Reine Kasten- oder Tabellen-Schaubilder
+nur, wenn es kein anschauliches Beispiel gibt (Zahlen, Fristen, Rechtslage). Tills Worte: „Die Grafik mit der Tabelle
+liest kein Mensch.“ Vorbild: `entwuerfe/nano-banana-3-bildbearbeitung-kmu/kmk-nano-banana-3-g1.png` (siehe unten,
+„Erklärbilder mit Beispielmotiv“).
+
 ## Regeln für jede Grafik
 
-1. Eine Grafik nur, wenn sie etwas zeigt, das Text schlechter kann: Ebenen, Abläufe, Vergleiche, Checklisten, Zahlen.
+1. Eine Grafik nur, wenn sie etwas zeigt, das Text schlechter kann: ein Beispiel, Ebenen, Abläufe, Vergleiche, Checklisten, Zahlen.
+   Zuerst prüfen, ob ein Erklärbild mit Beispielmotiv möglich ist (Grundsatz oben).
 2. Aufbau wie veröffentlicht: **Kicker** (kurzes Stichwort, z. B. „So hängt es zusammen“, „Woher die Unterschiede kommen“),
    **Titel als Aussage**, Inhalt, **Fußzeile** links „Vereinfachte Darstellung · Stand: TT.MM.JJJJ · Quelle: …“, rechts **kleinmittelki.de**,
    unten Lime-Kante. Keine Nummerierung „Grafik 01“ im Bild.
@@ -62,7 +72,9 @@ Vor jeder Grafik einen Beitrag desselben Formats dort ansehen. Was die Auswertun
 4. **Alt-Text** beschreibt Art und Inhalt: „Schaubild: …“, „Checkliste mit fünf Fragen: …“, „Stufenmodell mit vier Stufen: …“.
 5. „Was die Grafik zeigt: …“ im Text nur bei Daten-Karten (Lagebericht, Studien), nicht bei Erklär-Schaubildern.
 6. Nur Werte aus der Quelle (`entwuerfe/<slug>/quellen.md`). Eigene Darstellung kennzeichnen.
-7. Nur Bausteine aus `vorlagen/` und `tools/grafik_basis.css`. Keine neuen Farben, Schatten, Verläufe, Icons oder Emojis.
+7. Der **Rahmen** jeder Grafik kommt aus der CI: Bausteine aus `vorlagen/` und `tools/grafik_basis.css`, eckig, keine Schatten,
+   Verläufe, Icons oder Emojis am Rahmen. **Ausnahme Beispielmotiv** in Erklärbildern: Das gezeigte Beispiel (z. B. das Plakat einer
+   fiktiven Bäckerei) darf eigene Farben und eine einfache Illustration haben, weil es nicht unser Design ist, sondern der Gegenstand.
 
 ## Baukasten (HTML-Karten im Beitrag, Vorlagen in `vorlagen/`)
 
@@ -85,7 +97,26 @@ Im `beitrag.md` werden Bausteine als HTML-Block geschrieben:
 
 `tools/lexical.py` macht daraus eine HTML-Karte in Ghost.
 
+## Erklärbilder mit Beispielmotiv (bevorzugt, seit 10.12.2026)
+
+Vorlage: `entwuerfe/nano-banana-3-bildbearbeitung-kmu/g1-erklaerbild.html` kopieren und anpassen, dann
+`python3 tools/erklaerbild.py entwuerfe/<slug>/g1-erklaerbild.html --out entwuerfe/<slug>/kmk-<thema>-g1.png`.
+
+- **Rahmen (CI, fest):** weißer Grund; Kicker in Versalien mit Lime-Strich; Titel als Aussage (Schibsted 700, höchstens zwei
+  Zeilen); Schritte als „01 · DAS ORIGINAL“ mit schwarzem Nummernfeld und Lime-Ziffer; Pfeile schwarz; Fußzeile mit Linie,
+  links „Vereinfachte Darstellung, fiktives Motiv · Stand: TT.MM.JJJJ“, rechts **kleinmittelki.de**; Lime-Kante unten.
+  Alles eckig, keine Schatten oder Rundungen am Rahmen.
+- **Beispielmotiv (frei):** ein konkretes, fiktives Beispiel aus dem Betrieb als einfache Illustration (kein Foto, keine
+  echten Firmen, Logos oder Personen). Höchstens drei Motive nebeneinander, z. B. Vorher → Ziel → Risiko.
+- **Markierungen:** Lime-Rahmen für das Gewollte, gestrichelter schwarzer Rahmen plus schwarzes Nummernfeld mit Lime-Ziffer für
+  Probleme, darunter eine kurze Legende (je höchstens drei Wörter).
+- **Lesbarkeit:** Text im Bild knapp und groß genug fürs Handy; jede Spalte bekommt eine Zeile, was passiert
+  („Eine Änderung: der Preis“).
+- Ein fiktives Motiv immer als solches kennzeichnen (Fußzeile und Bildunterschrift). Nie als Testergebnis ausgeben.
+
 ## Erklär-Schaubilder als PNG (Karten-System)
+
+Für Zahlen, Fristen, Rechtslagen und Vergleiche ohne anschauliches Beispiel.
 
 So sehen die veröffentlichten Schaubilder aus (`kmk-ki-modelle-g1…g4`, `kmk-ki-agenten-g1…g5`), und so baut sie `tools/grafik.py`:
 weiße Karte 800 px (gerendert 1600 px), Rand 44 px, Kicker in Versalien mit Lime-Strich, Titel Schibsted 38 px,

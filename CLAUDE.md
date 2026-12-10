@@ -34,6 +34,7 @@ Details stehen in den Skills unter `.claude/skills/` und im Handbuch `docs/handb
 7. **Immer konkret für KMU:** Jeder Beitrag nennt mindestens eine Betriebsgröße, eine Rolle oder einen
    konkreten Prozess, für den die Aussage gilt.
 8. **CI ist fest:** Farben, Schriften und Grafik-Bausteine nur aus dem Skill `kmk-ci-grafik`. Keine eigenen Designs.
+   **Grafiken so bildlich wie möglich** (Till, 10.12.2026): konkretes Beispielmotiv aus dem Betrieb im CI-Rahmen statt Kasten-Schaubild.
 
 ## Das gemeinsame Gedächtnis (`redaktion/`)
 
@@ -72,7 +73,8 @@ Geschäftsführer-Bot, Mandat seit 20.11.2026, `management/README.md`) steuert, 
 - `tools/lexical.py` – macht aus `beitrag.md` Ghosts Editor-Format. Nie im Ghost-Editor tippen.
 - `tools/vorschaubild.py` – Vorschaubild 1200 × 630 im CI (Titel-Kachel, nur zum Teilen).
 - `tools/titelbild.py` – Titelbild 1600 × 1000: Einordnungs-Grafik als Beitragsbild und Übersichts-Kachel, nie mit Titel.
-- `tools/grafik.py` – rendert Erklär-Schaubilder als PNG im CI.
+- `tools/erklaerbild.py` – rendert bildhafte Erklärbilder (Beispielmotiv im CI-Rahmen) als PNG. Erste Wahl.
+- `tools/grafik.py` – rendert Kasten-Schaubilder als PNG im CI (Zahlen, Fristen, Rechtslage).
 - `tools/board.py` – Board lesen ohne alles zu laden (`status`, `zeige <slug>`) und schlank halten (`kuerzen`).
 - `tools/vorcheck.py` – Vorab-Check jedes Laufs: `leer` (sofort enden), `pflege` oder `voll`.
 

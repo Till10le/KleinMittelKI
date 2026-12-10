@@ -25,6 +25,18 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 
 ## Aktiv
 
+### nano-banana-3-bildbearbeitung-kmu
+- Status: freigegeben
+- Titel (Arbeitstitel): Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll
+- Rubrik/Kategorie: Aktuell / Entwicklungen
+- Format: Nachricht
+- Quelle: https://blog.google/intl/de-de/produkte/suchen-entdecken/nano-banana-3/ (08.12.2026)
+- Worum es geht: Google stellt Nano Banana 3 in Gemini vor; einzelne Bildelemente sollen sich gezielt ändern lassen, der Rest soll laut Google unverändert bleiben.
+- Warum für KMU: Betriebe, die regelmäßig Angebotsplakate, Flyer oder Social-Motive anpassen (Bäckerei, Händler, Handwerk); Herstellerangabe, kein eigener Test.
+- Unsere Idee: Kurzmeldung „Gelesen & eingeordnet“ mit Erklärbild (Plakat: Original → Ziel → Risiko); eigener Selbsttest später als eigener Beitrag.
+- Braucht von Till: Freigabe der als Vorschlag markierten Abschnitte (INTERN-Absatz)
+- Verlauf: 2026-12-10 Claude (Chat mit Till): Thema von Till gewählt (Redaktionsbriefing 09.12.), Beitrag, Erklärbild, Titelbild und Vorschaubild fertig in `entwuerfe/nano-banana-3-bildbearbeitung-kmu/`. **Autor und Grafik: nicht neu schreiben oder neu gestalten** (Erklärbild ausdrücklich von Till gewünscht). Nur Prüfer, dann `ghost.py draft`.
+
 ### modellwahl-kanonen-auf-spatzen
 - Status: veroeffentlicht
 - Idee von Till (Chat 10.11.2026): Bisher geht es im Blog darum, dass Firmen KI nutzen sollen. Jetzt die Firmen ansprechen, die KI schon nutzen: Viele geben ihren Leuten Claude oder ChatGPT, und alles läuft über die größten Modelle, die am meisten Tokens verbrauchen. „Kanonen auf Spatzen.“ Zwei Lösungswege: Mitarbeitern sagen, welches Modell für welche Aufgabe – oder Technik davorschalten, die automatisch einschätzt, ob Opus nötig ist oder ein kleines Modell reicht.
