@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#5B5B55;--lime:#D7FF00;--cream:#FBF7EF;--wood:#C8955A;--wood2:#A8743E;--paper:#fff;--line:#E2E2DE}
+body{width:1200px;height:950px;background:#fff;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased;position:relative;overflow:hidden}
+.frame{position:absolute;inset:0;background:#fff;padding:60px 66px 0}
+.kicker{display:inline-block;font-weight:600;font-size:22px;letter-spacing:4px;text-transform:uppercase}.kicker::after{content:"";display:block;height:7px;background:var(--lime);margin-top:11px}
+h1{font-family:"Schibsted";font-weight:700;font-size:48px;line-height:1.06;letter-spacing:-1px;margin-top:24px}
+h1 span{display:block}
+.step{display:flex;align-items:center;gap:12px;font-weight:600;font-size:17px;letter-spacing:2.4px;text-transform:uppercase;color:var(--grey);margin-bottom:16px;height:30px}
+.step b{font-size:15px;font-weight:600;background:var(--ink);color:var(--lime);padding:5px 8px;letter-spacing:1px}
+.status{margin-top:20px;display:flex;align-items:center;gap:10px;font-size:19px;font-weight:600}
+.dot{width:12px;height:12px;flex:none}
+.sub{margin-top:6px;font-size:16px;color:var(--grey);font-weight:500;line-height:1.4}
+.pin{position:absolute;width:30px;height:30px;background:var(--ink);color:var(--lime);font-weight:600;font-size:16px;display:grid;place-items:center;outline:3px solid #fff}
+.zone{position:absolute;border:2px dashed #111}
+.legend{margin-top:12px;display:grid;gap:8px;font-size:16px;color:var(--grey);font-weight:500}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend b{width:22px;height:22px;background:var(--ink);color:var(--lime);font-family:"Schibsted";font-size:12px;display:grid;place-items:center;flex:none}
+.note{border-left:6px solid var(--lime);padding:4px 0 4px 16px;font-size:19px;line-height:1.4;font-weight:500}
+.note b{font-family:"Schibsted";font-weight:700}
+.foot{position:absolute;left:66px;right:66px;bottom:40px;display:flex;justify-content:space-between;font-size:17px;color:var(--grey);font-weight:500;border-top:1.5px solid #111;padding-top:16px}
+.foot strong{color:var(--ink);font-weight:600}
+.edge{position:absolute;left:0;right:0;bottom:0;height:12px;background:var(--lime)}
+/* Laptop-Motiv */
+.laptop{position:relative}
+.laptop .lid{background:#2A2A2A;border-radius:14px 14px 4px 4px;padding:12px 12px 14px}
+.laptop .scr{background:#fff;border-radius:3px;overflow:hidden;position:relative}
+.laptop .base{height:16px;background:linear-gradient(#D9D9D4,#BDBDB7);margin:0 -26px;clip-path:polygon(0 0,100% 0,96% 100%,4% 100%);border-radius:0 0 6px 6px}
+.laptop .base::after{content:"";display:block;width:90px;height:6px;margin:0 auto;background:#A9A9A3;border-radius:0 0 6px 6px}
+.bar{display:flex;align-items:center;justify-content:space-between;background:#F1F1EC;border-bottom:1px solid var(--line);padding:8px 14px;font-size:13px;font-weight:600;color:#45453F}
+.bar .off{display:flex;align-items:center;gap:6px;color:#111}
+.chat{padding:14px 14px 16px;display:grid;gap:10px}
+.me{justify-self:end;max-width:82%;background:#E9E9E3;padding:9px 12px;font-size:15px;line-height:1.35;font-weight:500}
+.ki{justify-self:start;max-width:92%;background:#fff;border:1.5px solid #CFCFC9;padding:9px 12px;font-size:15px;line-height:1.45;position:relative}
+.ki ul{list-style:none}.ki li::before{content:"– ";}
+.ring{outline:5px solid var(--lime);outline-offset:4px}
+.att{display:flex;gap:8px}
+.att span{display:flex;align-items:center;gap:6px;border:1.5px solid #CFCFC9;padding:5px 8px;font-size:13px;font-weight:600;background:#fff}
+.att span i{display:block;width:12px;height:15px;background:#fff;border:1.5px solid #111;position:relative}
+
+.row{display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-top:40px}
+</style></head><body><div class="frame">
+<div class="kicker">Was ein Bürorechner schafft</div>
+<h1>Für Alltagstexte reicht es. <span>Bei kniffligen Analysen wird es dünn.</span></h1>
+<div class="row">
+ <div><div class="step"><b>01</b>Alltagsaufgabe</div><div class="laptop" style="width:500px"><div class="lid"><div class="scr"><div class="bar"><span>Lokale KI · gpt-oss-20b</span><span class="off"><svg width="18" height="14" viewBox="0 0 18 14"><path d="M1 5a12 12 0 0 1 16 0M4 8a7.5 7.5 0 0 1 10 0M7 11a3 3 0 0 1 4 0" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round"/><path d="M2 13L16 1" stroke="#111" stroke-width="2"/></svg>WLAN aus</span></div><div class="chat"><div class="me">Fasse die Anfrage von Familie Albrecht in drei Punkten zusammen.</div><div class="ki ring"><ul><li>Neue Einbauküche, Eiche hell, 4,20 m</li><li>Budget bis 18.000 €</li><li>Wunschtermin: Ende März</li></ul></div></div></div></div><div class="base"></div></div>
+  <div class="status"><span class="dot" style="background:var(--lime)"></span>Gut lösbar: zusammenfassen, entwerfen</div>
+  <div class="sub">Ein Mensch prüft die drei Punkte in einer Minute.</div></div>
+ <div><div class="step"><b>02</b>Knifflige Aufgabe</div><div class="laptop" style="width:500px"><div class="lid"><div class="scr"><div class="bar"><span>Lokale KI · gpt-oss-20b</span><span class="off"><svg width="18" height="14" viewBox="0 0 18 14"><path d="M1 5a12 12 0 0 1 16 0M4 8a7.5 7.5 0 0 1 10 0M7 11a3 3 0 0 1 4 0" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round"/><path d="M2 13L16 1" stroke="#111" stroke-width="2"/></svg>WLAN aus</span></div><div class="chat"><div class="att"><span><i></i>Liefervertrag_A.pdf</span><span><i></i>Liefervertrag_B.pdf</span></div><div class="me">Vergleiche beide Verträge und nenne alle Risiken.</div><div class="ki" style="padding-right:18px">Beide Verträge sind weitgehend gleich. Einziges Risiko: die längere Lieferfrist in Vertrag B.<div class="zone" style="left:-8px;top:-8px;right:-8px;bottom:-8px"></div><div class="pin" style="right:-22px;top:-22px">1</div></div></div></div></div><div class="base"></div></div>
+  <div class="status"><span class="dot" style="background:#111"></span>Schwierig: lange Dokumente, viele Schritte</div>
+  <div class="legend"><span><b>1</b>Klingt sicher, kann aber Lücken haben</span></div></div>
+</div>
+<div class="note" style="position:absolute;left:66px;right:66px;top:770px"><b>Zur Einordnung:</b> OpenAI vergleicht sein kleines offenes Modell gpt-oss-20b selbst mit o3-mini, einem eigenen Cloud-Modell von Anfang 2025.</div>
+<div class="foot"><span>Vereinfachte Darstellung, fiktives Motiv, kein Test · Stand: 10.12.2026 · Vergleich: OpenAI</span><strong>kleinmittelki.de</strong></div><div class="edge"></div>
+</div></body></html>
