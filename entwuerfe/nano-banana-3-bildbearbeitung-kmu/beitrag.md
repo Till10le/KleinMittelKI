@@ -10,7 +10,7 @@ vorschaubild: vorschaubild.png
 titelbild: titel-nano-banana-3-bildbearbeitung-kmu.jpg
 ---
 
-INTERN – vor Veröffentlichung entfernen: Entwurf mit Till im Chat am 09./10.12.2026 erstellt (Claude), Erklärbild von Till gewünscht. Grundlage ist Tills Redaktionsbriefing vom 09.12.2026, aber nicht seine eigenen Worte. Vorschlag der Redaktion sind der gesamte Abschnitt „Meine Einordnung“ (ab „Spannend finde ich …“), der Rat in „Was bedeutet das für den Mittelstand?“ (ab „Probier es …“) und der Gedanke zum Mitnehmen. Es gibt keinen eigenen Test; das Schaubild zeigt ein fiktives Motiv und ist so gekennzeichnet. Bitte ersetzen oder freigeben.
+INTERN – vor Veröffentlichung entfernen: Entwurf mit Till im Chat am 09./10.12.2026 erstellt (Claude), Erklärbild von Till gewünscht. Grundlage ist Tills Redaktionsbriefing vom 09.12.2026, aber nicht seine eigenen Worte. Vorschlag der Redaktion sind der gesamte Abschnitt „Meine Einordnung“ (ab „Spannend finde ich …“), der Rat in „Was bedeutet das für den Mittelstand?“ (ab „Probier es …“) und der Gedanke zum Mitnehmen. Neu: zwei interne Links in diesem Abschnitt (Praxistest KI-Plakate, AI-Act-Beitrag). Es gibt keinen eigenen Test; das Schaubild zeigt ein fiktives Motiv und ist so gekennzeichnet. Bitte ersetzen oder freigeben.
 
 Das Werbeplakat ist endlich fertig. Dann soll nur der Preis neu – und die KI baut das halbe Motiv um.
 
@@ -26,7 +26,7 @@ Spannend finde ich weniger, dass die KI schöne Bilder erzeugt. Das können inzw
 
 ## Was bedeutet das für den Mittelstand?
 
-Relevant ist das für alle, die regelmäßig ähnliche Motive brauchen: die Bäckerei mit dem Wochenangebot, das Restaurant mit der Wochenkarte, der Handwerksbetrieb mit der Stellenanzeige für Feed und Story. Wer Markenfarben und Schriften einmal in Gemini hinterlegt, muss womöglich seltener nachjustieren. Probier es mit einem Motiv aus, das du ohnehin ändern musst, und leg das Ergebnis direkt neben das Original. Preis, Logo und Text prüfst du immer selbst. KI-erzeugte Produktvarianten gibst du nicht als echtes Foto aus.
+Relevant ist das für alle, die regelmäßig ähnliche Motive brauchen: die Bäckerei mit dem Wochenangebot, das Restaurant mit der Wochenkarte, der Handwerksbetrieb mit der Stellenanzeige für Feed und Story. Wie viel es bringt, der KI echte Vorgaben wie Farbwerte, Logo und Foto mitzugeben, zeigt mein Praxistest [KI-Plakate müssen nicht nach KI aussehen](https://www.kleinmittelki.de/ki-plakate-muessen-nicht-nach-ki-aussehen/). Probier es mit einem Motiv aus, das du ohnehin ändern musst, und leg das Ergebnis direkt neben das Original. Preis, Logo und Text prüfst du immer selbst. KI-erzeugte Produktvarianten gibst du nicht als echtes Foto aus. Ob du KI-Bilder kennzeichnen musst, steht in meinem [Beitrag zum AI Act](https://www.kleinmittelki.de/ai-act-ki-bilder-kennzeichnen/).
 
 ## Ein Gedanke zum Mitnehmen
 
