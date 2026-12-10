@@ -26,7 +26,7 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 ## Aktiv
 
 ### nano-banana-3-bildbearbeitung-kmu
-- Status: freigegeben
+- Status: wartet-auf-till
 - Titel (Arbeitstitel): Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll
 - Rubrik/Kategorie: Aktuell / Entwicklungen
 - Format: Nachricht
@@ -36,6 +36,7 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Unsere Idee: Kurzmeldung „Gelesen & eingeordnet“ mit Erklärbild (Plakat: Original → Ziel → Risiko); eigener Selbsttest später als eigener Beitrag.
 - Braucht von Till: Freigabe der als Vorschlag markierten Abschnitte (INTERN-Absatz)
 - Verlauf: 2026-12-10 Claude (Chat mit Till): Thema von Till gewählt (Redaktionsbriefing 09.12.), Beitrag, Erklärbild, Titelbild und Vorschaubild fertig in `entwuerfe/nano-banana-3-bildbearbeitung-kmu/`. **Autor und Grafik: nicht neu schreiben oder neu gestalten** (Erklärbild ausdrücklich von Till gewünscht). Nur Prüfer, dann `ghost.py draft`.
+- Verlauf: 2026-12-10 13:32 Claude (Chat mit Till): Ghost-Entwurf auf Tills Wunsch direkt im Chat angelegt (Admin-Sitzung in Tills Chrome), `ghost.json` mit ID. Vorschau: https://www.kleinmittelki.de/p/2afc3985-35b3-4bf4-a1ae-d1dd3e55611f/ – wartet auf Tills Freigabe. Prüfer kann den Entwurf noch prüfen; Änderungen nur per `ghost.py draft` (aktualisiert denselben Entwurf).
 
 ### modellwahl-kanonen-auf-spatzen
 - Status: veroeffentlicht

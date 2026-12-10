@@ -26,7 +26,7 @@ Spannend finde ich weniger, dass die KI schöne Bilder erzeugt. Das können inzw
 
 ## Was bedeutet das für den Mittelstand?
 
-Relevant ist das für alle, die regelmäßig ähnliche Motive brauchen: die Bäckerei mit dem Wochenangebot, der Händler mit dem Aktionsplakat, der Handwerksbetrieb mit der Stellenanzeige für Feed und Story. Wer Markenfarben und Schriften einmal in Gemini hinterlegt, muss womöglich seltener nachjustieren. Probier es mit einem Motiv aus, das du ohnehin ändern musst, und leg das Ergebnis direkt neben das Original. Preis, Logo und Text prüfst du immer selbst. KI-erzeugte Produktvarianten gibst du nicht als echtes Foto aus.
+Relevant ist das für alle, die regelmäßig ähnliche Motive brauchen: die Bäckerei mit dem Wochenangebot, das Restaurant mit der Wochenkarte, der Handwerksbetrieb mit der Stellenanzeige für Feed und Story. Wer Markenfarben und Schriften einmal in Gemini hinterlegt, muss womöglich seltener nachjustieren. Probier es mit einem Motiv aus, das du ohnehin ändern musst, und leg das Ergebnis direkt neben das Original. Preis, Logo und Text prüfst du immer selbst. KI-erzeugte Produktvarianten gibst du nicht als echtes Foto aus.
 
 ## Ein Gedanke zum Mitnehmen
 
