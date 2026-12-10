@@ -1,6 +1,6 @@
 # Blog-Index
 
-Stand: 2026-12-08T06:48:45+00:00 · 47 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
+Stand: 2026-12-10T06:50:31+00:00 · 47 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
 
 | Datum | Status | Kategorie | Titel | Quellen | Zahlen |
 |---|---|---|---|---|---|

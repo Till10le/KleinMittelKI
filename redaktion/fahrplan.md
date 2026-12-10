@@ -42,5 +42,10 @@ Wer etwas einträgt oder verschiebt, pflegt diese Tabelle. Status: `eingeplant` 
 | Do 26.11. 7:00 | – | leer geblieben (kein Kandidat; Lauf 26.11. 7:47) |
 | Di 01.12. 7:00 | Newsletter #9 (7:05), von Till selbst überarbeitet und versendet; kein Hauptbeitrag der Redaktion. iu-studie-ki-mehrarbeit hat Till selbst am So 30.11. 20:16 veröffentlicht (zählt für KW 49). ki-recherche-assistent-selbstversuch bleibt Kandidat ohne Freigabe | Newsletter versendet 7:05 (Index, Lauf 01.12. 7:47) |
 | Do 03.12. 7:00 | – | leer geblieben (kein Kandidat; Lauf 03.12. 7:47) |
-| Di 08.12. 7:00 | Kandidat: ki-recherche-assistent-selbstversuch (Review mit Till offen seit 03.11.) + Newsletter #10 (7:05) | wartet-auf-till |
-| Do 10.12. 7:00 | – | frei |
+| Mo 07.12. (Ausnahme, Till selbst) | chatgpt-empfiehlt-betriebe-auch-deinen-was-du-jetzt-prufen-solltest („ChatGPT empfiehlt Betriebe – auch deinen?“) | von Till direkt in Ghost veröffentlicht (Index, Lauf 10.12. 7:47); zählt für KW 50 |
+| Di 08.12. 7:00 | Newsletter #10 „Was ChatGPT über deinen Betrieb sagt“, von Till selbst geschrieben und versendet; kein Hauptbeitrag der Redaktion. ki-recherche-assistent-selbstversuch bleibt Kandidat ohne Freigabe | Newsletter versendet (Index, Lauf 10.12. 7:47) |
+| Do 10.12. 7:00 | – | leer geblieben (kein Kandidat; Lauf 10.12. 7:47) |
+| Di 15.12. 7:00 | Kandidat: ki-recherche-assistent-selbstversuch (ohne Freigabe) + Newsletter #11 (7:05) | wartet-auf-till |
+| Do 17.12. 7:00 | – | frei |
+| Di 22.12. 7:00 | – | frei |
+| Do 24.12. 7:00 | – | frei |
