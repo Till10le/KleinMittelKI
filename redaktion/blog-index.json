@@ -1,7 +1,37 @@
 {
-  "stand": "2026-12-10T06:50:31+00:00",
-  "anzahl": 47,
+  "stand": "2026-12-11T06:50:17+00:00",
+  "anzahl": 49,
   "beitraege": [
+    {
+      "id": "6b1a9bec4456de0001876403",
+      "slug": "nano-banana-3-bildbearbeitung-kmu",
+      "titel": "Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll",
+      "status": "published",
+      "veroeffentlicht": "2026-12-10",
+      "geaendert": "2026-12-10",
+      "kategorie": "Entwicklungen",
+      "interne_tags": [
+        "#empfehlung"
+      ],
+      "teaser": "Googles neues Bildmodell soll nur das ändern, was du ändern willst. Für Werbemotive mit wechselnden Preisen spannend – bewiesen ist das noch nicht.",
+      "url": "https://www.kleinmittelki.de/nano-banana-3-bildbearbeitung-kmu/",
+      "zwischenueberschriften": [
+        "Was ist passiert?",
+        "Meine Einordnung",
+        "Was bedeutet das für den Mittelstand?",
+        "Ein Gedanke zum Mitnehmen",
+        "Zum Originalartikel"
+      ],
+      "quellen": [
+        "https://blog.google/intl/de-de/produkte/suchen-entdecken/nano-banana-3/"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/ai-act-ki-bilder-kennzeichnen/",
+        "https://www.kleinmittelki.de/ki-plakate-muessen-nicht-nach-ki-aussehen/"
+      ],
+      "zahlen": [],
+      "woerter": 371
+    },
     {
       "id": "6b1709c759b925000133b2f5",
       "slug": "10-was-chatgpt-uber-deinen-betrieb-sagt",
@@ -1289,6 +1319,56 @@
       ],
       "zahlen": [],
       "woerter": 284
+    },
+    {
+      "id": "6b1a94754456de00018763fb",
+      "slug": "welche-ki-fuer-welche-aufgabe-spickzettel",
+      "titel": "Welche KI für welche Aufgabe? Ein Spickzettel für deinen Betrieb",
+      "status": "draft",
+      "veroeffentlicht": "",
+      "geaendert": "2026-12-10",
+      "kategorie": "Leitfäden",
+      "interne_tags": [
+        "#wissen",
+        "#zur-freigabe"
+      ],
+      "teaser": "Sieben KI-Assistenten, sechs typische Büroaufgaben, dazu Preise und Datenort. Eine Übersicht zum Ausdrucken und Weitergeben.",
+      "url": "https://www.kleinmittelki.de/p/fe2d09b1-9554-44bd-be05-9eb1c0c02009/",
+      "zwischenueberschriften": [
+        "Der Spickzettel auf einen Blick",
+        "Was hinter den Strichen steckt",
+        "Was es im Team kostet und wo die Daten liegen",
+        "Und Grok?",
+        "Zum Ausprobieren: Zwei Aufgaben, zwei Assistenten",
+        "Meine Einschätzung",
+        "Ein Gedanke zum Mitnehmen",
+        "Quellen"
+      ],
+      "quellen": [
+        "https://aierfolg.de/ki/welche-ki-ist-die-beste/",
+        "https://arena.ai/leaderboard",
+        "https://artificialanalysis.ai/text-to-image",
+        "https://claude.com/pricing",
+        "https://help.openai.com/de-de/articles/8792828-chatgpt-business-overview",
+        "https://mistral.ai/pricing",
+        "https://proton.me/de/business/blog/microsoft365-copilot-flex-routing",
+        "https://workspace.google.com/pricing?hl=de",
+        "https://www.microsoft.com/de-de/microsoft-365-copilot/pricing",
+        "https://www.perplexity.ai/enterprise/pricing",
+        "https://x.ai/news/grok-business"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/chatgpt-claude-gemini-ki-modelle-erklaert/",
+        "https://www.kleinmittelki.de/ki-ergebnisse-pruefen-leitfaden/",
+        "https://www.kleinmittelki.de/ki-plakate-muessen-nicht-nach-ki-aussehen/"
+      ],
+      "zahlen": [
+        "Bitte ersetzen oder freigeben. (3) Copilot-Aktionspreis 15,60 € gilt nur bis 31.12.2026 – erscheint der Beitrag später, Zeile in der Grafik anpassen. (4) Preise und Datenorte Stand 10.12.2026.",
+        "Die Team-Tarife kosten ähnlich viel, meist 13 bis 30 Euro oder Dollar pro Person und Monat.",
+        "Microsoft 365 Copilot Business kostet 18,20 Euro, bis Ende 2026 gibt es einen Aktionspreis von 15,60 Euro.",
+        "Bei Google ist Gemini in Workspace Business Standard für 13,60 Euro enthalten, inklusive Mail und Office-Programmen."
+      ],
+      "woerter": 1412
     },
     {
       "id": "6b171d3d59b925000133b2fe",
