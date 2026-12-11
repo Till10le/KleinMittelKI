@@ -11,7 +11,7 @@ vorschaubild: vorschaubild.png
 titelbild: titel-ki-lokal-nutzen-open-weight-modelle.jpg
 ---
 
-INTERN – vor Veröffentlichung entfernen: Wissensbeitrag aus Tills eigenem Wissensartikel, mit Till im Chat am 07.12.2026 erarbeitet und zweimal gegen die Quellen geprüft (Claude). Vorschlag der Redaktion ist der zweite Absatz unter „Was das für den Mittelstand bedeutet“ (Ich-Form). Die Erklärbilder zeigen fiktive Motive, keinen Test, und sind so gekennzeichnet. Am 10.12.2026 auf Tills Wunsch alle Kasten- und Tabellen-Grafiken durch bildhafte Erklärbilder ersetzt („Neu und bildhaft“); die Lizenz-Tabelle ist jetzt eine kurze Liste. Modelle und Preise bei IONOS und STACKIT ändern sich laufend.
+INTERN – vor Veröffentlichung entfernen: Wissensbeitrag aus Tills eigenem Wissensartikel, mit Till im Chat erarbeitet und am 07.12. sowie 11.12.2026 gegen die Quellen geprüft (Claude). Vorschlag der Redaktion ist der zweite Absatz unter „Was das für den Mittelstand bedeutet“ (Ich-Form). Die Erklärbilder zeigen fiktive Motive, keinen Test, und sind so gekennzeichnet. Am 10.12.2026 auf Tills Wunsch alle Kasten- und Tabellen-Grafiken durch bildhafte Erklärbilder ersetzt („Neu und bildhaft“). Am 11.12.2026 auf Tills Wunsch final geschärft: Maschinen-Vergleich für Open Weights, Abschnitt „Welcher Weg passt zu deinem Betrieb?“, Beispiel-Anfrage zum Reinkopieren, Hoster erklärt; Preise IONOS/STACKIT neu geprüft.
 
 Stell dir vor, eine Kundin schickt dir eine vertrauliche Anfrage: Grundriss, Budget, Wunschtermin. Du willst sie schnell zusammenfassen lassen. Der übliche Weg führt in einen Online-Dienst wie ChatGPT. Es gibt aber einen zweiten: Die KI läuft auf deinem eigenen Rechner, und die Anfrage verlässt das Haus nicht.
 
@@ -25,15 +25,15 @@ Möglich machen das sogenannte Open-Weight-Modelle, KI-Modelle zum Herunterladen
 
 Ein KI-Modell lernt im Training aus riesigen Textmengen. Dabei stellt es Milliarden Zahlenwerte ein, die sogenannten Gewichte, auf Englisch weights. Man kann sie sich wie die Stellschrauben einer sehr komplexen Maschine vorstellen: Keine einzelne Schraube speichert eine Antwort, erst das Zusammenspiel erzeugt sie. Wie viele Stellschrauben ein Modell hat, steht oft im Namen. 20B bedeutet rund 20 Milliarden, man spricht von Parametern.
 
-Bei den bekannten KI-Diensten bleiben diese Gewichte beim Hersteller, du mietest nur den Zugang. Bei einem Open-Weight-Modell stellt der Hersteller sie zum Download bereit. Das Training hat er schon erledigt, du kannst das fertige Modell selbst betreiben. Dafür brauchst du ein Programm wie LM Studio, das sich bedienen lässt wie ein gewohnter Chat und seit Juli 2025 auch im Betrieb kostenlos ist. Wie Anwendung und Modell zusammenhängen, erklärt der Beitrag [ChatGPT ist nicht das KI-Modell](https://www.kleinmittelki.de/chatgpt-claude-gemini-ki-modelle-erklaert/).
+Bei ChatGPT und Co. ist das wie bei einer Maschine, die in der Halle des Herstellers steht: Du schickst deinen Auftrag hin und bekommst das Ergebnis zurück. Die Gewichte verlassen den Hersteller nie. Bei einem Open-Weight-Modell stellt der Hersteller dir die fertig eingestellte Maschine zum Mitnehmen hin. Du kannst sie in deine eigene Werkstatt stellen, also auf deinen Rechner. Dann sind Strom, Platz und Wartung aber auch deine Sache. Bedienen lässt sich das Modell mit einem Programm wie LM Studio, das aussieht wie ein gewohnter Chat und seit Juli 2025 auch im Betrieb kostenlos ist. Wie Anwendung und Modell zusammenhängen, erklärt der Beitrag [ChatGPT ist nicht das KI-Modell](https://www.kleinmittelki.de/chatgpt-claude-gemini-ki-modelle-erklaert/).
 
 Übrigens: Open Weight ist nicht dasselbe wie Open Source. Für echte Open-Source-KI verlangt die Open Source Initiative zusätzlich den nötigen Code und ausreichende Angaben zu den Trainingsdaten. Für deinen Betrieb zählt vor allem die Lizenz, dazu weiter unten mehr.
 
 ## Was eine KI auf dem eigenen Rechner kann und was nicht
 
-Hier liegt das größte Missverständnis. Die besten offenen Modelle sind tatsächlich stark: Im AI Index 2026 der Universität Stanford liegt das beste offene Modell in der Arena-Rangliste nur knapp hinter dem besten geschlossenen, mit 1.454 zu 1.503 Punkten. Doch diese Spitzenmodelle sind riesig. Amazons neues Modell Ergo hat 1,1 Billionen Parameter, Kimi K3.1 Pro von Moonshot AI sogar 2,8 Billionen. Sie laufen nur im Rechenzentrum.
+Hier liegt das größte Missverständnis. Die besten offenen Modelle sind tatsächlich stark: Im AI Index 2026 der Universität Stanford liegt das beste offene Modell in der Arena, einer Rangliste auf Basis von Nutzerbewertungen, nur knapp hinter dem besten geschlossenen: 1.454 zu 1.503 Punkte. Doch diese Spitzenmodelle sind riesig. Amazons neues Modell Ergo hat 1,1 Billionen Parameter, Kimi K3.1 Pro von Moonshot AI sogar 2,8 Billionen. Sie laufen nur im Rechenzentrum.
 
-Auf einen guten Bürorechner passen Modelle bis etwa 20 oder 30 Milliarden Parameter. Die sind deutlich schwächer. OpenAI vergleicht sein offenes Modell gpt-oss-20b, das mit 16 GB Speicher auskommt, selbst mit o3-mini, einem eigenen Cloud-Modell von Anfang 2025. Für viele Alltagsaufgaben reicht das gut, für knifflige Analysen weniger.
+Auf einen guten Büro-Laptop passen Modelle bis etwa 20 Milliarden Parameter, mit mehr Speicher auch etwas größere. Die sind deutlich schwächer. OpenAI vergleicht sein offenes Modell gpt-oss-20b, das mit 16 GB Speicher auskommt, selbst mit o3-mini, einem eigenen Cloud-Modell von Anfang 2025. Für viele Alltagsaufgaben reicht das gut, für knifflige Analysen weniger. Dass nicht jede Aufgabe das stärkste Modell braucht, zeigt auch der Beitrag [Mit Kanonen auf Spatzen](https://www.kleinmittelki.de/modellwahl-kanonen-auf-spatzen/).
 
 ![Erklärbild: Zwei Laptops mit lokaler KI ohne Internet. Links fasst die KI eine Kundenanfrage zu einer neuen Küche in drei Punkten zusammen, gut lösbar. Rechts soll sie zwei Lieferverträge vergleichen und liefert eine Antwort, die sicher klingt, aber Lücken haben kann.](kmk-open-weights-e1.png "Fiktives Motiv, kein Test. Wie gut es für deine Aufgaben reicht, zeigt am besten ein eigener Versuch.")
 
@@ -49,9 +49,9 @@ Ein lokales Modell ist dabei nicht automatisch dicht. Websuche, externe Schnitts
 
 ### Der Mittelweg: offene Modelle aus deutschen Rechenzentren
 
-Für viele Betriebe ist Weg 2 der realistischste: keine eigene Hardware, trotzdem ein offenes Modell, das in Deutschland rechnet. Zwei Beispiele, keine Empfehlung: Der IONOS AI Model Hub bietet unter anderem gpt-oss-120b, Qwen3.8-27B und Mistral Small an, gehostet in Deutschland. STACKIT aus Neckarsulm hat mit AI Model Serving ein ähnliches Angebot, unter anderem mit Gemma 4 und gpt-oss, und eine kostenlose Testphase von 30 Tagen nach Prüfung der Anmeldung.
+Für viele Betriebe ist Weg 2 der realistischste. Ein Hoster ist ein Anbieter, der Rechenleistung in seinem Rechenzentrum vermietet. Du brauchst also keine eigene Hardware und bekommst trotzdem ein offenes Modell, das in Deutschland rechnet. Zwei Beispiele, keine Empfehlung: Der IONOS AI Model Hub bietet unter anderem gpt-oss-120b, Qwen3.8-27B und Mistral Small an, laut Anbieter gehostet in Deutschland. STACKIT hat mit AI Model Serving ein ähnliches Angebot in seiner Region Deutschland-Süd, unter anderem mit Gemma 4 und gpt-oss, und eine kostenlose Testphase von 30 Tagen nach Prüfung der Anmeldung.
 
-Abgerechnet wird nach Nutzung, in sogenannten Tokens, also Textbausteinen. Bei IONOS kostet gpt-oss-120b 0,15 Euro pro Million Tokens für die Eingabe und 0,65 Euro für die Antwort. Geht man von einer Kundenanfrage mit rund 2.000 Tokens und einer Antwort mit 300 Tokens aus, kosten 1.000 solcher Anfragen etwa 50 Cent. Der Haken: Beide Angebote richten sich an Entwickler und liefern eine technische Schnittstelle, keine fertige Chat-Oberfläche. Für die Arbeit im Team braucht es noch eine Anwendung davor, die etwa ein IT-Dienstleister einrichtet.
+Abgerechnet wird nach Nutzung, in sogenannten Tokens, also Textbausteinen. Bei IONOS kostet gpt-oss-120b 0,15 Euro pro Million Tokens für die Eingabe und 0,65 Euro für die Antwort. Geht man von einer Kundenanfrage mit rund 2.000 Tokens und einer Antwort mit 300 Tokens aus, kosten 1.000 solcher Anfragen etwa 50 Cent. Der Haken: Beide Angebote richten sich an Entwickler und liefern eine technische Schnittstelle, keine fertige Chat-Oberfläche. Für die Arbeit im Team braucht es noch eine Anwendung davor, die etwa ein IT-Dienstleister einrichtet. Für Betriebe mit eigener IT ist genau das ein Vorteil: Über die Schnittstelle lässt sich das Modell in eigene Programme einbauen.
 
 ### Und was ist mit DeepSeek?
 
@@ -86,7 +86,7 @@ Gut geeignet sind Aufgaben, bei denen die Daten sensibel sind und ein Mensch das
 - **Schreinerei:** Eine Kundenanfrage in Stichpunkte und einen Angebotsentwurf verwandeln. Maße, Preise und Termine prüft der Meister.
 - **Maschinenbauer:** Wartungsanleitungen durchsuchen und die Fundstelle anzeigen lassen. Der Techniker gleicht mit dem Original ab.
 - **Steuerkanzlei:** Zuerst mit erfundenen Belegtexten üben, wie das Modell Angaben ordnet. Echte Mandantendaten erst, wenn Berufsgeheimnis und Freigabe geklärt sind.
-- **Bäckerei:** Interne Arbeitsanweisungen durchsuchbar machen. Allergen- und Hygieneangaben bleiben Sache der Fachkraft.
+- **Bäckerei:** Tortenbestellungen aus E-Mails in eine übersichtliche Liste bringen. Namen und Telefonnummern bleiben im Haus, Allergen-Angaben prüft die Fachkraft.
 
 ## Was kostet eine eigene KI?
 
@@ -96,10 +96,22 @@ Der Download ist kostenlos, der Betrieb nicht. Ein Beispiel mit frei angenommene
 
 In diesem Beispiel ist der eigene Rechner teurer, vor allem wegen der IT-Betreuung. Wer schon passende Hardware hat oder sehr viel mit KI arbeitet, kommt auf andere Zahlen. Beim Mittelweg über einen deutschen Hoster zahlst du nur, was du nutzt, dafür kommt die Einrichtung einer Oberfläche dazu. Eine allgemeine Grenze, ab der sich eine eigene KI lohnt, gibt es nicht. Sie lohnt sich vor allem dort, wo ein konkreter Ablauf mit sensiblen Daten davon profitiert.
 
-## So machst du den ersten Offline-Test
+## Welcher Weg passt zu deinem Betrieb?
+
+Es kommt weniger auf die Größe an als auf zwei Fragen: Wie vertraulich sind deine Daten, und wer kümmert sich um die Technik?
+
+- **Kleiner Betrieb ohne heikle Daten, etwa die Bäckerei mit zwei Leuten:** Ein Online-Dienst mit Geschäftskonto bleibt meist der einfachste Weg. Ein lokales Modell lohnt sich zum Ausprobieren, nicht als Pflicht.
+- **Betrieb mit vertraulichen Daten, etwa Steuerkanzlei, Ingenieurbüro oder Arztpraxis:** Hier lohnt sich der Offline-Test. Für den Alltag im Team ist ein offenes Modell bei einem deutschen Hoster oft realistischer als ein eigener Server.
+- **Betrieb mit eigener IT, etwa das IT-Systemhaus mit 50 Leuten:** Deutscher Hoster oder eigener Server, angebunden über die Schnittstelle an eigene Programme. Hier passt der Aufwand am ehesten zu den Leuten, die schon da sind.
+
+## Zum Ausprobieren: dein erster Offline-Test
 
 ```html
-<div class="kmk-kurz" style="border:2px solid #111;border-left:10px solid #D7FF00;padding:18px 22px;margin:28px 0;background:#fff;color:#111"><p style="margin:0 0 12px;font-weight:700;font-size:13px;letter-spacing:3px;text-transform:uppercase;line-height:1.3">Der Offline-Test in vier Schritten</p><ol style="margin:0;padding:0;list-style:none;display:grid;gap:10px;line-height:1.5"><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">1</span><span>LM Studio von der offiziellen Website installieren. Ein Modell passend zum Arbeitsspeicher wählen, etwa gpt-oss-20b oder Gemma 4 in der 12B-Variante.</span></li><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">2</span><span>Das Modell vollständig herunterladen und in LM Studio laden. Die Dateien sind mehrere Gigabyte groß, das kann dauern.</span></li><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">3</span><span>Internetverbindung trennen. Dann mit erfundenen Daten arbeiten, zum Beispiel eine ausgedachte Kundenanfrage zusammenfassen lassen.</span></li><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">4</span><span>Das Ergebnis mit dem Original vergleichen und dieselbe Aufgabe einer freigegebenen Cloud-KI stellen.</span></li></ol></div>
+<div class="kmk-kurz" style="border:2px solid #111;border-left:10px solid #D7FF00;padding:18px 22px;margin:28px 0;background:#fff;color:#111"><p style="margin:0 0 12px;font-weight:700;font-size:13px;letter-spacing:3px;text-transform:uppercase;line-height:1.3">Der Offline-Test in vier Schritten</p><ol style="margin:0;padding:0;list-style:none;display:grid;gap:10px;line-height:1.5"><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">1</span><span>LM Studio von der offiziellen Website installieren. Ein Modell passend zum Arbeitsspeicher wählen, etwa gpt-oss-20b oder Gemma 4 in der 12B-Variante.</span></li><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">2</span><span>Das Modell vollständig herunterladen und in LM Studio laden. Die Dateien sind mehrere Gigabyte groß, das kann dauern.</span></li><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">3</span><span>Internetverbindung trennen. Dann nur mit erfundenen Daten arbeiten, zum Beispiel mit der Beispiel-Anfrage unten.</span></li><li style="margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start"><span style="background:#D7FF00;font-weight:700;text-align:center;line-height:30px;height:30px">4</span><span>Das Ergebnis mit dem Original vergleichen. Dann dieselbe Aufgabe dem KI-Dienst stellen, den du schon nutzt, und beide Antworten nebeneinanderlegen.</span></li></ol></div>
+```
+
+```html
+<div class="kmk-prompt"><p class="kmk-prompt__label">Beispiel zum Reinkopieren (erfundene Anfrage)</p><p class="kmk-prompt__text">„Fasse diese Anfrage in drei Stichpunkten zusammen: Was wünscht die Kundin, welches Budget, bis wann? Erfinde nichts dazu. Anfrage: Guten Tag, wir möchten unsere Küche erneuern. Die Wand ist 4,20 Meter lang, gern Eiche hell. Unser Budget liegt bei höchstens 18.000 Euro. Fertig sein sollte alles bis Ende März. Viele Grüße, Familie Albrecht“</p></div>
 ```
 
 Klappt der Test, weißt du, dass das Modell lokal rechnet und wie gut es deine Aufgabe löst. Eine Sicherheitsfreigabe ist das noch nicht. Echte Daten kommen erst nach interner Freigabe ins Spiel.
@@ -123,7 +135,7 @@ Welche Aufgabe würdest du einer KI sofort geben, wenn die Daten dein Haus nicht
 
 ## Quellen
 
-Abgerufen am 07.12.2026, zuletzt geprüft am 07.12.2026
+Abgerufen am 07.12.2026, zuletzt geprüft am 11.12.2026
 
 - [Amazon: Introducing Amazon Ergo (01.12.2026)](https://www.aboutamazon.com/amazon-ergo)
 - [Amazon: Ergo Open-Weights License](https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md)
@@ -133,6 +145,7 @@ Abgerufen am 07.12.2026, zuletzt geprüft am 07.12.2026
 - [OpenAI: Introducing gpt-oss (05.08.2025)](https://openai.com/index/introducing-gpt-oss/)
 - [IONOS: AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub)
 - [STACKIT: AI Model Serving](https://stackit.com/en/products/data-ai/stackit-ai-model-serving)
+- [STACKIT-Dokumentation: Regions (EU01 Deutschland)](https://docs.stackit.cloud/platform/regions/)
 - [Berliner Beauftragte für Datenschutz und Informationsfreiheit: Pressemitteilung zu DeepSeek (27.06.2025)](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/2025/20250627-BlnBDI-PM-DeepSeek.pdf)
 - [LM Studio: Offline Operation](https://lmstudio.ai/docs/app/offline)
 - [LM Studio: LM Studio is free for use at work (08.07.2025)](https://lmstudio.ai/blog/free-for-work)
