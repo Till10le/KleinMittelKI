@@ -47,7 +47,7 @@ Wer etwas einträgt oder verschiebt, pflegt diese Tabelle. Status: `eingeplant` 
 | Do 10.12. 7:00 | – | leer geblieben (kein Kandidat; Lauf 10.12. 7:47) |
 | Di 15.12. 7:00 | Kandidat: ki-recherche-assistent-selbstversuch (ohne Freigabe) + Newsletter #11 (7:05) | wartet-auf-till |
 | Do 10.12. 18:47 (Ausnahme, Till: sofort) | nano-banana-3-bildbearbeitung-kmu („Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll“) | sofort freigegeben (Till im Chat 10.12. 17:58); veröffentlicht 18:50 über `abarbeiten` (Lauf 10.12. 18:47); zählt für KW 50 |
-| Fr 11.12. 12:47 (Ausnahme, Till: „Veröffentlichen“ 10.12. 22:50) | ki-lokal-nutzen-open-weight-modelle („Eigene KI statt ChatGPT …“) | Lauf 11.12. 7:47 aktualisiert den Entwurf mit neuen Bildern; danach Freigabe aus Tills Chat, Veröffentlichung im Lauf 12:47; zählt für KW 50 |
+| sofort nach Freigabe (Ausnahme, Till: „Veröffentlichen“ 10.12. 22:50) | ki-lokal-nutzen-open-weight-modelle („Eigene KI statt ChatGPT …“) | Erster Lauf nach dem Merge aktualisiert den Entwurf (neue Bilder, finaler Text 11.12.); danach Freigabe aus Tills Chat, Veröffentlichung im nächsten Lauf; zählt für KW 50 |
 | Do 17.12. 7:00 | – | frei |
 | Di 22.12. 7:00 | – | frei |
 | Do 24.12. 7:00 | – | frei |
