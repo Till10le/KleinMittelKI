@@ -1,0 +1,31 @@
+{
+  "id": "6b171d3d59b925000133b2fe",
+  "uuid": "2a347d4a-dce0-493c-9645-a1c734f64868",
+  "slug": "ki-lokal-nutzen-open-weight-modelle",
+  "titel": "Eigene KI statt ChatGPT: Wann sich offene KI-Modelle für deinen Betrieb lohnen",
+  "status": "draft",
+  "vorschau": "https://www.kleinmittelki.de/p/2a347d4a-dce0-493c-9645-a1c734f64868/",
+  "admin": "https://klein-mittel-ki.ghost.io/ghost/#/editor/post/6b171d3d59b925000133b2fe",
+  "bilder": {
+    "kmk-open-weights-e1.png": {
+      "hash": "976a151c9fd8a34202a710c024e36e8f8d2f87e30b070350123eae4f13c10a2d",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-open-weights-e1.png"
+    },
+    "kmk-open-weights-e2.png": {
+      "hash": "d25ba7f184695401d3b0153af4374b4efbe10f6b3a2ca7e23f7d936e4d477f7d",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-open-weights-e2.png"
+    },
+    "kmk-open-weights-e3.png": {
+      "hash": "0aae476bd560bf6e211e1b09e3d2c905666a1ff378c27f7eb9df922b89bd22ad",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-open-weights-e3.png"
+    },
+    "kmk-open-weights-e4.png": {
+      "hash": "b51254d2610a691efe95c49e960d633713d70cc50b4d0ba1bafc7bec94446963",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-open-weights-e4.png"
+    }
+  },
+  "titelbild_url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/titel-ki-lokal-nutzen-open-weight-modelle.jpg",
+  "titelbild_hash": "19193061dce1e902e1f7ff2ea0c93514968bdc1150bf4a1a179389a03c4a7d3a",
+  "vorschaubild_url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/vorschaubild-2.png",
+  "vorschaubild_hash": "886b26fb4f88cf9d8c0eb11a0823f721cc124aa3c52613a131536e4fffc4be5d"
+}

@@ -25,6 +25,19 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 
 ## Aktiv
 
+### ki-lokal-nutzen-open-weight-modelle
+- Status: geprueft
+- Titel (Arbeitstitel): Eigene KI statt ChatGPT: Wann sich offene KI-Modelle für deinen Betrieb lohnen
+- Rubrik/Kategorie: Wissen / Grundlagen
+- Format: Langtext
+- Quelle: Tills eigener Wissensartikel (07.12.2026) plus Originalquellen in `entwuerfe/ki-lokal-nutzen-open-weight-modelle/quellen.md`
+- Worum es geht: Open-Weight-Modelle zum Herunterladen – was ein Bürorechner damit schafft, drei Betriebswege (Online-Dienst, deutscher Hoster, eigener Rechner), Hardware, Lizenzen, Kosten, Offline-Test.
+- Warum für KMU: Betriebe, die wegen vertraulicher Daten (Kundenanfragen, Mandantendaten) bisher auf KI verzichten; Schreinerei, Maschinenbauer, Steuerkanzlei, Bäckerei als Beispiele.
+- Unsere Idee: Wissensbeitrag mit vier bildhaften Erklärbildern und eigenem Titelbild.
+- Braucht von Till: nichts (Till im Chat 10.12.2026 22:50 „Veröffentlichen“, 22:53 „Neu und bildhaft“); Freigabe wird nach dem Aktualisieren in Ghost aus dem Chat eingetragen.
+- Verlauf: 2026-12-07 Claude (Chat mit Till): Entwurf direkt in Ghost angelegt (id 6b171d3d59b925000133b2fe), zweimal gegen Quellen geprüft.
+- Verlauf: 2026-12-10 Claude (Chat mit Till): Auf Tills Wunsch alle Kasten-/Tabellen-Grafiken durch bildhafte Erklärbilder ersetzt, neues Titelbild, Beitrag als `beitrag.md` mit `ghost.json` (id) ins Repo. **Autor und Grafik: nicht neu schreiben oder neu gestalten.** Nur `ghost.py draft` (aktualisiert denselben Entwurf).
+
 ### nano-banana-3-bildbearbeitung-kmu
 - Status: veroeffentlicht
 - Titel (Arbeitstitel): Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll

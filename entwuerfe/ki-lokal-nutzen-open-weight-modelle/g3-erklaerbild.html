@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#5B5B55;--lime:#D7FF00;--cream:#FBF7EF;--wood:#C8955A;--wood2:#A8743E;--paper:#fff;--line:#E2E2DE}
+body{width:1200px;height:940px;background:#fff;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased;position:relative;overflow:hidden}
+.frame{position:absolute;inset:0;background:#fff;padding:60px 66px 0}
+.kicker{display:inline-block;font-weight:600;font-size:22px;letter-spacing:4px;text-transform:uppercase}.kicker::after{content:"";display:block;height:7px;background:var(--lime);margin-top:11px}
+h1{font-family:"Schibsted";font-weight:700;font-size:48px;line-height:1.06;letter-spacing:-1px;margin-top:24px}
+h1 span{display:block}
+.step{display:flex;align-items:center;gap:12px;font-weight:600;font-size:17px;letter-spacing:2.4px;text-transform:uppercase;color:var(--grey);margin-bottom:16px;height:30px}
+.step b{font-size:15px;font-weight:600;background:var(--ink);color:var(--lime);padding:5px 8px;letter-spacing:1px}
+.status{margin-top:20px;display:flex;align-items:center;gap:10px;font-size:19px;font-weight:600}
+.dot{width:12px;height:12px;flex:none}
+.sub{margin-top:6px;font-size:16px;color:var(--grey);font-weight:500;line-height:1.4}
+.pin{position:absolute;width:30px;height:30px;background:var(--ink);color:var(--lime);font-weight:600;font-size:16px;display:grid;place-items:center;outline:3px solid #fff}
+.zone{position:absolute;border:2px dashed #111}
+.legend{margin-top:12px;display:grid;gap:8px;font-size:16px;color:var(--grey);font-weight:500}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend b{width:22px;height:22px;background:var(--ink);color:var(--lime);font-family:"Schibsted";font-size:12px;display:grid;place-items:center;flex:none}
+.note{border-left:6px solid var(--lime);padding:4px 0 4px 16px;font-size:19px;line-height:1.4;font-weight:500}
+.note b{font-family:"Schibsted";font-weight:700}
+.foot{position:absolute;left:66px;right:66px;bottom:40px;display:flex;justify-content:space-between;font-size:17px;color:var(--grey);font-weight:500;border-top:1.5px solid #111;padding-top:16px}
+.foot strong{color:var(--ink);font-weight:600}
+.edge{position:absolute;left:0;right:0;bottom:0;height:12px;background:var(--lime)}
+/* Laptop-Motiv */
+.laptop{position:relative}
+.laptop .lid{background:#2A2A2A;border-radius:14px 14px 4px 4px;padding:12px 12px 14px}
+.laptop .scr{background:#fff;border-radius:3px;overflow:hidden;position:relative}
+.laptop .base{height:16px;background:linear-gradient(#D9D9D4,#BDBDB7);margin:0 -26px;clip-path:polygon(0 0,100% 0,96% 100%,4% 100%);border-radius:0 0 6px 6px}
+.laptop .base::after{content:"";display:block;width:90px;height:6px;margin:0 auto;background:#A9A9A3;border-radius:0 0 6px 6px}
+.bar{display:flex;align-items:center;justify-content:space-between;background:#F1F1EC;border-bottom:1px solid var(--line);padding:8px 14px;font-size:13px;font-weight:600;color:#45453F}
+.bar .off{display:flex;align-items:center;gap:6px;color:#111}
+.chat{padding:14px 14px 16px;display:grid;gap:10px}
+.me{justify-self:end;max-width:82%;background:#E9E9E3;padding:9px 12px;font-size:15px;line-height:1.35;font-weight:500}
+.ki{justify-self:start;max-width:92%;background:#fff;border:1.5px solid #CFCFC9;padding:9px 12px;font-size:15px;line-height:1.45;position:relative}
+.ki ul{list-style:none}.ki li::before{content:"– ";}
+.ring{outline:5px solid var(--lime);outline-offset:4px}
+.att{display:flex;gap:8px}
+.att span{display:flex;align-items:center;gap:6px;border:1.5px solid #CFCFC9;padding:5px 8px;font-size:13px;font-weight:600;background:#fff}
+.att span i{display:block;width:12px;height:15px;background:#fff;border:1.5px solid #111;position:relative}
+
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:40px}
+.dev{height:300px;background:#F4F4EF;outline:1.5px solid var(--line);position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:22px}
+.gb{position:absolute;left:16px;top:16px;font-family:"Schibsted";font-weight:800;font-size:24px;padding:4px 10px;background:#111;color:var(--lime)}
+.gb.l{background:var(--lime);color:#111}
+.dev h3{font-family:"Schibsted";font-weight:700;font-size:24px;margin-top:20px}
+.txt{font-size:17px;line-height:1.45;margin-top:6px}
+.ex{font-size:15px;color:var(--grey);margin-top:8px;line-height:1.4}
+.check{position:absolute;left:66px;right:66px;top:770px;display:grid;grid-template-columns:auto 1fr 1fr;gap:18px;align-items:center}
+.check .t{font-weight:600;font-size:15px;letter-spacing:2.4px;text-transform:uppercase}
+.check .os{border:2px solid #111;padding:12px 16px;font-size:17px;line-height:1.35}
+.check .os b{font-family:"Schibsted"}
+</style></head><body><div class="frame">
+<div class="kicker">Reicht mein Rechner?</div>
+<h1>Der Arbeitsspeicher entscheidet, <span>welches Modell läuft.</span></h1>
+<div class="row">
+ <div><div class="dev"><span class="gb l">ab 16 GB</span><svg width="230" height="160" viewBox="0 0 230 160"><rect x="25" y="4" width="180" height="120" rx="10" fill="#2A2A2A"/><rect x="35" y="14" width="160" height="100" fill="#fff"/>
+<rect x="47" y="28" width="90" height="10" fill="#E9E9E3"/><rect x="47" y="46" width="130" height="10" fill="#E9E9E3"/><rect x="47" y="64" width="110" height="10" fill="#E9E9E3"/>
+<path d="M0 128 H230 L220 146 H10 Z" fill="#CFCFC9"/><rect x="90" y="128" width="50" height="5" fill="#A9A9A3"/></svg></div><h3>Guter Büro-Laptop</h3>
+  <div class="txt">Kleine Modelle bis etwa 20 Milliarden Parameter</div><div class="ex">z. B. gpt-oss-20b, Gemma 4 (12B)</div></div>
+ <div><div class="dev"><span class="gb">24–32 GB+</span><svg width="270" height="190" viewBox="0 0 270 190"><rect x="0" y="10" width="170" height="112" rx="6" fill="#2A2A2A"/><rect x="9" y="19" width="152" height="94" fill="#fff"/>
+<rect x="22" y="32" width="90" height="10" fill="#E9E9E3"/><rect x="22" y="50" width="120" height="10" fill="#E9E9E3"/><rect x="22" y="68" width="100" height="10" fill="#E9E9E3"/>
+<rect x="72" y="122" width="26" height="34" fill="#BDBDB7"/><rect x="44" y="156" width="82" height="8" fill="#A9A9A3"/>
+<rect x="190" y="0" width="74" height="166" fill="#3A3A3A"/><rect x="202" y="16" width="50" height="8" fill="#111"/><rect x="202" y="32" width="50" height="8" fill="#111"/><circle cx="227" cy="140" r="7" fill="#D7FF00"/></svg></div><h3>Workstation</h3>
+  <div class="txt">Mittlere Modelle, längere Texte, flüssigere Antworten</div><div class="ex">z. B. verkleinerte Fassung von Qwen3.8-27B</div></div>
+ <div><div class="dev"><span class="gb">Rechenzentrum</span><svg width="170" height="179" viewBox="0 0 200 210">
+<g><rect x="0" y="0" width="90" height="206" fill="#2A2A2A"/><g fill="#4A4A4A"><rect x="8" y="10" width="74" height="20"/><rect x="8" y="36" width="74" height="20"/><rect x="8" y="62" width="74" height="20"/><rect x="8" y="88" width="74" height="20"/><rect x="8" y="114" width="74" height="20"/><rect x="8" y="140" width="74" height="20"/><rect x="8" y="166" width="74" height="20"/></g>
+<g fill="#D7FF00"><circle cx="72" cy="20" r="3"/><circle cx="72" cy="46" r="3"/><circle cx="72" cy="72" r="3"/><circle cx="72" cy="98" r="3"/><circle cx="72" cy="124" r="3"/><circle cx="72" cy="150" r="3"/><circle cx="72" cy="176" r="3"/></g></g>
+<g transform="translate(106,0)"><rect x="0" y="0" width="90" height="206" fill="#2A2A2A"/><g fill="#4A4A4A"><rect x="8" y="10" width="74" height="20"/><rect x="8" y="36" width="74" height="20"/><rect x="8" y="62" width="74" height="20"/><rect x="8" y="88" width="74" height="20"/><rect x="8" y="114" width="74" height="20"/><rect x="8" y="140" width="74" height="20"/><rect x="8" y="166" width="74" height="20"/></g>
+<g fill="#D7FF00"><circle cx="72" cy="20" r="3"/><circle cx="72" cy="46" r="3"/><circle cx="72" cy="72" r="3"/><circle cx="72" cy="98" r="3"/><circle cx="72" cy="124" r="3"/><circle cx="72" cy="150" r="3"/><circle cx="72" cy="176" r="3"/></g></g></svg></div><h3>Serverschrank</h3>
+  <div class="txt">Große Modelle mit Hunderten Milliarden Parametern</div><div class="ex">z. B. Amazon Ergo mit 1,1 Billionen Parametern</div></div>
+</div>
+<div class="check"><span class="t">So schaust<br>du nach</span>
+ <div class="os"><b>Windows:</b> Einstellungen › System › Info › „Installierter RAM“</div>
+ <div class="os"><b>Mac:</b> Apple-Menü › „Über diesen Mac“</div></div>
+<div class="foot"><span>Vereinfachte Darstellung · Orientierungswerte, keine Kaufempfehlung · Stand: 10.12.2026 · 16 GB: OpenAI</span><strong>kleinmittelki.de</strong></div><div class="edge"></div>
+</div></body></html>
