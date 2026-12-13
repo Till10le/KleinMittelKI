@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-11T06:50:17+00:00",
+  "stand": "2026-12-13T06:51:11+00:00",
   "anzahl": 49,
   "beitraege": [
     {
@@ -1376,7 +1376,7 @@
       "titel": "Eigene KI statt ChatGPT: Wann sich offene KI-Modelle für deinen Betrieb lohnen",
       "status": "draft",
       "veroeffentlicht": "",
-      "geaendert": "2026-12-07",
+      "geaendert": "2026-12-11",
       "kategorie": "Grundlagen",
       "interne_tags": [
         "#wissen",
@@ -1392,7 +1392,8 @@
         "Welches Modell, welche Lizenz?",
         "Wofür sich ein erster Versuch eignet",
         "Was kostet eine eigene KI?",
-        "So machst du den ersten Offline-Test",
+        "Welcher Weg passt zu deinem Betrieb?",
+        "Zum Ausprobieren: dein erster Offline-Test",
         "Worauf du vor dem Einsatz achtest",
         "Was das für den Mittelstand bedeutet",
         "Ein Gedanke zum Mitnehmen",
@@ -1404,6 +1405,7 @@
         "https://cloud.ionos.de/managed/ai-model-hub",
         "https://deepmind.google/models/gemma/gemma-4/",
         "https://docs.mistral.ai/models/model-cards/ministral-3-8b-25-12",
+        "https://docs.stackit.cloud/platform/regions/",
         "https://gemma.ai/models/gemma-4/model-card/",
         "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
         "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
@@ -1424,15 +1426,17 @@
       ],
       "interne_links": [
         "https://www.kleinmittelki.de/chatgpt-claude-gemini-ki-modelle-erklaert/",
-        "https://www.kleinmittelki.de/ki-ergebnisse-pruefen-leitfaden/"
+        "https://www.kleinmittelki.de/ki-ergebnisse-pruefen-leitfaden/",
+        "https://www.kleinmittelki.de/modellwahl-kanonen-auf-spatzen/"
       ],
       "zahlen": [
         "20B bedeutet rund 20 Milliarden, man spricht von Parametern.",
-        "Auf einen guten Bürorechner passen Modelle bis etwa 20 oder 30 Milliarden Parameter.",
+        "Auf einen guten Büro-Laptop passen Modelle bis etwa 20 Milliarden Parameter, mit mehr Speicher auch etwas größere.",
         "Bei IONOS kostet gpt-oss-120b 0,15 Euro pro Million Tokens für die Eingabe und 0,65 Euro für die Antwort.",
-        "Amazon, Meta und Mistral verlangen zum Beispiel eine gesonderte Vereinbarung von Firmen, die das Modell als Dienst an Dritte verkaufen, bei Amazon und Meta ab 20 Millionen US-Dollar Umsatz."
+        "Amazon, Meta und Mistral verlangen zum Beispiel eine gesonderte Vereinbarung von Firmen, die das Modell als Dienst an Dritte verkaufen, bei Amazon und Meta ab 20 Millionen US-Dollar Umsatz.",
+        "Unser Budget liegt bei höchstens 18.000 Euro."
       ],
-      "woerter": 1965
+      "woerter": 2278
     },
     {
       "id": "6b00856644c3dd0001dc17be",
