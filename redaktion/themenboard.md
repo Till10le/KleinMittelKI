@@ -275,6 +275,15 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Braucht von Till: Einschätzung in 2–3 Sätzen; ob er selbst schon Einweisungen gemacht hat (nur dann Ich-Form, sonst INTERN-Vorschlag).
 - Verlauf: 2026-10-25 Ideen (Sonntags-Lauf): vorgeschlagen
 
+### newsletter-2026-12-15
+- Status: newsletter-vorschlag
+- Titel: „#11: KI-Bilder gezielt ändern und richtig kennzeichnen“ (Fassung 1, Hash ac996f8a…)
+- Versand: Dienstag 15.12.2026, 7:05 (erst nach Tills „N ja“, spätestens Mo 14.12. 18:47)
+- Inhalt: 01 Aktuell eingeordnet: Nano Banana 3 (10.12.) · 02 Aktuell eingeordnet: Wann ein KI-Bild einen Hinweis braucht (AI-Act-Beitrag 03.10., Anlass Fristende 2.12.; Wiederholung aus #1 – Frage an Till) · 03 Zahl „59 %“ (Destatis PM 408, 24.11.2026) · 04 Gedanke. Kein Hauptbeitrag freigegeben
+- Vorschau: https://www.kleinmittelki.de/p/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/ · Ghost-ID 6b1e421020bb5e000142b389 · Slug 11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen
+- Datei: entwuerfe/newsletter-2026-12-15/beitrag.md
+- Verlauf: 2026-12-13 Lauf 7:47: Autor Fassung 1, Prüfer Runde 1 fünf Mängel (u. a. Wiederholung aus #1, Rechtsaussage zu scharf, „Bilder“ statt „Bilder, Videos, Ton und Audio“) → überarbeitet, Runde 2 bestanden (Übergangsfrist und SynthID/C2PA an Kommissions-FAQ und Google-Blog geprüft); `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006).
+
 ### newsletter-2026-12-01
 - Status: versendet (von Till selbst in Ghost umgeschrieben und am Di 01.12. 7:05 versendet, gleicher Slug `9-was-dein-team-mit-ki-schon-macht`, Ghost-ID 6b0bccbc…; ohne Eintrag in freigaben.jsonl – Lauf 01.12. 7:47). Lokale Fassung 1 in beitrag.md ist nicht der versendete Text: 01 ist jetzt der IU-Beitrag, dazu „Kurz vorab: Danke“ zur Ablage.
 - Titel: „#9: Was dein Team mit KI schon macht“ (Fassung 1, Hash 094218e9…)
