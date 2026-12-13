@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<!-- Karussell-Kachel 1080 x 1350 (Instagram/LinkedIn), Rendern: tools/erklaerbild.py <datei> --out <png> -->
+<style>@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#45453F;--lime:#D7FF00;--green:#245A43;--cream:#FBF7EF;--paper:#F4F3EE}
+body{width:540px;height:675px;background:#fff;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased;position:relative;overflow:hidden}
+.frame{position:absolute;inset:0;padding:32px 32px 0}
+.kicker{display:inline-block;font-weight:600;font-size:13px;letter-spacing:3px;text-transform:uppercase}
+.kicker::after{content:"";display:block;height:5px;background:var(--lime);margin-top:8px}
+h1{font-family:"Schibsted";font-weight:700;font-size:31px;line-height:1.08;letter-spacing:-.6px;margin-top:16px}
+.txt{font-size:15.5px;line-height:1.4;font-weight:500}
+.txt b{font-weight:700}
+.foot{position:absolute;left:32px;right:32px;bottom:22px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-size:10.5px;line-height:1.35;color:var(--grey);font-weight:500;border-top:1px solid #111;padding-top:9px}
+.foot strong{color:var(--ink);font-weight:600;font-size:11.5px;white-space:nowrap}
+.edge{position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--lime)}
+.step{display:flex;align-items:center;gap:8px;font-weight:600;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--grey);margin-bottom:8px}
+.step b{font-size:10.5px;background:var(--ink);color:var(--lime);padding:3px 6px;letter-spacing:1px}
+/* Plakat (fiktive Bäckerei), Originalgröße 320 x 400, skaliert per zoom */
+.card{position:relative;width:320px;height:400px;background:var(--cream);outline:1.5px solid #E2E2DE}
+.clip{position:absolute;inset:0;overflow:hidden}
+.brand{position:absolute;left:26px;top:24px;color:var(--green)}
+.brand small{display:block;font-size:10.5px;letter-spacing:2.6px;font-weight:600;opacity:.75}
+.brand strong{font-family:"Schibsted";font-weight:800;font-size:21px;letter-spacing:.3px}
+.hl{position:absolute;left:26px;top:80px;font-family:"Schibsted";font-weight:700;font-size:33px;line-height:1.02;letter-spacing:-.6px}
+.prod{position:absolute;left:50%;top:170px;transform:translateX(-50%);width:186px}
+.band{position:absolute;left:0;right:0;bottom:0;height:100px;background:var(--green);color:#fff;padding:14px 26px}
+.band small{font-size:14px;opacity:.85;font-weight:500}
+.band strong{display:block;font-family:"Schibsted";font-weight:800;font-size:46px;letter-spacing:-1px;line-height:1.1;margin-top:2px}
+.bad .brand strong{font-family:"Instrument";font-weight:500;transform:skewX(-10deg);display:inline-block;letter-spacing:0;font-size:22px}
+.bad .hl{font-family:"Instrument";font-weight:500;font-size:31px;letter-spacing:-.2px;top:84px}
+.bad .band{background:#3F8A70}
+.ok-ring{position:absolute;left:14px;bottom:4px;width:160px;height:56px;border:5px solid var(--lime)}
+.pin{position:absolute;width:30px;height:30px;background:var(--ink);color:var(--lime);font-weight:600;font-size:16px;display:grid;place-items:center;outline:3px solid #fff}
+.zone{position:absolute;border:2px dashed #111}
+.lg{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:500;color:var(--grey)}
+.lg b{width:19px;height:19px;background:var(--ink);color:var(--lime);font-size:11px;display:grid;place-items:center;flex:none}
+.arrow svg{display:block}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="cr" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#F2C784"/><stop offset=".55" stop-color="#DDA05A"/><stop offset="1" stop-color="#B06E32"/></radialGradient>
+<radialGradient id="bun" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#C98A4B"/><stop offset=".6" stop-color="#9A5A26"/><stop offset="1" stop-color="#6E3B16"/></radialGradient>
+<radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(60,40,20,.28)"/><stop offset="1" stop-color="rgba(60,40,20,0)"/></radialGradient>
+<g id="croissant"><ellipse cx="105" cy="122" rx="92" ry="12" fill="url(#sh)"/>
+<g stroke="#9C5E28" stroke-width="1.6" fill="url(#cr)">
+<ellipse cx="18" cy="92" rx="14" ry="17" transform="rotate(-52 18 92)"/><ellipse cx="192" cy="92" rx="14" ry="17" transform="rotate(52 192 92)"/>
+<ellipse cx="42" cy="78" rx="22" ry="27" transform="rotate(-36 42 78)"/><ellipse cx="168" cy="78" rx="22" ry="27" transform="rotate(36 168 78)"/>
+<ellipse cx="72" cy="66" rx="28" ry="35" transform="rotate(-18 72 66)"/><ellipse cx="138" cy="66" rx="28" ry="35" transform="rotate(18 138 66)"/>
+<ellipse cx="105" cy="62" rx="34" ry="42"/></g>
+<g fill="none" stroke="rgba(255,240,210,.55)" stroke-width="3" stroke-linecap="round"><path d="M92 34 Q105 28 118 34"/><path d="M60 42 Q70 36 82 40"/><path d="M128 40 Q140 36 150 42"/></g></g>
+<g id="roll"><ellipse cx="105" cy="122" rx="86" ry="12" fill="url(#sh)"/>
+<ellipse cx="105" cy="74" rx="82" ry="48" fill="url(#bun)" stroke="#5E3112" stroke-width="1.6"/>
+<path d="M52 64 Q105 40 158 64" fill="none" stroke="#F5DDB5" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+<g fill="#fff" opacity=".85"><circle cx="78" cy="88" r="2.4"/><circle cx="104" cy="96" r="2.4"/><circle cx="130" cy="86" r="2.4"/><circle cx="92" cy="78" r="2"/><circle cx="118" cy="76" r="2"/></g></g>
+</defs></svg><div class="frame">
+<div class="kicker">Wo es bisher hakt</div>
+<h1>Vier Änderungen,<br>nur eine war gewollt</h1>
+
+<div style="display:flex;gap:22px;align-items:flex-start;margin-top:24px">
+ <div><div class="card bad" style="zoom:0.8"><div class="clip">
+<div class="brand"><small>BÄCKEREI</small><strong>Morgenbrod</strong></div>
+<div class="hl">Unser<br>Wochenangebot</div>
+<svg class="prod" viewBox="0 0 210 136"><use href="#roll"/></svg>
+<div class="band"><small>Croissant, frisch gebacken</small><strong>2,10 €</strong></div><div class="zone" style="left:16px;top:18px;width:150px;height:58px"></div>
+<div class="zone" style="left:16px;top:76px;width:290px;height:84px"></div>
+<div class="zone" style="left:58px;top:166px;width:204px;height:124px"></div>
+<div class="zone" style="left:8px;top:306px;width:304px;height:86px;border-color:#fff"></div>
+</div><div class="pin" style="left:152px;top:8px">1</div><div class="pin" style="left:290px;top:62px">2</div>
+<div class="pin" style="left:248px;top:152px">3</div><div class="pin" style="left:298px;top:292px">4</div></div></div>
+ <div style="padding-top:4px">
+  <div class="lg" style="margin-bottom:10px"><b>1</b>Logo verändert</div>
+  <div class="lg" style="margin-bottom:10px"><b>2</b>Schrift getauscht</div>
+  <div class="lg" style="margin-bottom:10px"><b>3</b>Produkt ausgetauscht</div>
+  <div class="lg"><b>4</b>Markenfarbe heller</div>
+ </div>
+</div>
+<p class="txt" style="margin-top:18px">Bisher hat KI beim Korrigieren oft den Rest des Bildes gleich mit verändert. Ob Nano Banana&nbsp;3 das löst, muss sich in der Praxis zeigen.</p>
+<div class="foot"><span>Vereinfachte Darstellung, fiktives Motiv · keine Ausgabe von Nano Banana 3 · Stand: 10.12.2026</span><strong>kleinmittelki.de</strong></div><div class="edge"></div>
+</div></body></html>

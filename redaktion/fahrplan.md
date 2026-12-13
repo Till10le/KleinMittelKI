@@ -40,13 +40,13 @@ Wer etwas einträgt oder verschiebt, pflegt diese Tabelle. Status: `eingeplant` 
 | Mo 23.11. (Ausnahme, Till selbst) | pwc-mittelstand-ki-controlling | von Till direkt in Ghost veröffentlicht (Index, Lauf 26.11. 7:47); zählt für KW 48 |
 | Di 24.11. 7:00 | – kein Hauptbeitrag. pwc-mittelstand-ki-controlling hat Till selbst am Mo 23.11. in Ghost veröffentlicht (Index); preisrunde-mit-ki-praxistest bleibt Entwurf. eu-produkthaftung-software-ki von Till abgelehnt (Chat 20.11. 19:06: „0,0 Mehrwert für KMUs“), bleibt nur Entwurf. Newsletter #8 ohne „N ja“ | leer geblieben; Redaktions-Entwurf #8 nicht versendet (keine Freigabe; Lauf 26.11. 7:47) · **Korrektur Lauf 29.11. 7:47:** Till hat am 24.11. selbst #8 „Die Ablage, die für mich mitdenkt“ versendet (23 Empfänger) und am 23.11. `ki-ablage-selbstversuch` veröffentlicht – beides außerhalb der Redaktion |
 | Do 26.11. 7:00 | – | leer geblieben (kein Kandidat; Lauf 26.11. 7:47) |
-| Di 01.12. 7:00 | Newsletter #9 (7:05), von Till selbst überarbeitet und versendet; kein Hauptbeitrag der Redaktion. iu-studie-ki-mehrarbeit hat Till selbst am So 30.11. 20:16 veröffentlicht (zählt für KW 49). ki-recherche-assistent-selbstversuch bleibt Kandidat ohne Freigabe | Newsletter versendet 7:05 (Index, Lauf 01.12. 7:47) |
+| Di 01.12. 7:00 | Newsletter #9 (7:05), von Till selbst überarbeitet und versendet; kein Hauptbeitrag der Redaktion. iu-studie-ki-mehrarbeit hat Till selbst am Mo 30.11. 20:16 veröffentlicht (zählt für KW 49). ki-recherche-assistent-selbstversuch bleibt Kandidat ohne Freigabe | Newsletter versendet 7:05 (Index, Lauf 01.12. 7:47) |
 | Do 03.12. 7:00 | – | leer geblieben (kein Kandidat; Lauf 03.12. 7:47) |
 | Mo 07.12. (Ausnahme, Till selbst) | chatgpt-empfiehlt-betriebe-auch-deinen-was-du-jetzt-prufen-solltest („ChatGPT empfiehlt Betriebe – auch deinen?“) | von Till direkt in Ghost veröffentlicht (Index, Lauf 10.12. 7:47); zählt für KW 50 |
 | Di 08.12. 7:00 | Newsletter #10 „Was ChatGPT über deinen Betrieb sagt“, von Till selbst geschrieben und versendet; kein Hauptbeitrag der Redaktion. ki-recherche-assistent-selbstversuch bleibt Kandidat ohne Freigabe | Newsletter versendet (Index, Lauf 10.12. 7:47) |
 | Do 10.12. 7:00 | – | leer geblieben (kein Kandidat; Lauf 10.12. 7:47) |
-| Di 15.12. 7:00 | Kandidat: ki-recherche-assistent-selbstversuch (ohne Freigabe) + Newsletter #11 (7:05) | wartet-auf-till |
 | Do 10.12. 18:47 (Ausnahme, Till: sofort) | nano-banana-3-bildbearbeitung-kmu („Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll“) | sofort freigegeben (Till im Chat 10.12. 17:58); veröffentlicht 18:50 über `abarbeiten` (Lauf 10.12. 18:47); zählt für KW 50 |
+| Di 15.12. 7:00 | Kandidat: ki-recherche-assistent-selbstversuch (ohne Freigabe) + Newsletter #11 (7:05) | wartet-auf-till |
 | Do 17.12. 7:00 | – | frei |
 | Di 22.12. 7:00 | – | frei |
 | Do 24.12. 7:00 | – | frei |
