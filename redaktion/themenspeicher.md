@@ -295,6 +295,59 @@ Ins Board als `vorgeschlagen`: `ki-kosten-erst-pruefen-was-da-ist`, `gute-ki-anf
   der nützliche Kern („erst prüfen, was enthalten ist“) steckt in `ki-kosten-erst-pruefen-was-da-ist`. „Mit eigenen Dokumenten arbeiten (Wissensbasis)“ – Nähe zu
   `ki-vorlagen-fuers-team` und `ki-gedaechtnis-kontext-training`. „KI-Richtlinie fürs Team“ – schon am 15.11. als Dublette verworfen.
 
+### Ideen-Agent, Sonntags-Lauf 2026-12-13
+
+Monatsrhythmus-Check: Di 15.12. (Woche 3, Praxistest) → `ki-recherche-assistent-selbstversuch` (wartet-auf-till, Review seit 03.11. offen) – in Sicht, aber ohne Freigabe.
+Di 22.12. (Woche 4, Wissen) → **frei**, nur `vorgeschlagen`-Kandidaten. Do 17.12. und Do 24.12. frei (Fahrplan). Puffer: weiter 0 fertige Wissensartikel (sechster Lauf in Folge).
+Rubrik-Mix laut Index (49 Einträge, 27 veröffentlichte Beiträge ohne Newsletter): Entwicklungen 8, Studien & Zahlen 7, Leitfäden 5, KI in der Praxis 4, Grundlagen 2, Lageberichte 1 – Grundlagen weiter am dünnsten.
+Seit dem letzten Ideen-Lauf (29.11.) hat Till drei Beiträge selbst veröffentlicht (IU 30.11., „ChatGPT empfiehlt Betriebe“ 07.12., Nano Banana 10.12.) – Sichtbarkeit in KI-Assistenten ist damit gut abgedeckt, keine weitere Idee dazu.
+Engpass bleibt Tills Auswahl: 24 Einträge stehen auf `vorgeschlagen`, darunter viele Praxistests. Deshalb diesmal zwei Wissensbeiträge mit Jahreswechsel-Termin und Handlung (Lehre 20.11.), die keinen Test brauchen, plus ein Grundlagen- und ein Praxistest-Vorrat.
+Ins Board als `vorgeschlagen`: `e-rechnung-2027-was-ki-noch-tun-muss` (Termin vor 01.01.), `stimmklon-anruf-rueckrufregel` (Feiertage/Vertretung; arbeitet die Konzept-Idee „Stimmklon-Betrug“ oben aus, Zusammenlegen mit `ki-sicherheitsstudie-bsi-tuev` vorgeschlagen).
+Netz in diesem Lauf: lesbar gesetze-im-internet.de, bsi.bund.de, berlin.de, help.openai.com, support.claude.com, ebnerstolz.de; **nicht lesbar** bundesfinanzministerium.de (HTTP 503, BMF-FAQ E-Rechnung), polizei-beratung.de (CEO-Fraud-Seite 404).
+
+- [ ] **e-rechnung-2027-was-ki-noch-tun-muss** – im Board (Details dort).
+- [ ] **stimmklon-anruf-rueckrufregel** – im Board (Details dort). Damit ist die Konzept-Idee „Stimmklon-Betrug (‚Chef-Anruf‘)“ oben ausgearbeitet (dort nicht abgehakt, bis Till entscheidet).
+- [ ] **ki-rechnet-falsch-grundlagen** – „Warum sich die KI verrechnet – und wie du sie dazu bringst, wirklich zu rechnen“
+  - Rubrik/Format: Wissen / Grundlagen (dünnste Rubrik), Anleitung oder kurzer Langtext (ca. 800–1.000 Wörter), Box „Das Wichtigste in 30 Sekunden“, ein Erklärbild bildlich
+    (links: KI „schätzt“ die Summe einer Stundenliste im Text, rechts: KI lädt die Excel-Datei und rechnet mit einem kleinen Programm, der Rechenweg ist sichtbar).
+  - Für wen: Inhaber, Büro und Buchhaltung in Betrieben mit 5–100 Beschäftigten, die Stunden, Angebotssummen, Aufmaße oder Monatszahlen von ChatGPT oder Claude zusammenrechnen lassen.
+  - Kern: Ein Sprachmodell erzeugt Text, auch bei Zahlen; zuverlässig wird es erst, wenn es für die Rechnung Code ausführt. Beide großen Anbieter haben das eingebaut, aber es greift nicht immer von selbst.
+  - Quellen (selbst gelesen 13.12.2026): OpenAI Help Center „Data analysis with ChatGPT“, https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt („Updated: 11 days ago“) – ChatGPT
+    „writes and runs Python code in a stateful Jupyter notebook environment“ für manche Analysen; Code, Ausgaben und Annahmen vor Verwendung prüfen; Tabellen (.xls, .xlsx, .csv), PDF, .xml u. a.;
+    bei Scans, Bildtabellen und komplexen Layouts können exakte Werte unzuverlässig sein; wählt nicht immer die gewünschte Methode – dann genauer vorgeben; verfügbare Dateitypen hängen von Tarif und
+    Einstellungen ab. Claude Help Center „Create and edit files with Claude“, https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude („Updated yesterday“) – Code-Ausführung
+    in Free, Pro, Max, Ultra und Team standardmäßig an (Einstellungen > Capabilities, „Create and edit files“), Python für Analysen, CSV/TSV, Excel mit funktionierenden Formeln, max. 30 MB je Datei,
+    verbraucht mehr Nutzungslimit. Herstellerangaben, keine Messung der Fehlerquote → so benennen. Keine Zahl, wie oft KI ohne Code falsch rechnet (nicht gefunden – nicht erfinden).
+  - Leser kann danach: Zahlen als Datei statt als Text geben, „rechne mit Code und zeig den Rechenweg“ dazuschreiben, prüfen, ob die Code-Ausführung in seinem Tarif an ist, und eine Summe mit
+    der eigenen Tabelle gegenprüfen (Verweis Prüf-Leitfaden).
+  - Abgrenzung: `monatszahlen-mit-ki-pruefen-praxistest` (Board, Till testet Auffälligkeiten in Zahlen) – dieser Beitrag erklärt das Warum und wäre die Grundlage, auf die der Test verlinkt;
+    `gute-ki-anfrage-vorher-nachher` (Board, Anfrage formulieren allgemein); Modellwahl-Beitrag (13.11., Datei hochladen statt einfügen – Wortlaut dort vorher prüfen, nicht doppeln);
+    Speicher `gleiche-frage-fuenfmal-praxistest` (Aufgabe C Rechenfrage) – könnte das Beispiel liefern, wenn Till den Test macht.
+  - Braucht von Till: Einschätzung in 2–3 Sätzen; optional ein eigener Fall, bei dem die KI sich verrechnet hat (nur wenn er ihn nennt). Relevanz vorläufig 8/10 (Betroffenheit 2, Handlung 2,
+    Quelle 1, Neuheit 2, Passung 1 – Grundlagen-Thema, ungeprüft, ob Till es für zu technisch hält).
+- [ ] **arbeitszeugnis-mit-ki-praxistest** – „Arbeitszeugnis mit KI: Meint die KI dieselbe Note wie ich?“
+  - Rubrik/Format: Praxistests / KI in der Praxis, Praxistest (700–1.200 Wörter), Prompt-Kasten, Grenzen-Kasten.
+  - Für wen: Inhaber und Geschäftsführer in Betrieben mit 10–80 Beschäftigten ohne Personalabteilung, die Zeugnisse selbst schreiben (Jahreswechsel: Kündigungen zum 31.12., Zwischenzeugnisse)
+    und dafür KI nutzen oder nutzen wollen.
+  - Quelle (selbst gelesen 13.12.2026): § 109 GewO, https://www.gesetze-im-internet.de/gewo/__109.html – Anspruch auf Zeugnis (einfach: Art und Dauer; qualifiziert: auch Leistung und Verhalten),
+    „klar und verständlich“; Merkmale oder Formulierungen mit verborgener Aussage über die Person sind unzulässig (Abs. 2); elektronisch nur mit Zustimmung (Abs. 3). Die übliche „Zeugnissprache“
+    (Notenstufen durch Formulierungen wie „stets zu unserer vollsten Zufriedenheit“) stammt aus Praxis und Rechtsprechung – **keine Quelle dazu gelesen**; vor dem Beitrag ein BAG-Urteil oder eine
+    Kammer-Seite am Original lesen, sonst die Notenzuordnung nicht als Fakt darstellen.
+  - Testaufbau (unter einer Stunde): Redaktion schreibt zwei fiktive Stichpunktlisten ohne echte Personen (A: sehr gute Fachkraft, B: zuverlässig, aber mit klaren Schwächen) und legt vorab fest,
+    welche Gesamteinschätzung Till meint. Schritt 1 (ca. 15 Min.): ChatGPT oder Claude schreibt aus jeder Liste ein qualifiziertes Zeugnis. Schritt 2 (ca. 10 Min.): in einem **neuen** Chat fragen
+    „Wie würde ein Personaler dieses Zeugnis lesen? Welche Gesamtnote, welche Formulierungen sind zweideutig?“ Schritt 3 (ca. 20 Min.): Zählbogen – gemeinte vs. gelesene Einschätzung, ergänzte
+    Behauptungen, die nicht in den Stichpunkten standen, zweideutige Sätze, fehlende Pflichtangaben (Art, Zeitraum). 2–3 Sätze Fazit.
+  - Leser kann danach: ein KI-Zeugnis mit der „Gegenlese-Frage“ prüfen, bevor er unterschreibt, und weiß, dass er für jedes Wort haftet, nicht die KI. Hinweis Personaldaten: im echten Fall keine
+    Namen und Details in Privat-Konten (Verweis `kundendaten-in-ki-datenschutz`, `iw-ki-gratis-tools-kleine-betriebe`).
+  - Abgrenzung: `stellenanzeige-mit-ki-praxistest` (Board, Personalgewinnung), `arbeitsanweisung-aus-stichpunkten-praxistest` (Speicher, erfundene Ergänzungen in Abläufen) – gleiche Prüffrage
+    „Was ergänzt die KI?“, anderer Text. Kein Beitrag im Index zu Personaltexten außer der Azubi-Nachricht (08.10.).
+  - Braucht von Till: Ja/Nein, ca. 45 Min. Test, Zählbogen, Fazit; Ergebnisse nur von Till. Relevanz vorläufig 7/10 (Betroffenheit 2, Handlung 2, Quelle 1, Neuheit 2, Passung 0 – Praxistest-Vorrat
+    sehr groß, höchstens ein „Selbst ausprobiert“ pro Woche; deshalb nicht ins Board).
+- Verworfen in diesem Lauf (nicht vorgeschlagen): „Zwischen den Jahren KI ausprobieren – drei Übungen“ – Dublette zu `erste-ki-aufgabe-finden-selbsttest` und `gute-ki-anfrage-vorher-nachher`;
+  der Jahreswechsel-Hinweis passt als Satz in deren Einleitung. „KI-Abos vor der Verlängerung 2027 prüfen“ – steckt in `ki-kosten-erst-pruefen-was-da-ist` und `ki-zugaenge-im-team-verteilen`.
+  „KI-Jahresrückblick 2026 für den Mittelstand“ – gehört in `status-quo-dezember-2026` (Lagebericht), kein eigener Beitrag. Weitere Pflicht-/AI-Act-Themen – nach dem 20.11. nur mit konkreter
+  Handlung; die E-Rechnung ist der einzige Fristtermin mit klarer Handlung zum Jahreswechsel.
+
 ## Erledigt
 
 - [x] 2026-10-08 Azubis fragen die KI – wird dein Betrieb empfohlen?
