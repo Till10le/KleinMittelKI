@@ -290,6 +290,7 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Vorschau: https://www.kleinmittelki.de/p/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/ · Ghost-ID 6b1e421020bb5e000142b389 · Slug 11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen
 - Datei: entwuerfe/newsletter-2026-12-15/beitrag.md
 - Verlauf: 2026-12-13 Lauf 7:47: Autor Fassung 1, Prüfer Runde 1 fünf Mängel (u. a. Wiederholung aus #1, Rechtsaussage zu scharf, „Bilder“ statt „Bilder, Videos, Ton und Audio“) → überarbeitet, Runde 2 bestanden (Übergangsfrist und SynthID/C2PA an Kommissions-FAQ und Google-Blog geprüft); `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006).
+- Verlauf: 2026-12-14 Chat mit Till: Fassung 2 und 3 (Open-Weight-Beitrag als Aufmacher, Tills Einordnung) · 2026-12-14 Lauf 18:47 (21:58): testmail → Ghost-Entwurf auf Fassung 3 (Hash aa0f11a9…), Testmail gescheitert (OPS-006). Wartet auf „N ja“, nichts eingeplant.
 
 ### newsletter-2026-12-01
 - Status: versendet (von Till selbst in Ghost umgeschrieben und am Di 01.12. 7:05 versendet, gleicher Slug `9-was-dein-team-mit-ki-schon-macht`, Ghost-ID 6b0bccbc…; ohne Eintrag in freigaben.jsonl – Lauf 01.12. 7:47). Lokale Fassung 1 in beitrag.md ist nicht der versendete Text: 01 ist jetzt der IU-Beitrag, dazu „Kurz vorab: Danke“ zur Ablage.
