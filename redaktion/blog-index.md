@@ -1,6 +1,6 @@
 # Blog-Index
 
-Stand: 2026-12-13T06:51:11+00:00 · 49 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
+Stand: 2026-12-14T06:50:12+00:00 · 50 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
 
 | Datum | Status | Kategorie | Titel | Quellen | Zahlen |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@ Stand: 2026-12-13T06:51:11+00:00 · 49 Beiträge (automatisch aus Ghost, nicht v
 | 2026-09-18 | published | Studien & Zahlen | [Mehr Umsatz durch KI? Was eine neue KfW-Studie zeigt.](https://www.kleinmittelki.de/kfw-studie-ki-unternehmenserfolg/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Werbung direkt in ChatGPT: Entsteht hier ein neuer Kanal für Unternehmen?](https://www.kleinmittelki.de/werbung-chatgpt-sponsored-agents/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Mit KI Unternehmenszahlen auswerten – ohne selbst ein Dashboard zu bauen?](https://www.kleinmittelki.de/ki-unternehmenszahlen-data-agent/) | 1 | 0 |
+| – | draft |  | [#11: KI-Bilder gezielt ändern und richtig kennzeichnen](https://www.kleinmittelki.de/p/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/) | 1 | 3 |
 | – | draft | Leitfäden | [Welche KI für welche Aufgabe? Ein Spickzettel für deinen Betrieb](https://www.kleinmittelki.de/p/fe2d09b1-9554-44bd-be05-9eb1c0c02009/) | 11 | 4 |
 | – | draft | Grundlagen | [Eigene KI statt ChatGPT: Wann sich offene KI-Modelle für deinen Betrieb lohnen](https://www.kleinmittelki.de/p/2a347d4a-dce0-493c-9645-a1c734f64868/) | 23 | 5 |
 | – | draft | Leitfäden | [Software gilt ab 9. Dezember als Produkt: Was die neue Produkthaftung für deinen Betrieb heißt](https://www.kleinmittelki.de/p/2f923142-bc28-4375-925a-a2465525f725/) | 6 | 3 |

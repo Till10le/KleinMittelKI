@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-13T06:51:11+00:00",
-  "anzahl": 49,
+  "stand": "2026-12-14T06:50:12+00:00",
+  "anzahl": 50,
   "beitraege": [
     {
       "id": "6b1a9bec4456de0001876403",
@@ -1319,6 +1319,41 @@
       ],
       "zahlen": [],
       "woerter": 284
+    },
+    {
+      "id": "6b1e421020bb5e000142b389",
+      "slug": "11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen",
+      "titel": "#11: KI-Bilder gezielt ändern und richtig kennzeichnen",
+      "status": "draft",
+      "veroeffentlicht": "",
+      "geaendert": "2026-12-13",
+      "kategorie": "",
+      "interne_tags": [
+        "#newsletter",
+        "#zur-freigabe"
+      ],
+      "teaser": "Was ein neues Bildmodell bei kleinen Änderungen leisten soll, wann ein KI-Bild einen Hinweis braucht, eine Zahl und ein Gedanke.",
+      "url": "https://www.kleinmittelki.de/p/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/",
+      "zwischenueberschriften": [
+        "01 · Aktuell eingeordnet: Nano Banana 3",
+        "02 · Aktuell eingeordnet: Wann ein KI-Bild einen Hinweis braucht",
+        "03 · Eine Zahl, genau gelesen",
+        "04 · Ein Gedanke zum Mitnehmen"
+      ],
+      "quellen": [
+        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/",
+        "https://www.kleinmittelki.de/ai-act-ki-bilder-kennzeichnen/",
+        "https://www.kleinmittelki.de/nano-banana-3-bildbearbeitung-kmu/"
+      ],
+      "zahlen": [
+        "03 · Eine Zahl, genau gelesen Destatis · November 2026 59 % der Unternehmen in Deutschland, die KI einsetzen, nutzen sie zur Erzeugung von Bildern, Videos, Ton und Audio.",
+        "Das ist die am häufigsten genutzte KI-Technologie, noch vor der Analyse von Schriftsprache mit 54 %.",
+        "Eingesetzt wird KI vor allem für Marketing oder Vertrieb (35 %)."
+      ],
+      "woerter": 649
     },
     {
       "id": "6b1a94754456de00018763fb",
