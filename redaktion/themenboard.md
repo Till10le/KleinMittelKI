@@ -25,6 +25,13 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 
 ## Aktiv
 
+### ki-lokal-nutzen-open-weight-modelle
+- Status: veroeffentlicht
+- Titel: KI, die das Haus nicht verlässt: Wann sich offene KI-Modelle für deinen Betrieb lohnen
+- Online: https://www.kleinmittelki.de/ki-lokal-nutzen-open-weight-modelle/ (Ghost-ID 6b171d3d59b925000133b2fe)
+- Braucht von Till: nichts (freigegeben im Chat 14.12.2026 21:52 „bitte veröffentlichen“)
+- Verlauf: 2026-12-14 21:53 Claude (Chat mit Till): überarbeitet und über den Ghost-Editor veröffentlicht, nur Website (Freigabe von Hand in `freigaben.jsonl`, Fahrplan nachgetragen) · 2026-12-14 Lauf 18:47 (gestartet 21:58): Board-Eintrag nachgetragen.
+
 ### nano-banana-3-bildbearbeitung-kmu
 - Status: veroeffentlicht
 - Titel (Arbeitstitel): Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll
@@ -277,9 +284,9 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 
 ### newsletter-2026-12-15
 - Status: newsletter-vorschlag
-- Titel: „#11: KI-Bilder gezielt ändern und richtig kennzeichnen“ (Fassung 1, Hash ac996f8a…)
+- Titel: „#11: KI, die das Haus nicht verlässt“ (Fassung 3, Hash aa0f11a9…; Slug in Ghost unverändert)
 - Versand: Dienstag 15.12.2026, 7:05 (erst nach Tills „N ja“, spätestens Mo 14.12. 18:47)
-- Inhalt: 01 Aktuell eingeordnet: Nano Banana 3 (10.12.) · 02 Aktuell eingeordnet: Wann ein KI-Bild einen Hinweis braucht (AI-Act-Beitrag 03.10., Anlass Fristende 2.12.; Wiederholung aus #1 – Frage an Till) · 03 Zahl „59 %“ (Destatis PM 408, 24.11.2026) · 04 Gedanke. Kein Hauptbeitrag freigegeben
+- Inhalt (Fassung 3): 01 Neu im Blog: KI, die das Haus nicht verlässt (ki-lokal-nutzen-open-weight-modelle, 14.12.) · 02 Aktuell eingeordnet: Nano Banana 3 · 03 Zahl „50 Cent für 1.000 Anfragen“ (IONOS-Listenpreis gpt-oss-120b) · 04 Gedanke. AI-Act-Abschnitt gestrichen (Chat mit Till 14.12.)
 - Vorschau: https://www.kleinmittelki.de/p/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/ · Ghost-ID 6b1e421020bb5e000142b389 · Slug 11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen
 - Datei: entwuerfe/newsletter-2026-12-15/beitrag.md
 - Verlauf: 2026-12-13 Lauf 7:47: Autor Fassung 1, Prüfer Runde 1 fünf Mängel (u. a. Wiederholung aus #1, Rechtsaussage zu scharf, „Bilder“ statt „Bilder, Videos, Ton und Audio“) → überarbeitet, Runde 2 bestanden (Übergangsfrist und SynthID/C2PA an Kommissions-FAQ und Google-Blog geprüft); `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006).

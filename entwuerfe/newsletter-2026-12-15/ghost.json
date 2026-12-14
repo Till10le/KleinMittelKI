@@ -3,12 +3,12 @@
   "id": "6b1e421020bb5e000142b389",
   "uuid": "cd1586d3-ae7b-4d45-b78a-f8044ef3b378",
   "slug": "11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen",
-  "titel": "#11: KI-Bilder gezielt ändern und richtig kennzeichnen",
+  "titel": "#11: KI, die das Haus nicht verlässt",
   "status": "draft",
-  "updated_at": "2026-12-13T06:58:25.000Z",
+  "updated_at": "2026-12-14T20:59:15.000Z",
   "vorschau": "https://www.kleinmittelki.de/p/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/",
   "admin": "https://klein-mittel-ki.ghost.io/ghost/#/editor/post/6b1e421020bb5e000142b389",
-  "entwurf_hash": "ac996f8a114b0b473860179c2fa797a6594136d08a5cf04e619bce652bdd0460",
+  "entwurf_hash": "aa0f11a981c0ab289896ae36193be52e20d87a752a5599f56767fdac4033a22c",
   "intern_absaetze_entfernt": 1,
   "testmail_fehler": "Ghost antwortet 200 auf POST email_previews/posts/6b1e421020bb5e000142b389/ ohne JSON (Content-Type text/html; charset=utf-8): <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQG"
 }
