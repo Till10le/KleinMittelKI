@@ -3,22 +3,22 @@ titel: "#11: KI, die das Haus nicht verlässt"
 slug: 11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen
 kategorie:
 tags: [#newsletter]
-teaser: Wann sich ein offenes KI-Modell für deinen Betrieb lohnt, ein Bildmodell für Werbemotive, eine Zahl und ein Gedanke.
+teaser: Warum eine eigene KI selten nötig ist, du sie aber kennen solltest, ein Bildmodell für Werbemotive, eine Zahl und ein Gedanke.
 ---
 
-INTERN – vor Veröffentlichung entfernen: Fassung 2 für Dienstag, 15.12.2026, 7:05 Uhr, neu gebaut im Chat mit Till am 14.12.2026 abends, nachdem er „KI, die das Haus nicht verlässt“ (ki-lokal-nutzen-open-weight-modelle) am 14.12. um 21:53 veröffentlicht hat. Fassung 1 hatte den Beitrag nicht. NEU: 01 neuer Beitrag als Aufmacher, 02 Nano Banana 3 unverändert aus Fassung 1, AI-Act-Abschnitt (Wiederholung aus #1) gestrichen, Zahl neu: 50 Cent für 1.000 Anfragen, gerechnet mit dem IONOS-Listenpreis für gpt-oss-120b (0,15 € Eingabe, 0,65 € Ausgabe je Million Tokens, zzgl. MwSt., Seite am 14.12.2026 gelesen): 1.000 × (2.000 × 0,15 + 300 × 0,65) / 1.000.000 = 0,495 €. Dieselbe Rechnung steht im Beitrag. VORGESCHLAGEN (nicht von Till): Einstieg, die drei Absätze in 01 (sinngemäß aus dem Beitrag), Text im Zahlenblock, Gedanke. Keine Ich-Sätze. ALTERNATIVE TITEL/TEASER: (A) „#11: Eigene KI, ohne dass Daten das Haus verlassen“ / „Was offene KI-Modelle auf dem Bürorechner leisten, wie Nano Banana 3 Werbemotive ändert, eine Zahl und ein Gedanke.“ (B) „#11: Offene KI-Modelle für den Betrieb“ / „Drei Wege zur eigenen KI, ein Bildmodell für Preisänderungen, was 1.000 Anfragen kosten und ein Gedanke.“
+INTERN – vor Veröffentlichung entfernen: Fassung 3 (Tills Vorgabe im Chat 14.12.2026 21:57: eine eigene KI macht für KMU eigentlich nur sehr selten Sinn, man sollte aber von der Option wissen – eingearbeitet in Einstieg, 01 und Gedanke). Davor Fassung 2 für Dienstag, 15.12.2026, 7:05 Uhr, neu gebaut im Chat mit Till am 14.12.2026 abends, nachdem er „KI, die das Haus nicht verlässt“ (ki-lokal-nutzen-open-weight-modelle) am 14.12. um 21:53 veröffentlicht hat. Fassung 1 hatte den Beitrag nicht. NEU: 01 neuer Beitrag als Aufmacher, 02 Nano Banana 3 unverändert aus Fassung 1, AI-Act-Abschnitt (Wiederholung aus #1) gestrichen, Zahl neu: 50 Cent für 1.000 Anfragen, gerechnet mit dem IONOS-Listenpreis für gpt-oss-120b (0,15 € Eingabe, 0,65 € Ausgabe je Million Tokens, zzgl. MwSt., Seite am 14.12.2026 gelesen): 1.000 × (2.000 × 0,15 + 300 × 0,65) / 1.000.000 = 0,495 €. Dieselbe Rechnung steht im Beitrag. VORGESCHLAGEN (nicht von Till, Grundaussage aber von ihm): Formulierung von Einstieg, 01, Zahlenblock-Text und Gedanke. Keine Ich-Sätze. ALTERNATIVE TITEL/TEASER: (A) „#11: Eigene KI, ohne dass Daten das Haus verlassen“ / „Was offene KI-Modelle auf dem Bürorechner leisten, wie Nano Banana 3 Werbemotive ändert, eine Zahl und ein Gedanke.“ (B) „#11: Offene KI-Modelle für den Betrieb“ / „Drei Wege zur eigenen KI, ein Bildmodell für Preisänderungen, was 1.000 Anfragen kosten und ein Gedanke.“
 
 Hallo,
 
-in dieser Ausgabe geht es um KI, die das Haus nicht verlässt: wann sich ein offenes Modell auf dem eigenen Rechner oder bei einem deutschen Hoster für deinen Betrieb lohnt. Dazu ein Bildmodell, das nur ändern soll, was du ändern willst, und eine Zahl dazu, was so ein offenes Modell im Betrieb kostet.
+in dieser Ausgabe geht es um KI, die das Haus nicht verlässt: eine Möglichkeit, die für die meisten Betriebe selten die erste Wahl ist, die du aber kennen solltest. Dazu ein Bildmodell, das nur ändern soll, was du ändern willst, und eine Zahl dazu, was so ein offenes Modell kostet.
 
 ## 01 · Neu im Blog: KI, die das Haus nicht verlässt
 
 Eine Kundin schickt dir eine vertrauliche Anfrage mit Grundriss, Budget und Wunschtermin. Zusammenfassen lassen willst du sie, aber nicht an einen Online-Dienst schicken. Genau dafür gibt es offene KI-Modelle zum Herunterladen. Sie laufen auf deinem eigenen Rechner oder in einem deutschen Rechenzentrum, etwa bei IONOS oder STACKIT.
 
-Der Haken: Was auf einen Büro-Laptop passt, ist eine solide Alltagshilfe, aber kein Spitzenmodell. Und im Rechenbeispiel für zehn Mitarbeitende ist der eigene Rechner teurer als ein Cloud-Dienst, vor allem wegen der IT-Betreuung.
+Für die meisten kleinen und mittleren Betriebe lohnt sich das heute nur selten. Was auf einen Büro-Laptop passt, ist eine solide Alltagshilfe, aber kein Spitzenmodell. Und im Rechenbeispiel für zehn Mitarbeitende ist der eigene Rechner teurer als ein Cloud-Dienst, vor allem wegen der IT-Betreuung. Ein Online-Dienst mit Geschäftskonto bleibt meist der einfachere Weg.
 
-Im Beitrag steht, wie du in einer Minute prüfst, ob dein Rechner reicht, welcher von drei Wegen zu deinem Betrieb passt und wie du in vier Schritten einen ersten Offline-Test machst, mit einer Beispiel-Anfrage zum Reinkopieren.
+Kennen solltest du die Möglichkeit trotzdem. Wer mit besonders vertraulichen Daten arbeitet, etwa eine Steuerkanzlei oder ein Ingenieurbüro, kann so KI nutzen, ohne dass Daten das Haus verlassen. Im Beitrag steht, wie du in einer Minute prüfst, ob dein Rechner reicht, welcher von drei Wegen zu deinem Betrieb passt und wie du einen ersten Offline-Test machst.
 
 :::bookmark https://www.kleinmittelki.de/ki-lokal-nutzen-open-weight-modelle/ | KI, die das Haus nicht verlässt: Wann sich offene KI-Modelle für deinen Betrieb lohnen | KLEIN. MITTEL. KI. | Offene KI-Modelle laufen auf eigener Hardware oder in deutschen Rechenzentren. Was eine lokale KI wirklich kann und welcher Weg zu deinem Betrieb passt.
 
@@ -42,7 +42,7 @@ Quelle: [IONOS, AI Model Hub: Modelle und Preise (abgerufen am 14.12.2026)](http
 
 ## 04 · Ein Gedanke zum Mitnehmen
 
-Bevor du fragst, welche KI die beste ist, frag, wohin deine Daten gehen. Für vieles reicht ein Online-Dienst. Für das, was das Haus nicht verlassen soll, gibt es jetzt einen zweiten Weg.
+Eine eigene KI brauchst du wahrscheinlich nicht. Aber wenn eine Aufgabe bisher an vertraulichen Daten gescheitert ist, weißt du jetzt: Es gibt einen zweiten Weg.
 
 :::button Alle Beiträge auf kleinmittelki.de | https://www.kleinmittelki.de/
 
