@@ -283,7 +283,7 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Verlauf: 2026-10-25 Ideen (Sonntags-Lauf): vorgeschlagen
 
 ### newsletter-2026-12-15
-- Status: newsletter-vorschlag
+- Status: eingeplant (Di 15.12. 7:05)
 - Titel: „#11: KI, die das Haus nicht verlässt“ (Fassung 3, Hash aa0f11a9…; Slug in Ghost unverändert)
 - Versand: Dienstag 15.12.2026, 7:05 (erst nach Tills „N ja“, spätestens Mo 14.12. 18:47)
 - Inhalt (Fassung 3): 01 Neu im Blog: KI, die das Haus nicht verlässt (ki-lokal-nutzen-open-weight-modelle, 14.12.) · 02 Aktuell eingeordnet: Nano Banana 3 · 03 Zahl „50 Cent für 1.000 Anfragen“ (IONOS-Listenpreis gpt-oss-120b) · 04 Gedanke. AI-Act-Abschnitt gestrichen (Chat mit Till 14.12.)
@@ -291,6 +291,7 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Datei: entwuerfe/newsletter-2026-12-15/beitrag.md
 - Verlauf: 2026-12-13 Lauf 7:47: Autor Fassung 1, Prüfer Runde 1 fünf Mängel (u. a. Wiederholung aus #1, Rechtsaussage zu scharf, „Bilder“ statt „Bilder, Videos, Ton und Audio“) → überarbeitet, Runde 2 bestanden (Übergangsfrist und SynthID/C2PA an Kommissions-FAQ und Google-Blog geprüft); `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006).
 - Verlauf: 2026-12-14 Chat mit Till: Fassung 2 und 3 (Open-Weight-Beitrag als Aufmacher, Tills Einordnung) · 2026-12-14 Lauf 18:47 (21:58): testmail → Ghost-Entwurf auf Fassung 3 (Hash aa0f11a9…), Testmail gescheitert (OPS-006). Wartet auf „N ja“, nichts eingeplant.
+- Verlauf: 2026-12-14 Chat mit Till 22:05: „freigabe für morgen“ (Fassung 3, Hash aa0f11a9…) eingetragen · Lauf 22:05: `abarbeiten` → in Ghost eingeplant für 15.12. 7:05 (published_at 2026-12-15T06:05:00Z), 1 INTERN-Absatz entfernt.
 
 ### newsletter-2026-12-01
 - Status: versendet (von Till selbst in Ghost umgeschrieben und am Di 01.12. 7:05 versendet, gleicher Slug `9-was-dein-team-mit-ki-schon-macht`, Ghost-ID 6b0bccbc…; ohne Eintrag in freigaben.jsonl – Lauf 01.12. 7:47). Lokale Fassung 1 in beitrag.md ist nicht der versendete Text: 01 ist jetzt der IU-Beitrag, dazu „Kurz vorab: Danke“ zur Ablage.
