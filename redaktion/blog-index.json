@@ -1,7 +1,106 @@
 {
-  "stand": "2026-12-14T06:50:12+00:00",
+  "stand": "2026-12-15T06:50:15+00:00",
   "anzahl": 50,
   "beitraege": [
+    {
+      "id": "6b1e421020bb5e000142b389",
+      "slug": "11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen",
+      "titel": "#11: KI, die das Haus nicht verlässt",
+      "status": "sent",
+      "veroeffentlicht": "2026-12-15",
+      "geaendert": "2026-12-15",
+      "kategorie": "",
+      "interne_tags": [
+        "#newsletter"
+      ],
+      "teaser": "Warum eine eigene KI selten nötig ist, du sie aber kennen solltest, ein Bildmodell für Werbemotive, eine Zahl und ein Gedanke.",
+      "url": "https://www.kleinmittelki.de/email/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/",
+      "zwischenueberschriften": [
+        "01 · Neu im Blog: KI, die das Haus nicht verlässt",
+        "02 · Aktuell eingeordnet: Nano Banana 3",
+        "03 · Eine Zahl, genau gelesen",
+        "04 · Ein Gedanke zum Mitnehmen"
+      ],
+      "quellen": [
+        "https://cloud.ionos.de/managed/ai-model-hub"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/",
+        "https://www.kleinmittelki.de/ki-lokal-nutzen-open-weight-modelle/",
+        "https://www.kleinmittelki.de/nano-banana-3-bildbearbeitung-kmu/"
+      ],
+      "zahlen": [
+        "IONOS verlangt 0,15 Euro pro Million Tokens für die Eingabe und 0,65 Euro für die Antwort, jeweils zuzüglich Mehrwertsteuer."
+      ],
+      "woerter": 623
+    },
+    {
+      "id": "6b171d3d59b925000133b2fe",
+      "slug": "ki-lokal-nutzen-open-weight-modelle",
+      "titel": "KI, die das Haus nicht verlässt: Wann sich offene KI-Modelle für deinen Betrieb lohnen",
+      "status": "published",
+      "veroeffentlicht": "2026-12-14",
+      "geaendert": "2026-12-14",
+      "kategorie": "Grundlagen",
+      "interne_tags": [
+        "#wissen"
+      ],
+      "teaser": "Offene KI-Modelle laufen auf eigener Hardware oder in deutschen Rechenzentren. Was eine lokale KI wirklich kann und welcher Weg zu deinem Betrieb passt.",
+      "url": "https://www.kleinmittelki.de/ki-lokal-nutzen-open-weight-modelle/",
+      "zwischenueberschriften": [
+        "Was Open Weights sind",
+        "Was eine KI auf dem eigenen Rechner kann und was nicht",
+        "Drei Wege, ein offenes Modell zu nutzen",
+        "Reicht mein Rechner?",
+        "Welches Modell, welche Lizenz?",
+        "Wofür sich ein erster Versuch eignet",
+        "Was kostet eine eigene KI?",
+        "Welcher Weg passt zu deinem Betrieb?",
+        "Zum Ausprobieren: dein erster Offline-Test",
+        "Worauf du vor dem Einsatz achtest",
+        "Was das für den Mittelstand bedeutet",
+        "Ein Gedanke zum Mitnehmen",
+        "Quellen"
+      ],
+      "quellen": [
+        "https://ai-act-service-desk.ec.europa.eu/de/ai-act/article-4",
+        "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-does-ai-act-apply-general-purpose-ai-models-released-open-source",
+        "https://cloud.ionos.de/managed/ai-model-hub",
+        "https://deepmind.google/models/gemma/gemma-4/",
+        "https://docs.mistral.ai/models/model-cards/ministral-3-8b-25-12",
+        "https://docs.stackit.cloud/platform/regions/",
+        "https://gemma.ai/models/gemma-4/model-card/",
+        "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+        "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+        "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "https://lmstudio.ai/blog/free-for-work",
+        "https://lmstudio.ai/docs/app/offline",
+        "https://mistral.ai/news/mistral-large-4-oss/",
+        "https://openai.com/index/introducing-gpt-oss/",
+        "https://opensource.org/ai/open-source-ai-definition",
+        "https://stackit.com/en/products/data-ai/stackit-ai-model-serving",
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/2025/20250627-BlnBDI-PM-DeepSeek.pdf",
+        "https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf",
+        "https://www.frankfurt-main.ihk.de/recht/uebersicht-alle-rechtsthemen/digitalisierung2/neue-ki-omnibus-verordnung-eu-2026-1744-7137020"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/chatgpt-claude-gemini-ki-modelle-erklaert/",
+        "https://www.kleinmittelki.de/ki-ergebnisse-pruefen-leitfaden/",
+        "https://www.kleinmittelki.de/modellwahl-kanonen-auf-spatzen/"
+      ],
+      "zahlen": [
+        "20B bedeutet rund 20 Milliarden, man spricht von Parametern.",
+        "Auf einen guten Büro-Laptop passen Modelle bis etwa 20 Milliarden Parameter, mit mehr Speicher auch etwas größere.",
+        "Bei IONOS kostet gpt-oss-120b 0,15 Euro pro Million Tokens für die Eingabe und 0,65 Euro für die Antwort.",
+        "Die betreffen vor allem Firmen, die ein Modell als Dienst an andere verkaufen, bei Amazon und Meta erst ab 20 Millionen US-Dollar Umsatz.",
+        "Unser Budget liegt bei höchstens 18.000 Euro."
+      ],
+      "woerter": 2162
+    },
     {
       "id": "6b1a9bec4456de0001876403",
       "slug": "nano-banana-3-bildbearbeitung-kmu",
@@ -1321,41 +1420,6 @@
       "woerter": 284
     },
     {
-      "id": "6b1e421020bb5e000142b389",
-      "slug": "11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen",
-      "titel": "#11: KI-Bilder gezielt ändern und richtig kennzeichnen",
-      "status": "draft",
-      "veroeffentlicht": "",
-      "geaendert": "2026-12-13",
-      "kategorie": "",
-      "interne_tags": [
-        "#newsletter",
-        "#zur-freigabe"
-      ],
-      "teaser": "Was ein neues Bildmodell bei kleinen Änderungen leisten soll, wann ein KI-Bild einen Hinweis braucht, eine Zahl und ein Gedanke.",
-      "url": "https://www.kleinmittelki.de/p/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/",
-      "zwischenueberschriften": [
-        "01 · Aktuell eingeordnet: Nano Banana 3",
-        "02 · Aktuell eingeordnet: Wann ein KI-Bild einen Hinweis braucht",
-        "03 · Eine Zahl, genau gelesen",
-        "04 · Ein Gedanke zum Mitnehmen"
-      ],
-      "quellen": [
-        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
-      ],
-      "interne_links": [
-        "https://www.kleinmittelki.de/",
-        "https://www.kleinmittelki.de/ai-act-ki-bilder-kennzeichnen/",
-        "https://www.kleinmittelki.de/nano-banana-3-bildbearbeitung-kmu/"
-      ],
-      "zahlen": [
-        "03 · Eine Zahl, genau gelesen Destatis · November 2026 59 % der Unternehmen in Deutschland, die KI einsetzen, nutzen sie zur Erzeugung von Bildern, Videos, Ton und Audio.",
-        "Das ist die am häufigsten genutzte KI-Technologie, noch vor der Analyse von Schriftsprache mit 54 %.",
-        "Eingesetzt wird KI vor allem für Marketing oder Vertrieb (35 %)."
-      ],
-      "woerter": 649
-    },
-    {
       "id": "6b1a94754456de00018763fb",
       "slug": "welche-ki-fuer-welche-aufgabe-spickzettel",
       "titel": "Welche KI für welche Aufgabe? Ein Spickzettel für deinen Betrieb",
@@ -1404,74 +1468,6 @@
         "Bei Google ist Gemini in Workspace Business Standard für 13,60 Euro enthalten, inklusive Mail und Office-Programmen."
       ],
       "woerter": 1412
-    },
-    {
-      "id": "6b171d3d59b925000133b2fe",
-      "slug": "ki-lokal-nutzen-open-weight-modelle",
-      "titel": "Eigene KI statt ChatGPT: Wann sich offene KI-Modelle für deinen Betrieb lohnen",
-      "status": "draft",
-      "veroeffentlicht": "",
-      "geaendert": "2026-12-11",
-      "kategorie": "Grundlagen",
-      "interne_tags": [
-        "#wissen",
-        "#zur-freigabe"
-      ],
-      "teaser": "Offene KI-Modelle laufen auf eigener Hardware oder in deutschen Rechenzentren. Was eine lokale KI wirklich kann und welcher Weg zu deinem Betrieb passt.",
-      "url": "https://www.kleinmittelki.de/p/2a347d4a-dce0-493c-9645-a1c734f64868/",
-      "zwischenueberschriften": [
-        "Was Open Weights sind",
-        "Was eine KI auf dem eigenen Rechner kann und was nicht",
-        "Drei Wege, ein offenes Modell zu nutzen",
-        "Reicht mein Rechner?",
-        "Welches Modell, welche Lizenz?",
-        "Wofür sich ein erster Versuch eignet",
-        "Was kostet eine eigene KI?",
-        "Welcher Weg passt zu deinem Betrieb?",
-        "Zum Ausprobieren: dein erster Offline-Test",
-        "Worauf du vor dem Einsatz achtest",
-        "Was das für den Mittelstand bedeutet",
-        "Ein Gedanke zum Mitnehmen",
-        "Quellen"
-      ],
-      "quellen": [
-        "https://ai-act-service-desk.ec.europa.eu/de/ai-act/article-4",
-        "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-does-ai-act-apply-general-purpose-ai-models-released-open-source",
-        "https://cloud.ionos.de/managed/ai-model-hub",
-        "https://deepmind.google/models/gemma/gemma-4/",
-        "https://docs.mistral.ai/models/model-cards/ministral-3-8b-25-12",
-        "https://docs.stackit.cloud/platform/regions/",
-        "https://gemma.ai/models/gemma-4/model-card/",
-        "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
-        "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
-        "https://huggingface.co/Qwen/Qwen3.8-27B",
-        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
-        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-        "https://lmstudio.ai/blog/free-for-work",
-        "https://lmstudio.ai/docs/app/offline",
-        "https://mistral.ai/news/mistral-large-4-oss/",
-        "https://openai.com/index/introducing-gpt-oss/",
-        "https://opensource.org/ai/open-source-ai-definition",
-        "https://stackit.com/en/products/data-ai/stackit-ai-model-serving",
-        "https://www.aboutamazon.com/amazon-ergo",
-        "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/2025/20250627-BlnBDI-PM-DeepSeek.pdf",
-        "https://www.datenschutzkonferenz-online.de/media/oh/20240506_DSK_Orientierungshilfe_KI_und_Datenschutz.pdf",
-        "https://www.frankfurt-main.ihk.de/recht/uebersicht-alle-rechtsthemen/digitalisierung2/neue-ki-omnibus-verordnung-eu-2026-1744-7137020"
-      ],
-      "interne_links": [
-        "https://www.kleinmittelki.de/chatgpt-claude-gemini-ki-modelle-erklaert/",
-        "https://www.kleinmittelki.de/ki-ergebnisse-pruefen-leitfaden/",
-        "https://www.kleinmittelki.de/modellwahl-kanonen-auf-spatzen/"
-      ],
-      "zahlen": [
-        "20B bedeutet rund 20 Milliarden, man spricht von Parametern.",
-        "Auf einen guten Büro-Laptop passen Modelle bis etwa 20 Milliarden Parameter, mit mehr Speicher auch etwas größere.",
-        "Bei IONOS kostet gpt-oss-120b 0,15 Euro pro Million Tokens für die Eingabe und 0,65 Euro für die Antwort.",
-        "Amazon, Meta und Mistral verlangen zum Beispiel eine gesonderte Vereinbarung von Firmen, die das Modell als Dienst an Dritte verkaufen, bei Amazon und Meta ab 20 Millionen US-Dollar Umsatz.",
-        "Unser Budget liegt bei höchstens 18.000 Euro."
-      ],
-      "woerter": 2278
     },
     {
       "id": "6b00856644c3dd0001dc17be",
