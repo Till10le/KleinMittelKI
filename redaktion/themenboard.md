@@ -369,7 +369,7 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 - Relevanz: 8/10 (Betroffenheit 2, Handlung 2, Quelle 1, Neuheit 2, Passung 1) – Quelle 1, bis der Gesetzestext selbst gelesen ist; Passung 1, weil Arbeitsrecht für Till neu ist und er keine Beratung anbieten will. Dublettencheck: Blog-Index und Board ohne Treffer zu Betriebsrat/BetrVG.
 - Monatsrhythmus: Wissens-Puffer (Woche 2 oder 4, z. B. Di 24.11. oder 08.12.2026).
 - Braucht von Till: Einschätzung in 2–3 Sätzen; ob das Thema für ihn passt (Arbeitsrecht). Eigene Erfahrung mit Betriebsrat nur, wenn er sie selbst liefert – sonst INTERN-Vorschlag.
-- Verlauf: 2026-11-01 Ideen (Sonntags-Lauf): vorgeschlagen
+- Verlauf: 2026-11-01 Ideen (Sonntags-Lauf): vorgeschlagen · 2026-12-17 Scout (Lauf 7:47): möglicher aktueller Aufhänger, am Original gelesen – EU-Kommission schlägt am 15.12.2026 den Quality Jobs Act vor (Richtlinienvorschlag, https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en): Algorithmen sollen nicht über Kündigung oder erhebliche Disziplinarmaßnahmen entscheiden; Beschäftigte können Erklärung und menschliche Überprüfung wesentlicher algorithmischer Entscheidungen verlangen; Arbeitnehmervertreter können nach wiederholten Beschwerden eine Überprüfung des Systems verlangen; Pflichten „proportionate“ für Arbeitgeber aller Größen, keine KMU-Ausnahme genannt. Kein geltendes Recht: Parlament und Rat beraten, danach zwei Jahre Umsetzungsfrist. Nur als Ausblick-Satz geeignet, nicht als eigener Beitrag (Hinweis aus ChatGPT, Eingang 16.12.).
 
 ### stellenanzeige-mit-ki-praxistest
 - Status: vorgeschlagen

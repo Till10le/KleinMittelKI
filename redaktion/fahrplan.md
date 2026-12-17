@@ -48,6 +48,7 @@ Wer etwas einträgt oder verschiebt, pflegt diese Tabelle. Status: `eingeplant` 
 | Do 10.12. 18:47 (Ausnahme, Till: sofort) | nano-banana-3-bildbearbeitung-kmu („Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll“) | sofort freigegeben (Till im Chat 10.12. 17:58); veröffentlicht 18:50 über `abarbeiten` (Lauf 10.12. 18:47); zählt für KW 50 |
 | Mo 14.12. 21:53 (Ausnahme, Till: sofort) | ki-lokal-nutzen-open-weight-modelle („KI, die das Haus nicht verlässt: Wann sich offene KI-Modelle für deinen Betrieb lohnen“) | von Till im Chat freigegeben („bitte veröffentlichen“ 21:52), in der Chat-Sitzung über den Ghost-Editor veröffentlicht, nur Website; zählt für KW 51 |
 | Di 15.12. 7:00 | nur Newsletter #11 (7:05); kein Hauptbeitrag (ki-recherche-assistent-selbstversuch ohne Freigabe) | Newsletter Fassung 3 freigegeben (Till im Chat 14.12. 22:05), in Ghost eingeplant 7:05 (Lauf 14.12. 22:05) · Newsletter versendet (Index, Lauf 16.12. 7:47) |
-| Do 17.12. 7:00 | – | frei |
+| Do 17.12. 7:00 | – | leer geblieben (kein Kandidat mit Freigabe; Lauf 17.12. 7:47) |
 | Di 22.12. 7:00 | – | frei |
 | Do 24.12. 7:00 | – | frei |
+| Di 29.12. 7:00 | – | frei |
