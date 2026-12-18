@@ -6,21 +6,21 @@ Messort: Box von Head of KMI, `curl` und Repo-Auswertung, jeweils eine Messung.
 
 ## Gemessen
 
-| Kennzahl | Baseline 20.11.2026 | KW 48 (27.11.) | KW 49 (04.12.) | KW 50 (11.12.) | Quelle |
-|---|---|---|---|---|---|
-| Veröffentlichte Beiträge | 22 | 25 (neu: pwc-mittelstand-ki-controlling 23.11., ki-ablage-selbstversuch 23.11., #8 Die Ablage, die für mich mitdenkt 24.11.; alle von Till direkt in Ghost) | 25 (Sitemap = Index 03.12.; neu: iu-studie-ki-mehrarbeit 30.11., von Till direkt). Hinweis: KW-48-Wert 25 zählte #8 mit (nur Newsletter, Web 404); vergleichbar 24 → 25 | 27 (Sitemap = Index 11.12.; neu: chatgpt-empfiehlt-betriebe-… 07.12., von Till direkt; nano-banana-3-bildbearbeitung-kmu 10.12., Redaktion nach Tills Chat-Freigabe) | `sitemap-posts.xml` (22 URLs) und `redaktion/blog-index.json` (Stand 19.11.) |
-| Versendete Newsletter-Ausgaben | 7 (06.10. bis 17.11.) | | 9 (#8 24.11., #9 01.12.; beide von Till selbst versendet) | 10 (#10 08.12., von Till selbst versendet) | `redaktion/blog-index.json`, Status `sent` |
-| Entwürfe in Ghost | 8 | | 10 | 12 | `redaktion/blog-index.json`, Status `draft` |
-| Beiträge je Rubrik | Entwicklungen 7 · Studien & Zahlen 5 · Leitfäden 4 · KI in der Praxis 3 · Grundlagen 2 · Lageberichte 1 | | | | `redaktion/blog-index.json` |
-| Letzte Veröffentlichung | 13.11.2026 (modellwahl-kanonen-auf-spatzen) | 24.11.2026 (8-die-ablage-die-fuer-mich-mitdenkt) | 30.11.2026 (iu-studie-ki-mehrarbeit) | 10.12.2026 (nano-banana-3-bildbearbeitung-kmu) | `sitemap.xml` lastmod Posts, Index |
-| Seiten in der Sitemap | 13 Seiten, 22 Beiträge, 6 Tags, 1 Autor | | 25 Beiträge (sitemap-posts.xml) | 27 Beiträge (sitemap-posts.xml) | `sitemap-*.xml` |
-| Seitentitel über 60 Zeichen | 9 von 22 Beiträgen | 0 von 25 (nach SEO-002) | | | `<title>` der Beitragsseiten |
-| Meta-Beschreibung vorhanden | 22 von 22 Beiträgen (116–168 Zeichen) | | | | `<meta name="description">` |
-| Beiträge ohne Link auf andere Beiträge im Text | 6 von 22 | | | | Artikel-HTML, Mustererkennung |
-| Canonical, Open Graph, Twitter Card, Article-Schema | auf allen 22 Beiträgen und der Startseite vorhanden | | | | Seitenquelltext |
-| Antwortzeit Startseite / Beiträge | 0,3 s / 0,2–0,7 s (gesamt, 1 Messung) | 0,8 s Startseite (1 Messung) | 0,28 s Startseite (1 Messung) | 0,39 s Startseite (1 Messung) | `curl -w %{time_total}`; Startseite 52 KB |
-| Newsletter-Anmeldeformular | auf Startseite und jedem Beitrag; kein Portal-Skript, keine eigene Seite (`/newsletter/` = 404) | /newsletter/ weiterhin 404 | /newsletter/ weiterhin 404 | /newsletter/ weiterhin 404 | Seitenquelltext, `curl` |
-| `robots.txt`, RSS, `llms.txt` | vorhanden; RSS liefert 15 Einträge | RSS liefert 15 Einträge | RSS liefert 15 Einträge | RSS liefert 15 Einträge | `curl` |
+| Kennzahl | Baseline 20.11.2026 | KW 48 (27.11.) | KW 49 (04.12.) | KW 50 (11.12.) | KW 51 (18.12.) | Quelle |
+|---|---|---|---|---|---|---|
+| Veröffentlichte Beiträge | 22 | 25 (neu: pwc-mittelstand-ki-controlling 23.11., ki-ablage-selbstversuch 23.11., #8 Die Ablage, die für mich mitdenkt 24.11.; alle von Till direkt in Ghost) | 25 (Sitemap = Index 03.12.; neu: iu-studie-ki-mehrarbeit 30.11., von Till direkt). Hinweis: KW-48-Wert 25 zählte #8 mit (nur Newsletter, Web 404); vergleichbar 24 → 25 | 27 (Sitemap = Index 11.12.; neu: chatgpt-empfiehlt-betriebe-… 07.12., von Till direkt; nano-banana-3-bildbearbeitung-kmu 10.12., Redaktion nach Tills Chat-Freigabe) | 28 (Sitemap = Index 16.12.; neu: ki-lokal-nutzen-open-weight-modelle 14.12., mit Till im Chat überarbeitet und über Ghost-Editor veröffentlicht) | `sitemap-posts.xml` (22 URLs) und `redaktion/blog-index.json` (Stand 19.11.) |
+| Versendete Newsletter-Ausgaben | 7 (06.10. bis 17.11.) | | 9 (#8 24.11., #9 01.12.; beide von Till selbst versendet) | 10 (#10 08.12., von Till selbst versendet) | 11 (#11 15.12. 7:05, Redaktion nach Tills Chat-Freigabe) | `redaktion/blog-index.json`, Status `sent` |
+| Entwürfe in Ghost | 8 | | 10 | 12 | 11 | `redaktion/blog-index.json`, Status `draft` |
+| Beiträge je Rubrik | Entwicklungen 7 · Studien & Zahlen 5 · Leitfäden 4 · KI in der Praxis 3 · Grundlagen 2 · Lageberichte 1 | | | | Entwicklungen 8 · Studien & Zahlen 7 · Leitfäden 5 · KI in der Praxis 4 · Grundlagen 3 · Lageberichte 1 | `redaktion/blog-index.json` |
+| Letzte Veröffentlichung | 13.11.2026 (modellwahl-kanonen-auf-spatzen) | 24.11.2026 (8-die-ablage-die-fuer-mich-mitdenkt) | 30.11.2026 (iu-studie-ki-mehrarbeit) | 10.12.2026 (nano-banana-3-bildbearbeitung-kmu) | 14.12.2026 (ki-lokal-nutzen-open-weight-modelle) | `sitemap.xml` lastmod Posts, Index |
+| Seiten in der Sitemap | 13 Seiten, 22 Beiträge, 6 Tags, 1 Autor | | 25 Beiträge (sitemap-posts.xml) | 27 Beiträge (sitemap-posts.xml) | 28 Beiträge (sitemap-posts.xml) | `sitemap-*.xml` |
+| Seitentitel über 60 Zeichen | 9 von 22 Beiträgen | 0 von 25 (nach SEO-002) | | | | `<title>` der Beitragsseiten |
+| Meta-Beschreibung vorhanden | 22 von 22 Beiträgen (116–168 Zeichen) | | | | | `<meta name="description">` |
+| Beiträge ohne Link auf andere Beiträge im Text | 6 von 22 | | | | | Artikel-HTML, Mustererkennung |
+| Canonical, Open Graph, Twitter Card, Article-Schema | auf allen 22 Beiträgen und der Startseite vorhanden | | | | | Seitenquelltext |
+| Antwortzeit Startseite / Beiträge | 0,3 s / 0,2–0,7 s (gesamt, 1 Messung) | 0,8 s Startseite (1 Messung) | 0,28 s Startseite (1 Messung) | 0,39 s Startseite (1 Messung) | 0,38 s Startseite (1 Messung) | `curl -w %{time_total}`; Startseite 52 KB |
+| Newsletter-Anmeldeformular | auf Startseite und jedem Beitrag; kein Portal-Skript, keine eigene Seite (`/newsletter/` = 404) | /newsletter/ weiterhin 404 | /newsletter/ weiterhin 404 | /newsletter/ weiterhin 404 | /newsletter/ weiterhin 404 | Seitenquelltext, `curl` |
+| `robots.txt`, RSS, `llms.txt` | vorhanden; RSS liefert 15 Einträge | RSS liefert 15 Einträge | RSS liefert 15 Einträge | RSS liefert 15 Einträge | RSS liefert 15 Einträge | `curl` |
 
 ## Google Search Console (sc-domain:kleinmittelki.de)
 
@@ -59,6 +59,18 @@ Abgefragt am 04.12.2026 von Head of KMI über den Search-Console-Connector (`dat
 
 Abgefragt am 11.12.2026 von Head of KMI über den Search-Console-Connector (`dataState: all`, 10.12. ggf. unvollständig).
 
+| Kennzahl | KW 51 (11.12.–17.12.2026) | Quelle |
+|---|---|---|
+| Klicks | 2 | Search Analytics, gesamt |
+| Impressionen | 224 | Search Analytics, gesamt |
+| Klickrate | 0,9 % | Search Analytics, gesamt |
+| Ø Position | 17,5 | Search Analytics, gesamt |
+| Stärkste Seiten | ki-plakate-muessen-nicht-nach-ki-aussehen: 64 Impr., 2 Klicks, Pos. 6,1 · ki-nutzung-unternehmen-bitkom-2026: 45 Impr., 0 Klicks, Pos. 6,6 · ki-agenten-was-nach-dem-chatbot-kommt-…: 19 Impr., Pos. 69,5 · chatgpt-claude-gemini-ki-modelle-erklaert: 18 Impr., Pos. 17,0 · pwc-mittelstand-ki-controlling: 17 Impr., Pos. 21,5 | Dimension page |
+| Suchanfragen | weiter nur 1–7 Impressionen je Anfrage, keine mit sichtbarem Klick; z. B. „ki assistent für unternehmenswissen“ 7 Impr. Pos. 11,0, „ki agenten kmu“ 6 Impr. Pos. 85,3, „claude unternehmen“ 5 Impr. Pos. 11,0, „ki plattform für unternehmenswissen“ 4 Impr. Pos. 5,5 | Dimension query |
+| Sitemap | 48 URLs (+28 Bilder) eingereicht, „indexed“ 0, zuletzt geladen 17.12. | listSitemaps |
+
+Abgefragt am 18.12.2026 von Head of KMI über den Search-Console-Connector (`dataState: all`, 17.12. noch unvollständig).
+
 Hinweis: Die Sitemap-Angabe „indexed 0“ ist bei neuen Properties oft verzögert; Klicks und Impressionen belegen, dass Seiten im Index sind. Vorwoche (13.–19.11.) nicht vergleichbar, Property erst seit 20.11.
 
 ## Aus Ghost (Admin API, nur lesen)
@@ -81,6 +93,8 @@ Fortschreibung KW 49: Mitglieder 23 (alle frei, inkl. Kontrolladresse), Newslett
 
 Fortschreibung KW 50: **nicht gemessen** – kein neuer `ghost.py kennzahlen`-Lauf seit 29.11. (Schlüssel nur in „KMK-Ghost“); Mitgliederzahl sowie Empfänger, Öffnungen und Klicks von #10 offen.
 
+Fortschreibung KW 51 (Stand 13.12.2026): Mitglieder 23 (alle frei, inkl. Kontrolladresse; unverändert seit 29.11.), Newsletter-Abos 23 – gemessen 13.12. 06:51 UTC von Claude (`ghost.py kennzahlen`, Beleg `redaktion/berichte/woche-2026-50.md`). Kein eigener Lauf von Head of KMI (Schlüssel nur in „KMK-Ghost“); Empfänger, Öffnungen und Klicks von #11 (versendet 15.12.) erst nach dem nächsten Sonntags-Lauf (20.12.) messbar.
+
 ### Newsletter je Versand
 
 Öffnungsrate = geöffnet / zugestellt. Klickrate = Mitglieder mit mindestens einem Klick (Ghost `count.clicks`) / zugestellt.
@@ -88,6 +102,8 @@ Fortschreibung KW 50: **nicht gemessen** – kein neuer `ghost.py kennzahlen`-La
 
 | Versand | Ausgabe | Empfänger | zugestellt | geöffnet | Öffnungsrate | Klicker | Klickrate |
 |---|---|---|---|---|---|---|---|
+| 08.12.2026 | #10: Was ChatGPT über deinen Betrieb sagt | 23 | – (Basis 23, Stand 13.12., 5 Tage nach Versand) | 10 | 43,5 % | 2 | 8,7 % |
+| 01.12.2026 | #9: Was dein Team mit KI schon macht | 23 | – (Basis 23, Stand 13.12.) | 14 | 60,9 % | 4 | 17,4 % |
 | 17.11.2026 | #7: Welches KI-Modell für welche Aufgabe? | 22 | 22 | 12 | 54,5 % | 4 | 18,2 % |
 | 10.11.2026 | #6: Folien ohne KI-Look und KI ohne Anwendungsfall | 22 | 22 | 12 | 54,5 % | 3 | 13,6 % |
 | 03.11.2026 | #5: Was Betriebe bei KI bremst und wie viel Technik reicht | 22 | 22 | 12 | 54,5 % | 2 | 9,1 % |
