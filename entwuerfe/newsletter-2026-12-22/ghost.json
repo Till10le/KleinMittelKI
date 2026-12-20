@@ -1,0 +1,14 @@
+{
+  "bilder": {},
+  "id": "6b277c48dda1580001cfa861",
+  "uuid": "e6a5093a-dc5a-4689-afa7-d680bd42252a",
+  "slug": "12-zum-jahresende-was-ki-dem-betrieb-bringt",
+  "titel": "#12: Zum Jahresende: Was KI dem Betrieb bringt",
+  "status": "draft",
+  "updated_at": "2026-12-20T06:57:13.000Z",
+  "vorschau": "https://www.kleinmittelki.de/p/e6a5093a-dc5a-4689-afa7-d680bd42252a/",
+  "admin": "https://klein-mittel-ki.ghost.io/ghost/#/editor/post/6b277c48dda1580001cfa861",
+  "entwurf_hash": "809815d7be15ed18a6e069249524c1ce73e29e60e02cc6beef572bab969eaaea",
+  "intern_absaetze_entfernt": 1,
+  "testmail_fehler": "Ghost antwortet 200 auf POST email_previews/posts/6b277c48dda1580001cfa861/ ohne JSON (Content-Type text/html; charset=utf-8): <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQG"
+}
