@@ -3,10 +3,10 @@ titel: "#12: KI zwischen den Jahren – drei Fragen für 2027"
 slug: 12-zum-jahresende-was-ki-dem-betrieb-bringt
 kategorie:
 tags: [#newsletter]
-teaser: Diesmal keine News. Drei Gedanken für die Feiertage, das KI-Jahr in fünf Punkten und etwas Lesestoff.
+teaser: Was 2026 für Betriebe verändert hat – und drei Fragen, die du mit ins neue Jahr nehmen kannst.
 ---
 
-INTERN – vor Veröffentlichung entfernen: Fassung 2 für Dienstag, 22.12.2026, 7:05 Uhr – Weihnachtsausgabe. Ersetzt Fassung 1 der Redaktion (Archiv-Ausgabe vom 20.12., Fingerabdruck 809815d7…). Text von Till im Chat am 21.12.2026 morgens selbst entworfen, mit Claude gekürzt und mit „Ja“ bestätigt (Chat „Newsletter-Themen vor Weihnachten“); Zahlen dort geprüft (Destatis 24.11.2026, Bitkom 02.12.2026, Google AI Mode, Amazon Ergo 01.12., Mistral 5 17.12., BMW Leipzig, Erdős 20.05., Riemann/Alpöge 20.11.). Änderungen gegenüber der bestätigten Fassung: Kopfzeilen (Name, Claim, Datum) weggelassen, weil Ghost sie im Mail-Kopf zeigt; Betreff mit „#12:“ davor wie bei allen Ausgaben; Link auf den Ablage-Selbstversuch wieder eingebaut (Förderfrist/Beitragserhöhung stehen dort, im Chat am 21.12. geprüft); Lesestoff als Bookmark-Karten mit Titel und Teaser aus dem Blog-Index. Bilder: kmk-weihnachten-g1 bis g3 (Erklärbilder, im Chat am 21.12. freigegeben gebaut). Keine Ausgabe am 29.12., nächste am 05.01.2027.
+INTERN – vor Veröffentlichung entfernen: Fassung 3 (Endkontrolle 21.12. abends, Fakten erneut an Quellen geprüft, KMU-Brücken ergänzt, Vorschautext ohne Dopplung; neue Sätze: Brücken im Rückblick, Hinweis auf den Selbsttest, Antwort-Einladung). Davor Fassung 2 für Dienstag, 22.12.2026, 7:05 Uhr – Weihnachtsausgabe. Ersetzt Fassung 1 der Redaktion (Archiv-Ausgabe vom 20.12., Fingerabdruck 809815d7…). Text von Till im Chat am 21.12.2026 morgens selbst entworfen, mit Claude gekürzt und mit „Ja“ bestätigt (Chat „Newsletter-Themen vor Weihnachten“); Zahlen dort geprüft (Destatis 24.11.2026, Bitkom 02.12.2026, Google AI Mode, Amazon Ergo 01.12., Mistral 5 17.12., BMW Leipzig, Erdős 20.05., Riemann/Alpöge 20.11.). Änderungen gegenüber der bestätigten Fassung: Kopfzeilen (Name, Claim, Datum) weggelassen, weil Ghost sie im Mail-Kopf zeigt; Betreff mit „#12:“ davor wie bei allen Ausgaben; Link auf den Ablage-Selbstversuch wieder eingebaut (Förderfrist/Beitragserhöhung stehen dort, im Chat am 21.12. geprüft); Lesestoff als Bookmark-Karten mit Titel und Teaser aus dem Blog-Index. Bilder: kmk-weihnachten-g1 bis g3 (Erklärbilder, im Chat am 21.12. freigegeben gebaut). Keine Ausgabe am 29.12., nächste am 05.01.2027.
 
 ![Illustration: Werkbank zwischen den Jahren mit Notizbuch „2027?“, Kaffeetasse und Lichterkette](kmk-weihnachten-g1.png)
 
@@ -44,17 +44,19 @@ Wenn alle Wettbewerber dieselben KI-Modelle nutzen können, entscheidet am Ende 
 
 Vielleicht ist das eines der unterschätztesten Themen für den Mittelstand.
 
+Nimm dir zwischen den Jahren eine der drei Fragen vor. Eine ehrliche Antwort darauf ist oft mehr wert als das nächste neue KI-Werkzeug.
+
 ## Zurückgeblickt: Das KI-Jahr 2026 in fünf Punkten
 
-**KI handelt, statt nur zu antworten.** Agenten wie das quelloffene OpenClaw und neue Funktionen in Claude und ChatGPT bedienen Programme, bearbeiten Dateien und erledigen Aufgaben in mehreren Schritten.
+**Kunden suchen anders.** Googles KI-Suche AI Mode hat nach Angaben von Google mehr als eine Milliarde Nutzer im Monat. Wer einen Handwerker oder ein Geschäft sucht, bekommt immer öfter eine KI-Antwort statt einer Liste mit Links. Für Betriebe heißt das: Es zählt, was die KI über dich weiß. Wie du das in 20 Minuten selbst prüfst, steht in [diesem Selbsttest](https://www.kleinmittelki.de/frag-eine-ki-nach-deinem-eigenen-unternehmen-ein-selbsttest-in-20-minuten/) – ein guter Kandidat für die ruhigen Tage.
 
-**Kunden suchen anders.** Googles KI-Suche AI Mode hat nach Angaben von Google mehr als eine Milliarde Nutzer im Monat. Wer einen Handwerker oder ein Geschäft sucht, bekommt immer öfter eine KI-Antwort statt einer Liste mit Links. Für Betriebe heißt das: Es zählt, was die KI über dich weiß.
+**KI handelt, statt nur zu antworten.** Agenten wie das quelloffene OpenClaw und neue Funktionen in Claude und ChatGPT bedienen Programme, bearbeiten Dateien und erledigen Aufgaben in mehreren Schritten. Aus „Schreib mir einen Text“ wird „Erledige diesen Vorgang“.
 
-**KI geht auch ohne Cloud.** Amazon und Mistral haben im Dezember leistungsfähige offene Modelle veröffentlicht, die man selbst betreiben kann. Die großen Varianten brauchen allerdings Hardware aus dem Rechenzentrum, keinen Büro-PC.
+**KI geht auch ohne Cloud.** Amazon und Mistral haben im Dezember leistungsfähige offene Modelle veröffentlicht, die man selbst betreiben kann. Selbst die kleineren Varianten brauchen allerdings Hardware aus dem Rechenzentrum, keinen Büro-PC. Für die meisten Betriebe gilt deshalb: gut zu wissen, aber kein Projekt für 2027.
 
-**KI verlässt den Bildschirm.** BMW testet im Werk Leipzig humanoide Roboter in der laufenden Produktion, zum ersten Mal in Deutschland.
+**KI verlässt den Bildschirm.** BMW testet im Werk Leipzig humanoide Roboter in der laufenden Produktion, zum ersten Mal in Deutschland. Bis so etwas in einer Werkstatt steht, dauert es noch. Die Richtung ist aber klar.
 
-**KI löst Rätsel der Mathematik.** Ein Modell von OpenAI hat im Mai eine fast 80 Jahre alte Vermutung von Paul Erdős widerlegt. Im November stellte ein Mathematiker einen mit Claude entwickelten, maschinell geprüften Beweis der Riemannschen Vermutung vor, eines der berühmtesten offenen Probleme der Mathematik. Die Prüfung durch Fachleute läuft noch.
+**KI löst Rätsel der Mathematik.** Ein Modell von OpenAI hat im Mai eine 80 Jahre alte Vermutung von Paul Erdős widerlegt. Im November stellte ein Mathematiker einen mit Claude entwickelten Beweis der Riemannschen Vermutung vor, eines der berühmtesten offenen Probleme der Mathematik. Prüfprogramme haben ihn bestätigt, Fachleute arbeiten noch daran, ihn nachzuvollziehen. Mit deinem Betrieb hat das wenig zu tun. Es zeigt aber, wie schnell sich gerade verschiebt, was KI kann.
 
 ### Und wo steht der Mittelstand?
 
@@ -62,7 +64,7 @@ Vielleicht ist das eines der unterschätztesten Themen für den Mittelstand.
 
 37 % der Unternehmen ab zehn Beschäftigten nutzen 2026 KI, ein Jahr zuvor waren es 26 %. Bei kleinen Betrieben mit 10 bis 49 Beschäftigten sind es 33 %.
 
-Gleichzeitig planen 21 % den Einsatz von KI-Agenten in Büro und Verwaltung. Tatsächlich im Einsatz sind sie bisher fast nirgends.
+Gleichzeitig planen 21 % den Einsatz von KI-Agenten in Büro und Verwaltung. Im Büro tatsächlich im Einsatz sind sie bisher fast nirgends.
 
 Die Technik ist dem Alltag in den Betrieben weit voraus. Die Aufgabe für 2027 ist deshalb nicht, noch mehr KI kennenzulernen. Es geht darum, das, was schon möglich ist, sinnvoll in den eigenen Betrieb zu bringen. Genau darin sehe ich die große Chance für kleine und mittlere Unternehmen.
 
@@ -82,8 +84,10 @@ KLEIN. MITTEL. KI. gibt es erst seit diesem Herbst. Umso mehr freue ich mich üb
 
 Ich wünsche euch und euren Familien schöne Weihnachten, ruhige Tage und einen guten Start ins neue Jahr. Die nächste Ausgabe kommt am 5. Januar.
 
+Welche der drei Fragen beschäftigt dich am meisten? Antworte einfach auf diese Mail.
+
 Till
 
 ---
 
-*Quellen:* Destatis, KI-Nutzung in Unternehmen 2026 (24.11.2026) · Bitkom, KI übernimmt Büroaufgaben (02.12.2026) · Google, AI Mode nach einem Jahr (19.05.2026) · Amazon, Ergo (01.12.2026) · Mistral, Mistral 5 Nano und Flash (17.12.2026) · BMW Group, Humanoide Roboter im Werk Leipzig (2026) · OpenAI, Widerlegung der Erdős-Vermutung (20.05.2026) · L. Alpöge, Beweis der Riemannschen Vermutung in Lean (20.11.2026)
+*Quellen:* [Destatis, KI-Nutzung in Unternehmen 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html) (24.11.2026) · [Bitkom, KI übernimmt Büroaufgaben](https://www.bitkom.org/Presse/Presseinformation/KI-uebernimmt-Bueroaufgaben-Papier-Briefe-und-Fax-bleiben) (02.12.2026) · [Google, AI Mode nach einem Jahr](https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/) (19.05.2026) · Amazon, Ergo (01.12.2026) · Mistral, Mistral 5 Nano und Flash (17.12.2026) · [BMW Group, Humanoide Roboter in Leipzig](https://www.bmwgroup.com/de/news/allgemein/2026/humanoide-roboter-in-leipzig.html) (09.03.2026) · [OpenAI, Widerlegung der Erdős-Vermutung](https://openai.com/index/model-disproves-discrete-geometry-conjecture/) (20.05.2026) · L. Alpöge, Beweis der Riemannschen Vermutung (20.11.2026), bestätigt von Lean FRO und Mathlib (21.11.2026)
