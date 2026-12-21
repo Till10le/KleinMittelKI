@@ -1,6 +1,6 @@
 # Blog-Index
 
-Stand: 2026-12-16T06:50:31+00:00 · 50 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
+Stand: 2026-12-21T06:50:25+00:00 · 51 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
 
 | Datum | Status | Kategorie | Titel | Quellen | Zahlen |
 |---|---|---|---|---|---|
@@ -44,6 +44,7 @@ Stand: 2026-12-16T06:50:31+00:00 · 50 Beiträge (automatisch aus Ghost, nicht v
 | 2026-09-18 | published | Studien & Zahlen | [Mehr Umsatz durch KI? Was eine neue KfW-Studie zeigt.](https://www.kleinmittelki.de/kfw-studie-ki-unternehmenserfolg/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Werbung direkt in ChatGPT: Entsteht hier ein neuer Kanal für Unternehmen?](https://www.kleinmittelki.de/werbung-chatgpt-sponsored-agents/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Mit KI Unternehmenszahlen auswerten – ohne selbst ein Dashboard zu bauen?](https://www.kleinmittelki.de/ki-unternehmenszahlen-data-agent/) | 1 | 0 |
+| – | draft |  | [#12: Zum Jahresende: Was KI dem Betrieb bringt](https://www.kleinmittelki.de/p/e6a5093a-dc5a-4689-afa7-d680bd42252a/) | 1 | 6 |
 | – | draft | Leitfäden | [Welche KI für welche Aufgabe? Ein Spickzettel für deinen Betrieb](https://www.kleinmittelki.de/p/fe2d09b1-9554-44bd-be05-9eb1c0c02009/) | 11 | 4 |
 | – | draft | Leitfäden | [Software gilt ab 9. Dezember als Produkt: Was die neue Produkthaftung für deinen Betrieb heißt](https://www.kleinmittelki.de/p/2f923142-bc28-4375-925a-a2465525f725/) | 6 | 3 |
 | – | draft | KI in der Praxis | [Preisrunde mit KI: 59 Artikel, 15 neue Preise und drei Regeln, die niemand bestellt hatte](https://www.kleinmittelki.de/p/54bba5a7-5ac2-4a5b-abd9-3c4de2957f35/) | 0 | 12 |

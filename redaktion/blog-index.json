@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-16T06:50:31+00:00",
-  "anzahl": 50,
+  "stand": "2026-12-21T06:50:25+00:00",
+  "anzahl": 51,
   "beitraege": [
     {
       "id": "6b1e421020bb5e000142b389",
@@ -1418,6 +1418,45 @@
       ],
       "zahlen": [],
       "woerter": 284
+    },
+    {
+      "id": "6b277c48dda1580001cfa861",
+      "slug": "12-zum-jahresende-was-ki-dem-betrieb-bringt",
+      "titel": "#12: Zum Jahresende: Was KI dem Betrieb bringt",
+      "status": "draft",
+      "veroeffentlicht": "",
+      "geaendert": "2026-12-20",
+      "kategorie": "",
+      "interne_tags": [
+        "#newsletter",
+        "#zur-freigabe"
+      ],
+      "teaser": "Warum KI-Nutzung noch kein Nutzen ist, wie du eine KI-Auswertung prüfst, eine Zahl der KfW zur Produktivität und ein Gedanke.",
+      "url": "https://www.kleinmittelki.de/p/e6a5093a-dc5a-4689-afa7-d680bd42252a/",
+      "zwischenueberschriften": [
+        "01 · Aus dem Archiv: 57 Prozent nutzen KI. Aber wie weit sind sie wirklich?",
+        "02 · Aus dem Archiv: Mit KI Unternehmenszahlen auswerten",
+        "03 · Eine Zahl, genau gelesen",
+        "04 · Ein Gedanke zum Mitnehmen"
+      ],
+      "quellen": [
+        "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-558-September-2026-KI-Wirkung.pdf"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/",
+        "https://www.kleinmittelki.de/kfw-studie-ki-unternehmenserfolg/",
+        "https://www.kleinmittelki.de/ki-nutzung-unternehmen-bitkom-2026/",
+        "https://www.kleinmittelki.de/ki-unternehmenszahlen-data-agent/"
+      ],
+      "zahlen": [
+        "01 · Aus dem Archiv: 57 Prozent nutzen KI.",
+        "57 Prozent setzen KI ein, vor zwei Jahren waren es 20 Prozent.",
+        "Zugleich sagen 28 Prozent der Nutzer, sie schöpfen die Möglichkeiten wenig aus, 59 Prozent sogar überhaupt nicht.",
+        "57 Prozent der Unternehmen nutzen KI.",
+        "Laut Bitkom setzen 57 Prozent der befragten Unternehmen KI ein.",
+        "03 · Eine Zahl, genau gelesen KfW Research · September 2026 3,4 % höher ist die Arbeitsproduktivität in mittelständischen Unternehmen, die KI nutzen, als in vergleichbaren Unternehmen ohne KI."
+      ],
+      "woerter": 649
     },
     {
       "id": "6b1a94754456de00018763fb",
