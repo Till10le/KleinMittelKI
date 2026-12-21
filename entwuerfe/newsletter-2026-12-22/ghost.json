@@ -9,8 +9,20 @@
       "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-weihnachten-g2.png"
     },
     "kmk-weihnachten-g3.png": {
-      "hash": "d576bd54532401a82b454edf310056b8d4a0d1f37787341413dd4ebb00600c8f",
-      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-weihnachten-g3.png"
+      "hash": "57f58c9edd63da2b405429ebaac81b1c8a70d496be5d93c7bdf123968cf1aeea",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-weihnachten-g3-1.png"
+    },
+    "kmk-weihnachten-f1.png": {
+      "hash": "5b4b027f7b10a77b388e64c5399d86732b3ee94a512f5ac37c0c700e65252a49",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-weihnachten-f1.png"
+    },
+    "kmk-weihnachten-f2.png": {
+      "hash": "89cd46a06759996f1d5fe336c9e9757e9f09ba63863756417be8c1593fa39b8e",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-weihnachten-f2.png"
+    },
+    "kmk-weihnachten-f3.png": {
+      "hash": "127cad64b5cbf48db461263cb0ff32ca33daef5bd39c12be1ddcc99d7e144594",
+      "url": "https://storage.ghost.io/c/21/ce/21ce7042-8409-412c-8993-487e5282e70b/content/images/2026/12/kmk-weihnachten-f3.png"
     }
   },
   "id": "6b277c48dda1580001cfa861",
@@ -18,10 +30,10 @@
   "slug": "12-zum-jahresende-was-ki-dem-betrieb-bringt",
   "titel": "#12: KI zwischen den Jahren – drei Fragen für 2027",
   "status": "draft",
-  "updated_at": "2026-12-21T15:43:08.000Z",
+  "updated_at": "2026-12-21T20:23:06.000Z",
   "vorschau": "https://www.kleinmittelki.de/p/e6a5093a-dc5a-4689-afa7-d680bd42252a/",
   "admin": "https://klein-mittel-ki.ghost.io/ghost/#/editor/post/6b277c48dda1580001cfa861",
-  "entwurf_hash": "8a9406802cc58cee42858de0215dea53d103fe19f54832d66e11ba7ce0cb079b",
+  "entwurf_hash": "abe1d24c447b0c5200b36fd6cd52f790ad5e4fdd12212ab712cc10a7bfedf8d6",
   "intern_absaetze_entfernt": 1,
   "testmail_fehler": "Ghost antwortet 200 auf POST email_previews/posts/6b277c48dda1580001cfa861/ ohne JSON (Content-Type text/html; charset=utf-8): <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQG"
 }
