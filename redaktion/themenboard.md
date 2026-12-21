@@ -284,12 +284,13 @@ Daneben: `newsletter-vorschlag` (Sonntag per Mail an Till), `verworfen` (mit Gru
 
 ### newsletter-2026-12-22
 - Status: newsletter-vorschlag
-- Titel: „#12: Zum Jahresende: Was KI dem Betrieb bringt“ (Fassung 1, Hash 809815d7…)
+- Titel: „#12: KI zwischen den Jahren – drei Fragen für 2027“ (Fassung 2, Hash 8a940680…; Fassung 1 „#12: Zum Jahresende: Was KI dem Betrieb bringt“, Hash 809815d7…, ersetzt)
 - Versand: Dienstag 22.12.2026, 7:05 (erst nach Tills „N ja“, spätestens Mo 21.12. 18:47)
-- Inhalt (Fassung 1): kein neuer Beitrag seit #11 → 01 Aus dem Archiv: Bitkom 57 % (ki-nutzung-unternehmen-bitkom-2026) · 02 Aus dem Archiv: Unternehmenszahlen auswerten (ki-unternehmenszahlen-data-agent) · 03 Zahl „3,4 %“ (KfW Fokus Nr. 558, Produktivität KI-Nutzer im Mittelstand) · 04 Gedanke
+- Inhalt (Fassung 2): Weihnachtsausgabe von Till (Chat 21.12., PR #6) – drei Fragen für 2027, KI-Jahr in fünf Punkten, Lesestoff; Bilder kmk-weihnachten-g1–g3. Keine Ausgabe am 29.12., nächste 05.01.2027.
+- Inhalt (Fassung 1, ersetzt): kein neuer Beitrag seit #11 → 01 Aus dem Archiv: Bitkom 57 % (ki-nutzung-unternehmen-bitkom-2026) · 02 Aus dem Archiv: Unternehmenszahlen auswerten (ki-unternehmenszahlen-data-agent) · 03 Zahl „3,4 %“ (KfW Fokus Nr. 558, Produktivität KI-Nutzer im Mittelstand) · 04 Gedanke
 - Vorschau: https://www.kleinmittelki.de/p/e6a5093a-dc5a-4689-afa7-d680bd42252a/ · Ghost-ID 6b277c48dda1580001cfa861 · Slug 12-zum-jahresende-was-ki-dem-betrieb-bringt
 - Datei: entwuerfe/newsletter-2026-12-22/beitrag.md
-- Verlauf: 2026-12-20 Lauf 7:47: Autor Fassung 1, Prüfer Runde 1 bestanden (ein Wort ergänzt: „mehr Umsatz“); `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006). Wartet auf „N ja“, nichts eingeplant.
+- Verlauf: 2026-12-20 Lauf 7:47: Autor Fassung 1, Prüfer Runde 1 bestanden (ein Wort ergänzt: „mehr Umsatz“); `ghost.py testmail` → Entwurf angelegt, Testmail gescheitert (bekannt, OPS-006). Wartet auf „N ja“, nichts eingeplant · 2026-12-21 Chat mit Till: Fassung 2 (Weihnachtsausgabe) entworfen und bestätigt, ins Repo per PR #6 · 2026-12-21 Lauf 18:47 (16:42): `ghost.py testmail` → Ghost-Entwurf auf Fassung 2 (Hash 8a940680…, 3 Bilder hochgeladen), Testmail gescheitert (OPS-006). Wartet auf „N ja“ zu Fassung 2, nichts eingeplant.
 
 ### newsletter-2026-12-15
 - Status: versendet
