@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}
+@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#5B5B55;--lime:#D7FF00}
+body{width:1200px;height:790px;background:#fff;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased;position:relative}
+.frame{position:absolute;inset:0;background:#fff;padding:52px 66px 0}
+.kicker{display:inline-block;font-weight:600;font-size:24px;letter-spacing:4px;text-transform:uppercase}
+.kicker::after{content:"";display:block;height:7px;background:var(--lime);margin-top:11px}
+h1{font-family:"Schibsted";font-weight:700;font-size:52px;line-height:1.04;letter-spacing:-1.2px;margin-top:20px}
+h1 span{display:block}
+.scene{margin-top:44px;position:relative;display:flex;align-items:flex-start;justify-content:space-between}
+.lbl{white-space:nowrap;font-weight:600;font-size:24px;letter-spacing:2.6px;text-transform:uppercase;color:var(--grey);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.lbl b{font-size:22px;background:var(--ink);color:var(--lime);padding:5px 10px;letter-spacing:1px}
+.arrow{flex:none;width:90px;display:flex;justify-content:center;align-self:center;margin-top:40px}
+.foot{position:absolute;left:66px;right:66px;bottom:36px;display:flex;justify-content:space-between;font-size:18px;color:var(--grey);font-weight:500;border-top:1.5px solid #111;padding-top:16px}
+.foot strong{color:var(--ink);font-weight:600}
+.edge{position:absolute;left:0;right:0;bottom:0;height:12px;background:var(--lime)}
+
+.col{width:470px}
+.sheet{background:#fff;outline:2px solid #CFCFCA;transform:rotate(-2deg);position:relative}
+.sheet .fn{font-size:20px;font-weight:600;color:#333;padding:12px 14px;border-bottom:1.5px solid #ddd;background:#F3F3F0}
+.sheet table{width:100%;border-collapse:collapse;font-size:22px}
+.sheet td{border:1.5px solid #DADAD5;padding:7px 10px;white-space:nowrap}
+.sheet tr.h td{background:#2F6B47;color:#fff;font-weight:600}
+.y{background:#FFF3B8}.r{background:#FBE0DE}
+.scrawl{position:absolute;right:10px;bottom:-52px;font-size:26px;font-style:italic;color:#C8362E;font-weight:600;transform:rotate(-6deg)}
+.app{background:#111;border-radius:30px;padding:14px;width:470px}
+.app .in{background:#fff;border-radius:18px;padding:20px 22px 14px}
+.app .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.app .t{font-family:"Schibsted";font-weight:700;font-size:28px}
+.app .add{background:var(--lime);font-weight:700;font-size:20px;padding:6px 12px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-top:1.5px solid #ECECE8;font-size:24px}
+.row span{font-weight:600}
+.chip{font-size:18px;font-weight:700;padding:5px 11px;letter-spacing:.5px}
+.c1{background:#E6F4EA;color:#1E6B3A}.c2{background:#FFF3B8;color:#6B5600}.c3{background:#111;color:var(--lime)}
+</style></head>
+<body><div class="frame">
+<div class="kicker">Frage 01 · Software, die fehlt</div>
+<h1>Aus der Liste, die alle nervt, <span>wird ein eigenes Werkzeug.</span></h1>
+<div class="scene">
+ <div class="col"><div class="lbl"><b>HEUTE</b>Gewachsene Liste</div><div class="sheet"><div class="fn">Auftraege_FINAL_neu2.xlsx</div>
+<table><tr class="h"><td>Kunde</td><td>Auftrag</td><td>Stand</td></tr><tr class=""><td>Meier</td><td>Küche</td><td style="text-align:center;font-weight:700">✓</td></tr><tr class="y"><td>Schulz</td><td>Bad</td><td style="text-align:center;font-weight:700">?</td></tr><tr class="r"><td>Wolf</td><td>Küche</td><td style="text-align:center;font-weight:700">!!</td></tr><tr class="y"><td>Hahn</td><td>Regal</td><td style="text-align:center;font-weight:700">?</td></tr></table>
+<div class="scrawl">wer hat das geändert??</div></div></div>
+ <div class="arrow"><svg width="64" height="40" viewBox="0 0 64 40"><path d="M4 20h50M38 6l16 14-16 14" fill="none" stroke="#111" stroke-width="6" stroke-linecap="square"/></svg></div>
+ <div class="col"><div class="lbl"><b>2027</b>Mit KI gebaut</div><div class="app"><div class="in">
+<div class="top"><div class="t">Aufträge</div><div class="add">+ Neu</div></div>
+<div class="row"><span>Wolf · Küche</span><div class="chip c3">ANGEBOT NACHFASSEN</div></div>
+<div class="row"><span>Schulz · Bad</span><div class="chip c2">WARTET AUF MASSE</div></div>
+<div class="row"><span>Meier · Küche</span><div class="chip c1">IN ARBEIT</div></div>
+</div></div></div>
+</div>
+<div class="foot"><span>Vereinfachte Darstellung, fiktives Beispiel · Stand: 21.12.2026</span><strong>kleinmittelki.de</strong></div><div class="edge"></div></div></body></html>

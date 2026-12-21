@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}
+@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#5B5B55;--lime:#D7FF00}
+body{width:1200px;height:900px;background:#fff;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased;position:relative}
+.frame{position:absolute;inset:0;background:#fff;padding:52px 66px 0}
+.kicker{display:inline-block;font-weight:600;font-size:24px;letter-spacing:4px;text-transform:uppercase}
+.kicker::after{content:"";display:block;height:7px;background:var(--lime);margin-top:11px}
+h1{font-family:"Schibsted";font-weight:700;font-size:52px;line-height:1.04;letter-spacing:-1.2px;margin-top:20px}
+h1 span{display:block}
+.scene{margin-top:44px;position:relative;display:flex;align-items:flex-start;justify-content:space-between}
+.lbl{white-space:nowrap;font-weight:600;font-size:24px;letter-spacing:2.6px;text-transform:uppercase;color:var(--grey);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.lbl b{font-size:22px;background:var(--ink);color:var(--lime);padding:5px 10px;letter-spacing:1px}
+.arrow{flex:none;width:90px;display:flex;justify-content:center;align-self:center;margin-top:40px}
+.foot{position:absolute;left:66px;right:66px;bottom:36px;display:flex;justify-content:space-between;font-size:18px;color:var(--grey);font-weight:500;border-top:1.5px solid #111;padding-top:16px}
+.foot strong{color:var(--ink);font-weight:600}
+.edge{position:absolute;left:0;right:0;bottom:0;height:12px;background:var(--lime)}
+
+.col{width:470px}
+.desk{background:#F4F1E8;height:340px;outline:1.5px solid #E2E2DE;position:relative;overflow:hidden}
+.paper{position:absolute;background:#fff;outline:1.5px solid #D9D6CC}
+.p1{left:34px;top:30px;width:200px;height:250px;transform:rotate(-8deg)}
+.p2{left:150px;top:60px;width:210px;height:240px;transform:rotate(5deg)}
+.p3{left:250px;top:24px;width:190px;height:260px;transform:rotate(-3deg)}
+.paper i{display:block;height:12px;background:#E3E1DA;margin:22px 18px 0}
+.paper i.s{width:55%}
+.q{position:absolute;font-family:"Schibsted";font-weight:800;font-size:64px;color:#C8362E}
+.phone{width:440px;background:#111;border-radius:40px;padding:14px;margin-left:15px}
+.screen{background:#EEF0F3;border-radius:28px;padding:22px 16px 16px}
+.time{font-family:"Schibsted";font-weight:700;font-size:46px;text-align:center;color:#2A2F38;line-height:1}
+.day{text-align:center;font-size:20px;color:#5B5B55;font-weight:600;margin:4px 0 14px}
+.push{background:#fff;border-radius:16px;padding:12px 14px;margin-bottom:10px;font-size:22px;line-height:1.25}
+.push b{display:block;font-size:16px;letter-spacing:1px;color:#777;text-transform:uppercase;font-weight:700;margin-bottom:2px}
+.push.k{background:var(--lime)}
+.push.k b{color:#111}
+</style></head>
+<body><div class="frame">
+<div class="kicker">Frage 02 · Wissen, ohne zu fragen</div>
+<h1>Statt Ordner durchsuchen: <span>Das Wichtige meldet sich selbst.</span></h1>
+<div class="scene">
+ <div class="col"><div class="lbl"><b>HEUTE</b>Selbst suchen</div><div class="desk">
+<div class="paper p1"><i></i><i class="s"></i><i></i><i></i><i class="s"></i><i></i><i></i></div>
+<div class="paper p2"><i></i><i></i><i class="s"></i><i></i><i></i><i class="s"></i></div>
+<div class="paper p3"><i class="s"></i><i></i><i></i><i class="s"></i><i></i><i></i><i></i></div>
+<div class="q" style="left:60px;top:220px">?</div><div class="q" style="left:380px;top:200px">?</div>
+</div></div>
+ <div class="arrow"><svg width="64" height="40" viewBox="0 0 64 40"><path d="M4 20h50M38 6l16 14-16 14" fill="none" stroke="#111" stroke-width="6" stroke-linecap="square"/></svg></div>
+ <div class="col"><div class="lbl"><b>2027</b>Kommt von selbst</div><div class="phone"><div class="screen">
+<div class="time">7:30</div><div class="day">Montag</div>
+<div class="push"><b>Angebote</b>Angebot Wolf seit 14 Tagen ohne Antwort.</div>
+<div class="push k"><b>Verträge</b>Kopierer-Vertrag: Kündigung bis Freitag möglich.</div>
+<div class="push"><b>Kunden</b>Bäckerei Roth bestellt seit 3 Monaten nicht mehr.</div>
+</div></div></div>
+</div>
+<div class="foot"><span>Vereinfachte Darstellung, fiktive Beispiele · Stand: 21.12.2026</span><strong>kleinmittelki.de</strong></div><div class="edge"></div></div></body></html>
