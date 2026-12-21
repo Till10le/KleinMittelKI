@@ -6,7 +6,7 @@ tags: [#newsletter]
 teaser: Was 2026 für Betriebe verändert hat – und drei Fragen, die du mit ins neue Jahr nehmen kannst.
 ---
 
-INTERN – vor Veröffentlichung entfernen: Fassung 4 (21.12. 21:15, Tills Wunsch: mehr Mehrwert, Wow-Effekt): neuer Einstieg mit Riemann-Kontrast (Mathe-Punkt aus dem Rückblick dorthin verschoben, Rückblick jetzt vier Punkte), je Frage ein „So fängst du an“ mit 10-Minuten-Schritt, Link Meister-Beitrag bei Frage 3 – alles Vorschläge, nicht von Till. Davor Fassung 3 (Endkontrolle 21.12. abends, Fakten erneut an Quellen geprüft, KMU-Brücken ergänzt, Vorschautext ohne Dopplung; neue Sätze: Brücken im Rückblick, Hinweis auf den Selbsttest, Antwort-Einladung). Davor Fassung 2 für Dienstag, 22.12.2026, 7:05 Uhr – Weihnachtsausgabe. Ersetzt Fassung 1 der Redaktion (Archiv-Ausgabe vom 20.12., Fingerabdruck 809815d7…). Text von Till im Chat am 21.12.2026 morgens selbst entworfen, mit Claude gekürzt und mit „Ja“ bestätigt (Chat „Newsletter-Themen vor Weihnachten“); Zahlen dort geprüft (Destatis 24.11.2026, Bitkom 02.12.2026, Google AI Mode, Amazon Ergo 01.12., Mistral 5 17.12., BMW Leipzig, Erdős 20.05., Riemann/Alpöge 20.11.). Änderungen gegenüber der bestätigten Fassung: Kopfzeilen (Name, Claim, Datum) weggelassen, weil Ghost sie im Mail-Kopf zeigt; Betreff mit „#12:“ davor wie bei allen Ausgaben; Link auf den Ablage-Selbstversuch wieder eingebaut (Förderfrist/Beitragserhöhung stehen dort, im Chat am 21.12. geprüft); Lesestoff als Bookmark-Karten mit Titel und Teaser aus dem Blog-Index. Bilder: kmk-weihnachten-g1 bis g3 (Erklärbilder, im Chat am 21.12. freigegeben gebaut). Keine Ausgabe am 29.12., nächste am 05.01.2027.
+INTERN – vor Veröffentlichung entfernen: Fassung 4 (21.12. 21:15, Tills Wunsch: mehr Mehrwert, Wow-Effekt): neuer Einstieg mit Riemann-Kontrast (Mathe-Punkt aus dem Rückblick dorthin verschoben, Rückblick jetzt vier Punkte), je Frage ein „So fängst du an“ mit 10-Minuten-Schritt, Link Meister-Beitrag bei Frage 3 – alles Vorschläge, nicht von Till. Pinnwand-Bild g2 durch drei Einzelbilder f1–f3 ersetzt (mobil lesbar). Davor Fassung 3 (Endkontrolle 21.12. abends, Fakten erneut an Quellen geprüft, KMU-Brücken ergänzt, Vorschautext ohne Dopplung; neue Sätze: Brücken im Rückblick, Hinweis auf den Selbsttest, Antwort-Einladung). Davor Fassung 2 für Dienstag, 22.12.2026, 7:05 Uhr – Weihnachtsausgabe. Ersetzt Fassung 1 der Redaktion (Archiv-Ausgabe vom 20.12., Fingerabdruck 809815d7…). Text von Till im Chat am 21.12.2026 morgens selbst entworfen, mit Claude gekürzt und mit „Ja“ bestätigt (Chat „Newsletter-Themen vor Weihnachten“); Zahlen dort geprüft (Destatis 24.11.2026, Bitkom 02.12.2026, Google AI Mode, Amazon Ergo 01.12., Mistral 5 17.12., BMW Leipzig, Erdős 20.05., Riemann/Alpöge 20.11.). Änderungen gegenüber der bestätigten Fassung: Kopfzeilen (Name, Claim, Datum) weggelassen, weil Ghost sie im Mail-Kopf zeigt; Betreff mit „#12:“ davor wie bei allen Ausgaben; Link auf den Ablage-Selbstversuch wieder eingebaut (Förderfrist/Beitragserhöhung stehen dort, im Chat am 21.12. geprüft); Lesestoff als Bookmark-Karten mit Titel und Teaser aus dem Blog-Index. Bilder: kmk-weihnachten-g1 bis g3 (Erklärbilder, im Chat am 21.12. freigegeben gebaut). Keine Ausgabe am 29.12., nächste am 05.01.2027.
 
 ![Illustration: Werkbank zwischen den Jahren mit Notizbuch „2027?“, Kaffeetasse und Lichterkette](kmk-weihnachten-g1.png)
 
@@ -22,9 +22,9 @@ Deshalb heute keine News, sondern drei Fragen für die Feiertage, jede mit einem
 
 ## Zum Nachdenken: Drei Fragen für 2027
 
-![Illustration: drei fiktive Beispiele an einer Pinnwand – Excel-Liste, Handy-Hinweise, Notizzettel an einer Maschine](kmk-weihnachten-g2.png)
-
 ### 01 – Welche Software würdest du bauen, wenn du nicht programmieren müsstest?
+
+![Illustration: Aus einer unübersichtlichen Excel-Liste wird eine einfache Auftrags-App – fiktives Beispiel](kmk-weihnachten-f1.png)
 
 Fast jeder Betrieb hat sie: die Excel-Liste, die über die Jahre gewachsen ist, oder den Ablauf, für den es nie das passende Programm gab. Ein Küchenplaner für den Schreiner. Eine Bestellübersicht für die Bäckerei. Eine Vorlage für Immobilienbewertungen.
 
@@ -36,6 +36,8 @@ Die Frage ist also nicht mehr nur, welche Software man kaufen kann. Sondern auch
 
 ### 02 – Was würdest du gerne wissen, ohne danach fragen zu müssen?
 
+![Illustration: Statt Unterlagen zu durchsuchen, kommen montags um 7:30 drei Hinweise aufs Handy – fiktive Beispiele](kmk-weihnachten-f2.png)
+
 Welche Angebote wurden noch nicht nachgefasst? Welcher Lieferant hat die Preise erhöht? Welcher Vertrag verlängert sich demnächst? Welcher Stammkunde hat schon länger nichts bestellt?
 
 Heute sucht man so etwas meist selbst zusammen. KI kann vorhandene Daten regelmäßig durchgehen und melden, wenn sich etwas Wichtiges tut. Voraussetzung ist, dass die Daten digital vorliegen und angebunden sind.
@@ -45,6 +47,8 @@ Ich habe das mit [meiner eigenen digitalen Ablage](https://www.kleinmittelki.de/
 **So fängst du an:** Schreib fünf Dinge auf, die du jeden Montagmorgen gern automatisch wüsstest. Zum Beispiel: offene Angebote älter als zwei Wochen, Verträge mit Kündigungsfrist im nächsten Quartal, Kunden ohne Bestellung seit drei Monaten. Diese Liste ist dein Auftrag für jede Automatisierung 2027 – egal, ob du sie mit KI, deiner Software oder einem Dienstleister umsetzt.
 
 ### 03 – Was weiß dein Betrieb, das keine KI der Welt weiß?
+
+![Illustration: Karls Notizzettel an Maschine 3 wird zu einem auffindbaren Eintrag im Betriebswissen – fiktives Beispiel](kmk-weihnachten-f3.png)
 
 Deine Leute kennen eure Kunden, Produkte und Maschinen. Und sie kennen die Fehler, die man besser nicht zweimal macht. Dieses Wissen steht in keinem öffentlichen KI-Modell.
 

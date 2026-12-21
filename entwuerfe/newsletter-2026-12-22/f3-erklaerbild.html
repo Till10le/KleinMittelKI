@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-700-normal.woff2");font-weight:700}@font-face{font-family:"Schibsted";src:url("../../assets/fonts/schibsted-grotesk-latin-800-normal.woff2");font-weight:800}
+@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-400-normal.woff2");font-weight:400}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-500-normal.woff2");font-weight:500}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-600-normal.woff2");font-weight:600}@font-face{font-family:"Instrument";src:url("../../assets/fonts/instrument-sans-latin-700-normal.woff2");font-weight:700}
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#111;--grey:#5B5B55;--lime:#D7FF00}
+body{width:1200px;height:790px;background:#fff;font-family:"Instrument";color:var(--ink);-webkit-font-smoothing:antialiased;position:relative}
+.frame{position:absolute;inset:0;background:#fff;padding:52px 66px 0}
+.kicker{display:inline-block;font-weight:600;font-size:24px;letter-spacing:4px;text-transform:uppercase}
+.kicker::after{content:"";display:block;height:7px;background:var(--lime);margin-top:11px}
+h1{font-family:"Schibsted";font-weight:700;font-size:52px;line-height:1.04;letter-spacing:-1.2px;margin-top:20px}
+h1 span{display:block}
+.scene{margin-top:44px;position:relative;display:flex;align-items:flex-start;justify-content:space-between}
+.lbl{white-space:nowrap;font-weight:600;font-size:24px;letter-spacing:2.6px;text-transform:uppercase;color:var(--grey);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.lbl b{font-size:22px;background:var(--ink);color:var(--lime);padding:5px 10px;letter-spacing:1px}
+.arrow{flex:none;width:90px;display:flex;justify-content:center;align-self:center;margin-top:40px}
+.foot{position:absolute;left:66px;right:66px;bottom:36px;display:flex;justify-content:space-between;font-size:18px;color:var(--grey);font-weight:500;border-top:1.5px solid #111;padding-top:16px}
+.foot strong{color:var(--ink);font-weight:600}
+.edge{position:absolute;left:0;right:0;bottom:0;height:12px;background:var(--lime)}
+
+.col{width:470px}
+.machine{position:relative;height:330px;background:#8E969C;border:5px solid #6E767C}
+.disp{position:absolute;left:24px;top:24px;width:150px;height:58px;background:#22362C;color:#7CE0A0;font-family:"Schibsted";font-weight:700;font-size:26px;display:grid;place-items:center}
+.plate{position:absolute;right:24px;top:30px;font-size:18px;font-weight:700;color:#3A3F43;letter-spacing:1px}
+.sticky{position:absolute;left:70px;top:110px;width:310px;background:#FFE877;transform:rotate(3deg);padding:20px 22px;font-size:30px;line-height:1.18;font-style:italic;font-weight:500;color:#2B2B2B}
+.sticky .sig{display:block;text-align:right;font-size:24px;margin-top:6px}
+.card{background:#fff;outline:2px solid #111;padding:22px 24px 26px}
+.card .hd{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #111;padding-bottom:12px}
+.card .t{font-family:"Schibsted";font-weight:700;font-size:28px}
+.card .tag{background:var(--lime);font-size:18px;font-weight:700;padding:5px 10px}
+.entry{margin-top:16px;font-size:23px;line-height:1.3}
+.entry b{display:block;font-size:16px;letter-spacing:1.5px;color:#777;text-transform:uppercase;margin-bottom:3px}
+.ask{margin-top:18px;background:#F3F3F0;padding:12px 14px;font-size:21px;line-height:1.3}
+.ask em{font-style:normal;font-weight:700}
+</style></head>
+<body><div class="frame">
+<div class="kicker">Frage 03 · Wissen im Betrieb</div>
+<h1>Was Karl weiß, darf nicht <span>mit ihm in Rente gehen.</span></h1>
+<div class="scene">
+ <div class="col"><div class="lbl"><b>HEUTE</b>Nur auf Zetteln</div><div class="machine"><div class="disp">BEREIT</div><div class="plate">MASCHINE 3</div>
+<div class="sticky">Vor dem Start 10 Min. warmlaufen lassen! Sonst reißt das Band.<span class="sig">– Karl</span></div></div></div>
+ <div class="arrow"><svg width="64" height="40" viewBox="0 0 64 40"><path d="M4 20h50M38 6l16 14-16 14" fill="none" stroke="#111" stroke-width="6" stroke-linecap="square"/></svg></div>
+ <div class="col"><div class="lbl"><b>2027</b>Auffindbar</div><div class="card"><div class="hd"><div class="t">Maschine 3</div><div class="tag">BETRIEBSWISSEN</div></div>
+<div class="entry"><b>Fehler, den man nie zweimal macht</b>Kalt starten: Das Band reißt. Immer 10 Min. warmlaufen lassen.</div>
+<div class="ask">Azubi fragt die KI: <em>„Was muss ich an Maschine 3 vor dem Start beachten?“</em></div></div></div>
+</div>
+<div class="foot"><span>Vereinfachte Darstellung, fiktives Beispiel · Stand: 21.12.2026</span><strong>kleinmittelki.de</strong></div><div class="edge"></div></div></body></html>
