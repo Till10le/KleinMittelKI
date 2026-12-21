@@ -1,57 +1,89 @@
 ---
-titel: "#12: Zum Jahresende: Was KI dem Betrieb bringt"
+titel: "#12: KI zwischen den Jahren – drei Fragen für 2027"
 slug: 12-zum-jahresende-was-ki-dem-betrieb-bringt
 kategorie:
 tags: [#newsletter]
-teaser: Warum KI-Nutzung noch kein Nutzen ist, wie du eine KI-Auswertung prüfst, eine Zahl der KfW zur Produktivität und ein Gedanke.
+teaser: Diesmal keine News. Drei Gedanken für die Feiertage, das KI-Jahr in fünf Punkten und etwas Lesestoff.
 ---
 
-INTERN – vor Veröffentlichung entfernen: Fassung 1 für Dienstag, 22.12.2026, 7:05 Uhr (Sonntags-Teil des Laufs 20.12.2026 7:47). Lage: Seit #11 (15.12.) ist kein neuer Beitrag erschienen, für Di 22.12. ist kein Hauptbeitrag freigegeben (ki-recherche-assistent-selbstversuch ohne Freigabe, kommt nicht vor). Deshalb eine kurze Jahresend-Ausgabe mit zwei veröffentlichten Beiträgen aus dem September, die in #1–#11 noch nie vorkamen (geprüft am versendeten Text aller elf Ausgaben in Ghost): Bitkom-Einordnung (18.09.) und Data Agent (18.09.). Die Zahl (KfW, 3,4 % höhere Produktivität) stand in keiner Ausgabe; Quelle selbst gelesen (KfW Fokus Volkswirtschaft Nr. 558 vom 15.09.2026, PDF, Seite 1, 4 und Kasten „Untersuchungsmethodik“). Bitkom-Zahlen auf der Originalmitteilung vom 14.09.2026 geprüft; die 87 Prozent aus dem Blogbeitrag stehen dort nur als 28 + 59 Prozent, deshalb hier einzeln genannt. VORGESCHLAGEN (nicht von Till): der ganze Einstieg, die Alltagsszenen in 01 und 02 (Agentur mit 25 Leuten, Büro mit 30 Beschäftigten), die Formulierung aller Abschnitte, Zahlenblock-Text und Gedanke. Ich-Sätze: „Ich lese das weniger als Versäumnis …“ (01) steht so in Tills Bitkom-Beitrag; „Eingeordnet habe ich die Studie im September …“ (03) beschreibt nur, dass es den Beitrag gibt. Der Rat im Zahlenblock („Welcher Vorgang kostet heute wie viel Zeit …“) folgt Tills KfW-Beitrag. Keine neuen Ich-Aussagen erfunden. Kein Weihnachts- oder Pausengruß eingebaut (nicht von Till) – siehe Fragen. ALTERNATIVE TITEL/TEASER: (A) „#12: KI-Bilanz für deinen Betrieb“ / „Was 57 Prozent KI-Nutzung wirklich heißen, wie du KI-Auswertungen gegenprüfst, eine Zahl zur Produktivität und ein Gedanke.“ (B) „#12: Nutzung ist noch kein Nutzen“ / „Zwei Beiträge aus dem Archiv zum Jahresende, eine Zahl der KfW zu KI im Mittelstand und ein Gedanke für den Januar.“ FRAGEN AN TILL: Soll ein Satz zu Feiertagen oder zur Ausgabe am 29.12. rein (erscheint ein Newsletter zwischen den Jahren)? Passt „Aus dem Archiv“ als Überschrift wie in #9 und #10? CHECKLISTE: Bookmark-URLs aus blog-index.json (beide published) · Zahl wörtlich in der Quelle · Schluss wörtlich · kein Beratungs-CTA · keine Zahl aus #9–#11.
+INTERN – vor Veröffentlichung entfernen: Fassung 2 für Dienstag, 22.12.2026, 7:05 Uhr – Weihnachtsausgabe. Ersetzt Fassung 1 der Redaktion (Archiv-Ausgabe vom 20.12., Fingerabdruck 809815d7…). Text von Till im Chat am 21.12.2026 morgens selbst entworfen, mit Claude gekürzt und mit „Ja“ bestätigt (Chat „Newsletter-Themen vor Weihnachten“); Zahlen dort geprüft (Destatis 24.11.2026, Bitkom 02.12.2026, Google AI Mode, Amazon Ergo 01.12., Mistral 5 17.12., BMW Leipzig, Erdős 20.05., Riemann/Alpöge 20.11.). Änderungen gegenüber der bestätigten Fassung: Kopfzeilen (Name, Claim, Datum) weggelassen, weil Ghost sie im Mail-Kopf zeigt; Betreff mit „#12:“ davor wie bei allen Ausgaben; Link auf den Ablage-Selbstversuch wieder eingebaut (Förderfrist/Beitragserhöhung stehen dort, im Chat am 21.12. geprüft); Lesestoff als Bookmark-Karten mit Titel und Teaser aus dem Blog-Index. Bilder: kmk-weihnachten-g1 bis g3 (Erklärbilder, im Chat am 21.12. freigegeben gebaut). Keine Ausgabe am 29.12., nächste am 05.01.2027.
 
-Hallo,
+![Illustration: Werkbank zwischen den Jahren mit Notizbuch „2027?“, Kaffeetasse und Lichterkette](kmk-weihnachten-g1.png)
 
-das Jahr geht zu Ende, und in vielen Betrieben steht jetzt die Frage an, was sich 2026 gelohnt hat. Auch bei KI. Einen neuen Beitrag gibt es diesmal nicht. Dafür zwei aus dem September, die hier noch nicht vorkamen und gut zu dieser Bilanz passen, und eine Zahl dazu, was KI-Nutzer im Mittelstand von anderen unterscheidet.
+Was würdest du in deinem Betrieb anders machen, wenn die Technik nicht mehr das größte Hindernis wäre?
 
-## 01 · Aus dem Archiv: 57 Prozent nutzen KI. Aber wie weit sind sie wirklich?
+Diese Frage beschäftigt mich zum Jahresende. 2026 hat sich nicht nur verändert, wie gut KI funktioniert, sondern vor allem, was man mit ihr machen kann.
 
-In einer Agentur mit 25 Leuten hat jeder einen KI-Zugang. Ob er bei Angeboten oder in der Kundenkorrespondenz fest eingeplant ist, weiß aber niemand so genau. Der Digitalverband Bitkom hat im Sommer 603 Unternehmen ab 20 Beschäftigten befragt. 57 Prozent setzen KI ein, vor zwei Jahren waren es 20 Prozent. Zugleich sagen 28 Prozent der Nutzer, sie schöpfen die Möglichkeiten wenig aus, 59 Prozent sogar überhaupt nicht.
+Deshalb heute keine News, sondern drei Gedanken für die Feiertage, das KI-Jahr in fünf Punkten und etwas Lesestoff.
 
-Der Haken: Das ist eine Selbsteinschätzung, und Betriebe unter 20 Beschäftigten fehlen ganz. Ich lese die Zahlen weniger als Versäumnis, sondern als Hinweis darauf, woran es hakt: nicht an der Technik, sondern an der Übersetzung in den eigenen Arbeitsalltag.
+## Zum Nachdenken: Drei Fragen für 2027
 
-Im Beitrag steht, warum eine hohe Nutzungsquote wenig über den Nutzen sagt und welche Frage vor jedem weiteren Werkzeug kommt: Wer darf welche Aufgabe abgeben, und wer prüft das Ergebnis?
+![Illustration: drei fiktive Beispiele an einer Pinnwand – Excel-Liste, Handy-Hinweise, Notizzettel an einer Maschine](kmk-weihnachten-g2.png)
 
-:::bookmark https://www.kleinmittelki.de/ki-nutzung-unternehmen-bitkom-2026/ | 57 Prozent der Unternehmen nutzen KI. Aber wie weit sind sie wirklich? | KLEIN. MITTEL. KI. | Laut Bitkom setzen 57 Prozent der befragten Unternehmen KI ein. Die interessantere Zahl ist allerdings eine andere.
+### 01 – Welche Software würdest du bauen, wenn du nicht programmieren müsstest?
 
-## 02 · Aus dem Archiv: Mit KI Unternehmenszahlen auswerten
+Fast jeder Betrieb hat sie: die Excel-Liste, die über die Jahre gewachsen ist, oder den Ablauf, für den es nie das passende Programm gab. Ein Küchenplaner für den Schreiner. Eine Bestellübersicht für die Bäckerei. Eine Vorlage für Immobilienbewertungen.
 
-Im Januar willst du wissen, welche Leistungen 2026 am meisten gebracht haben. Die Zahlen liegen in der Buchhaltung, in der Angebotsliste und in einer Excel-Tabelle. OpenAI hat im September einen Data Agent für ChatGPT Work vorgestellt: Du stellst eine Frage in normaler Sprache, die KI wertet die verbundenen Daten aus und baut ein Dashboard dazu.
+Solche Werkzeuge lassen sich mit KI inzwischen auch ohne Programmierkenntnisse als Prototyp bauen. Für den dauerhaften Einsatz braucht es weiterhin Tests, Pflege und manchmal professionelle Hilfe.
 
-Der Haken: In einem Büro mit 30 Beschäftigten scheitert so etwas selten an der Auswertung, meistens an der Datenlage. Kundennummern, die in zwei Systemen verschieden geführt werden, Exporte, die jemand von Hand nachbearbeitet. Die KI macht diese Lücken nicht sichtbar, sie rechnet sie einfach mit. Eine überzeugende Grafik ist noch keine richtige Zahl.
+Die Frage ist also nicht mehr nur, welche Software man kaufen kann. Sondern auch: Welche fehlt deinem Betrieb eigentlich?
 
-Im Beitrag steht, was ein realistischer erster Schritt ist: kein Dashboard, sondern eine einzelne Frage, deren richtige Antwort du schon kennst.
+### 02 – Was würdest du gerne wissen, ohne danach fragen zu müssen?
 
-:::bookmark https://www.kleinmittelki.de/ki-unternehmenszahlen-data-agent/ | Mit KI Unternehmenszahlen auswerten – ohne selbst ein Dashboard zu bauen? | KLEIN. MITTEL. KI. | OpenAI zeigt einen Data Agent, der Unternehmensdaten auf Zuruf auswertet. Entscheidend bleibt die eigene Datenqualität.
+Welche Angebote wurden noch nicht nachgefasst? Welcher Lieferant hat die Preise erhöht? Welcher Vertrag verlängert sich demnächst? Welcher Stammkunde hat schon länger nichts bestellt?
 
-## 03 · Eine Zahl, genau gelesen
+Heute sucht man so etwas meist selbst zusammen. KI kann vorhandene Daten regelmäßig durchgehen und melden, wenn sich etwas Wichtiges tut. Voraussetzung ist, dass die Daten digital vorliegen und angebunden sind.
 
-```html
-<table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="background:#111111;border-bottom:6px solid #D7FF00;"><tr><td style="padding:28px 28px 24px;font-family:Helvetica,Arial,sans-serif;"><div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#D7FF00;font-weight:700;">KfW Research · September 2026</div><div style="font-size:56px;line-height:1.05;font-weight:700;color:#D7FF00;margin:10px 0 8px;">3,4 %</div><div style="font-size:16px;line-height:1.5;color:#FFFFFF;">höher ist die Arbeitsproduktivität in mittelständischen Unternehmen, die KI nutzen, als in vergleichbaren Unternehmen ohne KI. Das sind 7,6 Tsd. Euro mehr Umsatz je Vollzeitbeschäftigten.</div><div style="font-size:14px;line-height:1.5;color:#BDBDB5;margin-top:10px;"><strong style="color:#FFFFFF;">Genau gelesen:</strong> Eine Auswertung des KfW-Mittelstandspanels mit rund 5.500 Unternehmensantworten, Werte aus dem Jahr 2024, gerechnet für ein typisches Unternehmen. Produktivität heißt hier Jahresumsatz je Vollzeitkraft, nicht Gewinn. Und es ist ein Zusammenhang, kein Beweis: Offen bleibt, ob KI die Betriebe erfolgreicher macht oder ob erfolgreiche Betriebe eher KI einführen. Bei der Rendite zeigt sich der Zusammenhang nur für knapp ein Fünftel der KI-Nutzer, die ohnehin gut verdienen. Für deinen Betrieb heißt das: Rechne nicht mit der Studie, sondern mit einem eigenen Vorgang. Wie lange dauert heute ein Angebot, und wie lange nach drei Monaten mit KI?</div></td></tr></table>
-```
+Ich habe das mit [meiner eigenen digitalen Ablage](https://www.kleinmittelki.de/ki-ablage-selbstversuch/) ausprobiert. Sie hat mich unter anderem auf eine Förderfrist und eine Beitragserhöhung aufmerksam gemacht, die mir entgangen wären. Der größte Gewinn war für mich aber nicht die gesparte Zeit, sondern der Überblick.
 
-Quelle: [KfW Research, Fokus Volkswirtschaft Nr. 558: Mittelständische KI-Nutzer sind erfolgreicher (15.09.2026, PDF)](https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-558-September-2026-KI-Wirkung.pdf)
+### 03 – Was weiß dein Betrieb, das keine KI der Welt weiß?
 
-Eingeordnet habe ich die Studie im September hier: [Mehr Umsatz durch KI? Was eine neue KfW-Studie zeigt.](https://www.kleinmittelki.de/kfw-studie-ki-unternehmenserfolg/)
+Deine Leute kennen eure Kunden, Produkte und Maschinen. Und sie kennen die Fehler, die man besser nicht zweimal macht. Dieses Wissen steht in keinem öffentlichen KI-Modell.
 
-## 04 · Ein Gedanke zum Mitnehmen
+Wenn alle Wettbewerber dieselben KI-Modelle nutzen können, entscheidet am Ende nicht das Modell, sondern das Wissen, mit dem es arbeitet.
 
-Ob KI sich bei dir gelohnt hat, zeigt keine Statistik. Nimm dir für Januar einen Vorgang vor, miss die Zeit vorher und nachher, und prüf eine KI-Auswertung, deren Ergebnis du schon kennst.
+Vielleicht ist das eines der unterschätztesten Themen für den Mittelstand.
 
-:::button Alle Beiträge auf kleinmittelki.de | https://www.kleinmittelki.de/
+## Zurückgeblickt: Das KI-Jahr 2026 in fünf Punkten
 
----
+**KI handelt, statt nur zu antworten.** Agenten wie das quelloffene OpenClaw und neue Funktionen in Claude und ChatGPT bedienen Programme, bearbeiten Dateien und erledigen Aufgaben in mehreren Schritten.
 
-Wenn du jemanden kennst, für den diese Themen gerade wichtig sind, leite die Mail gern weiter. Und wenn dich eine Frage rund um KI im Betrieb beschäftigt, antworte einfach auf diese Mail.
+**Kunden suchen anders.** Googles KI-Suche AI Mode hat nach Angaben von Google mehr als eine Milliarde Nutzer im Monat. Wer einen Handwerker oder ein Geschäft sucht, bekommt immer öfter eine KI-Antwort statt einer Liste mit Links. Für Betriebe heißt das: Es zählt, was die KI über dich weiß.
 
-Bis bald
+**KI geht auch ohne Cloud.** Amazon und Mistral haben im Dezember leistungsfähige offene Modelle veröffentlicht, die man selbst betreiben kann. Die großen Varianten brauchen allerdings Hardware aus dem Rechenzentrum, keinen Büro-PC.
+
+**KI verlässt den Bildschirm.** BMW testet im Werk Leipzig humanoide Roboter in der laufenden Produktion, zum ersten Mal in Deutschland.
+
+**KI löst Rätsel der Mathematik.** Ein Modell von OpenAI hat im Mai eine fast 80 Jahre alte Vermutung von Paul Erdős widerlegt. Im November stellte ein Mathematiker einen mit Claude entwickelten, maschinell geprüften Beweis der Riemannschen Vermutung vor, eines der berühmtesten offenen Probleme der Mathematik. Die Prüfung durch Fachleute läuft noch.
+
+### Und wo steht der Mittelstand?
+
+![Illustration: Häuserzeile mit 26 bzw. 37 von 100 hellen Fenstern – KI-Nutzung 2025 und 2026 laut Destatis](kmk-weihnachten-g3.png)
+
+37 % der Unternehmen ab zehn Beschäftigten nutzen 2026 KI, ein Jahr zuvor waren es 26 %. Bei kleinen Betrieben mit 10 bis 49 Beschäftigten sind es 33 %.
+
+Gleichzeitig planen 21 % den Einsatz von KI-Agenten in Büro und Verwaltung. Tatsächlich im Einsatz sind sie bisher fast nirgends.
+
+Die Technik ist dem Alltag in den Betrieben weit voraus. Die Aufgabe für 2027 ist deshalb nicht, noch mehr KI kennenzulernen. Es geht darum, das, was schon möglich ist, sinnvoll in den eigenen Betrieb zu bringen. Genau darin sehe ich die große Chance für kleine und mittlere Unternehmen.
+
+## Lesestoff zwischen den Jahren
+
+:::bookmark https://www.kleinmittelki.de/powerpoint-mit-ki-im-eigenen-design/ | Dreimal dieselbe Präsentation mit KI – und nur eine sieht nach KI aus | KLEIN. MITTEL. KI. | Dreimal dieselben sechs Folien: ohne Vorgaben, mit Brandbook, mit Vorlage. Mit allen Ergebnissen zum Durchklicken und Kopiervorlagen zum Nachmachen.
+
+:::bookmark https://www.kleinmittelki.de/ki-lokal-nutzen-open-weight-modelle/ | KI, die das Haus nicht verlässt: Wann sich offene KI-Modelle für deinen Betrieb lohnen | KLEIN. MITTEL. KI. | Offene KI-Modelle laufen auf eigener Hardware oder in deutschen Rechenzentren. Was eine lokale KI wirklich kann und welcher Weg zu deinem Betrieb passt.
+
+## Vorausgeschaut
+
+Im Januar teste ich selbst, was KI auf einem gewöhnlichen Rechner ganz ohne Internet leistet. Nicht mit Ranglisten, sondern mit echten Aufgaben aus dem Alltag im Betrieb. Ich bin gespannt, wie groß der Abstand zu ChatGPT und Claude wirklich ist.
+
+## Frohe Weihnachten!
+
+KLEIN. MITTEL. KI. gibt es erst seit diesem Herbst. Umso mehr freue ich mich über jeden, der mitliest, mitdenkt und mir schreibt.
+
+Ich wünsche euch und euren Familien schöne Weihnachten, ruhige Tage und einen guten Start ins neue Jahr. Die nächste Ausgabe kommt am 5. Januar.
 
 Till
+
+---
+
+*Quellen:* Destatis, KI-Nutzung in Unternehmen 2026 (24.11.2026) · Bitkom, KI übernimmt Büroaufgaben (02.12.2026) · Google, AI Mode nach einem Jahr (19.05.2026) · Amazon, Ergo (01.12.2026) · Mistral, Mistral 5 Nano und Flash (17.12.2026) · BMW Group, Humanoide Roboter im Werk Leipzig (2026) · OpenAI, Widerlegung der Erdős-Vermutung (20.05.2026) · L. Alpöge, Beweis der Riemannschen Vermutung in Lean (20.11.2026)
