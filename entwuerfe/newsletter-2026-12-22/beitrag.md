@@ -12,7 +12,7 @@ INTERN – vor Veröffentlichung entfernen: Fassung 4 (21.12. 21:15, Tills Wunsc
 
 In diesem Jahr hat eine KI einen Beweis für die Riemannsche Vermutung mitentwickelt. An diesem Rätsel der Mathematik haben sich die besten Köpfe der Welt 167 Jahre lang die Zähne ausgebissen. Prüfprogramme haben den Beweis inzwischen bestätigt.
 
-Und gleichzeitig ist KI in fast zwei von drei Unternehmen in Deutschland noch gar nicht im Einsatz.
+Und gleichzeitig ist KI in fast zwei von drei deutschen Unternehmen ab zehn Beschäftigten noch gar nicht im Einsatz.
 
 Was würdest du in deinem Betrieb anders machen, wenn die Technik nicht mehr das größte Hindernis wäre?
 
