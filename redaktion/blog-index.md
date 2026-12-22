@@ -1,9 +1,10 @@
 # Blog-Index
 
-Stand: 2026-12-21T06:50:25+00:00 · 51 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
+Stand: 2026-12-22T06:50:21+00:00 · 51 Beiträge (automatisch aus Ghost, nicht von Hand ändern)
 
 | Datum | Status | Kategorie | Titel | Quellen | Zahlen |
 |---|---|---|---|---|---|
+| 2026-12-22 | sent |  | [#12: KI zwischen den Jahren – drei Fragen für 2027](https://www.kleinmittelki.de/email/e6a5093a-dc5a-4689-afa7-d680bd42252a/) | 4 | 3 |
 | 2026-12-15 | sent |  | [#11: KI, die das Haus nicht verlässt](https://www.kleinmittelki.de/email/cd1586d3-ae7b-4d45-b78a-f8044ef3b378/) | 1 | 1 |
 | 2026-12-14 | published | Grundlagen | [KI, die das Haus nicht verlässt: Wann sich offene KI-Modelle für deinen Betrieb lohnen](https://www.kleinmittelki.de/ki-lokal-nutzen-open-weight-modelle/) | 23 | 5 |
 | 2026-12-10 | published | Entwicklungen | [Nano Banana 3: Wenn KI nur das ändert, was sie ändern soll](https://www.kleinmittelki.de/nano-banana-3-bildbearbeitung-kmu/) | 1 | 0 |
@@ -44,7 +45,6 @@ Stand: 2026-12-21T06:50:25+00:00 · 51 Beiträge (automatisch aus Ghost, nicht v
 | 2026-09-18 | published | Studien & Zahlen | [Mehr Umsatz durch KI? Was eine neue KfW-Studie zeigt.](https://www.kleinmittelki.de/kfw-studie-ki-unternehmenserfolg/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Werbung direkt in ChatGPT: Entsteht hier ein neuer Kanal für Unternehmen?](https://www.kleinmittelki.de/werbung-chatgpt-sponsored-agents/) | 1 | 0 |
 | 2026-09-18 | published | Entwicklungen | [Mit KI Unternehmenszahlen auswerten – ohne selbst ein Dashboard zu bauen?](https://www.kleinmittelki.de/ki-unternehmenszahlen-data-agent/) | 1 | 0 |
-| – | draft |  | [#12: Zum Jahresende: Was KI dem Betrieb bringt](https://www.kleinmittelki.de/p/e6a5093a-dc5a-4689-afa7-d680bd42252a/) | 1 | 6 |
 | – | draft | Leitfäden | [Welche KI für welche Aufgabe? Ein Spickzettel für deinen Betrieb](https://www.kleinmittelki.de/p/fe2d09b1-9554-44bd-be05-9eb1c0c02009/) | 11 | 4 |
 | – | draft | Leitfäden | [Software gilt ab 9. Dezember als Produkt: Was die neue Produkthaftung für deinen Betrieb heißt](https://www.kleinmittelki.de/p/2f923142-bc28-4375-925a-a2465525f725/) | 6 | 3 |
 | – | draft | KI in der Praxis | [Preisrunde mit KI: 59 Artikel, 15 neue Preise und drei Regeln, die niemand bestellt hatte](https://www.kleinmittelki.de/p/54bba5a7-5ac2-4a5b-abd9-3c4de2957f35/) | 0 | 12 |

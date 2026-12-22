@@ -1,7 +1,48 @@
 {
-  "stand": "2026-12-21T06:50:25+00:00",
+  "stand": "2026-12-22T06:50:21+00:00",
   "anzahl": 51,
   "beitraege": [
+    {
+      "id": "6b277c48dda1580001cfa861",
+      "slug": "12-zum-jahresende-was-ki-dem-betrieb-bringt",
+      "titel": "#12: KI zwischen den Jahren – drei Fragen für 2027",
+      "status": "sent",
+      "veroeffentlicht": "2026-12-22",
+      "geaendert": "2026-12-22",
+      "kategorie": "",
+      "interne_tags": [
+        "#newsletter",
+        "#zur-freigabe"
+      ],
+      "teaser": "Was 2026 für Betriebe verändert hat – und drei Fragen, die du mit ins neue Jahr nehmen kannst.",
+      "url": "https://www.kleinmittelki.de/email/e6a5093a-dc5a-4689-afa7-d680bd42252a/",
+      "zwischenueberschriften": [
+        "Zum Nachdenken: Drei Fragen für 2027",
+        "Zurückgeblickt: Das KI-Jahr 2026 in vier Punkten",
+        "Lesestoff zwischen den Jahren",
+        "Vorausgeschaut",
+        "Frohe Weihnachten!"
+      ],
+      "quellen": [
+        "https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/",
+        "https://www.bitkom.org/Presse/Presseinformation/KI-uebernimmt-Bueroaufgaben-Papier-Briefe-und-Fax-bleiben",
+        "https://www.bmwgroup.com/de/news/allgemein/2026/humanoide-roboter-in-leipzig.html",
+        "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+      ],
+      "interne_links": [
+        "https://www.kleinmittelki.de/frag-eine-ki-nach-deinem-eigenen-unternehmen-ein-selbsttest-in-20-minuten/",
+        "https://www.kleinmittelki.de/ki-ablage-selbstversuch/",
+        "https://www.kleinmittelki.de/ki-lokal-nutzen-open-weight-modelle/",
+        "https://www.kleinmittelki.de/powerpoint-mit-ki-im-eigenen-design/",
+        "https://www.kleinmittelki.de/wenn-der-meister-in-rente-geht-was-ki-im-wissensmanagement-wirklich-leistet/"
+      ],
+      "zahlen": [
+        "37 % der Unternehmen ab zehn Beschäftigten nutzen 2026 KI, ein Jahr zuvor waren es 26 %.",
+        "Bei kleinen Betrieben mit 10 bis 49 Beschäftigten sind es 33 %.",
+        "Gleichzeitig planen 21 % den Einsatz von KI-Agenten in Büro und Verwaltung."
+      ],
+      "woerter": 1117
+    },
     {
       "id": "6b1e421020bb5e000142b389",
       "slug": "11-ki-bilder-gezielt-aendern-und-richtig-kennzeichnen",
@@ -1418,45 +1459,6 @@
       ],
       "zahlen": [],
       "woerter": 284
-    },
-    {
-      "id": "6b277c48dda1580001cfa861",
-      "slug": "12-zum-jahresende-was-ki-dem-betrieb-bringt",
-      "titel": "#12: Zum Jahresende: Was KI dem Betrieb bringt",
-      "status": "draft",
-      "veroeffentlicht": "",
-      "geaendert": "2026-12-20",
-      "kategorie": "",
-      "interne_tags": [
-        "#newsletter",
-        "#zur-freigabe"
-      ],
-      "teaser": "Warum KI-Nutzung noch kein Nutzen ist, wie du eine KI-Auswertung prüfst, eine Zahl der KfW zur Produktivität und ein Gedanke.",
-      "url": "https://www.kleinmittelki.de/p/e6a5093a-dc5a-4689-afa7-d680bd42252a/",
-      "zwischenueberschriften": [
-        "01 · Aus dem Archiv: 57 Prozent nutzen KI. Aber wie weit sind sie wirklich?",
-        "02 · Aus dem Archiv: Mit KI Unternehmenszahlen auswerten",
-        "03 · Eine Zahl, genau gelesen",
-        "04 · Ein Gedanke zum Mitnehmen"
-      ],
-      "quellen": [
-        "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-558-September-2026-KI-Wirkung.pdf"
-      ],
-      "interne_links": [
-        "https://www.kleinmittelki.de/",
-        "https://www.kleinmittelki.de/kfw-studie-ki-unternehmenserfolg/",
-        "https://www.kleinmittelki.de/ki-nutzung-unternehmen-bitkom-2026/",
-        "https://www.kleinmittelki.de/ki-unternehmenszahlen-data-agent/"
-      ],
-      "zahlen": [
-        "01 · Aus dem Archiv: 57 Prozent nutzen KI.",
-        "57 Prozent setzen KI ein, vor zwei Jahren waren es 20 Prozent.",
-        "Zugleich sagen 28 Prozent der Nutzer, sie schöpfen die Möglichkeiten wenig aus, 59 Prozent sogar überhaupt nicht.",
-        "57 Prozent der Unternehmen nutzen KI.",
-        "Laut Bitkom setzen 57 Prozent der befragten Unternehmen KI ein.",
-        "03 · Eine Zahl, genau gelesen KfW Research · September 2026 3,4 % höher ist die Arbeitsproduktivität in mittelständischen Unternehmen, die KI nutzen, als in vergleichbaren Unternehmen ohne KI."
-      ],
-      "woerter": 649
     },
     {
       "id": "6b1a94754456de00018763fb",
