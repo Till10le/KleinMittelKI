@@ -53,3 +53,5 @@ Wer etwas einträgt oder verschiebt, pflegt diese Tabelle. Status: `eingeplant` 
 | Do 24.12. 7:00 | – | leer geblieben (kein Kandidat mit Freigabe; Lauf 24.12. 7:47) |
 | Di 29.12. 7:00 | – (laut Newsletter #12 Fassung 2 keine Ausgabe am 29.12., nächste 05.01.2027) | frei |
 | Do 31.12. 7:00 | – | frei (Feiertagsfrage an Till offen, Wochenbericht KW 51 Frage 13) |
+| Di 05.01.2027 7:00 | Kandidat: status-quo-dezember-2026 (Jahresauftakt-Lagebericht, vorgeschlagen) + Newsletter #13 (7:05) | frei (keine Freigabe; Zeile ergänzt Lauf 27.12. 7:47) |
+| Do 07.01.2027 7:00 | – | frei (Zeile ergänzt Lauf 27.12. 7:47) |
